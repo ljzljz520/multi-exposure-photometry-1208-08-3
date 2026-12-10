@@ -1,0 +1,125 @@
+{
+  "sealVersion": 1,
+  "sealedAt": "2026-12-10T00:00:00.000Z",
+  "instrument": {
+    "id": "PM-SEALED-01",
+    "model": "Sealed Reference Photometer",
+    "unit": "PU",
+    "sampleRateHz": 60,
+    "note": "光电计独立参考通道，帧时钟与相机共钟；真值在分析前封存。"
+  },
+  "frameClock": {
+    "fps": 60,
+    "frameIndexBase": 0,
+    "convention": "slot f = [f/FPS,(f+1)/FPS)"
+  },
+  "stableTakes": [
+    {
+      "takeId": "PM-TAKE-STABLE-01",
+      "recordId": "REC-G1",
+      "stableGroupId": "stable-01",
+      "crossesDimming": false,
+      "startFrame": 40,
+      "endFrame": 560,
+      "meanPU": 1000,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 520
+    },
+    {
+      "takeId": "PM-TAKE-STABLE-02",
+      "recordId": "REC-G2",
+      "stableGroupId": "stable-02",
+      "crossesDimming": false,
+      "startFrame": 660,
+      "endFrame": 1440,
+      "meanPU": 620,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 780
+    },
+    {
+      "takeId": "PM-TAKE-STABLE-03",
+      "recordId": "REC-G3",
+      "stableGroupId": "stable-03",
+      "crossesDimming": false,
+      "startFrame": 1560,
+      "endFrame": 2020,
+      "meanPU": 970,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 460
+    },
+    {
+      "takeId": "PM-TAKE-STABLE-04",
+      "recordId": "REC-G4",
+      "stableGroupId": "stable-04",
+      "crossesDimming": false,
+      "startFrame": 2160,
+      "endFrame": 2460,
+      "meanPU": 480,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 300
+    },
+    {
+      "takeId": "PM-TAKE-STABLE-05",
+      "recordId": "REC-G5",
+      "stableGroupId": "stable-05",
+      "crossesDimming": false,
+      "startFrame": 2500,
+      "endFrame": 2820,
+      "meanPU": 480,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 320
+    },
+    {
+      "takeId": "PM-TAKE-STABLE-06",
+      "recordId": "REC-G6",
+      "stableGroupId": "stable-06",
+      "crossesDimming": false,
+      "startFrame": 2860,
+      "endFrame": 3400,
+      "meanPU": 480,
+      "referenceSigmaPU": 0.01,
+      "sampleCount": 540
+    }
+  ],
+  "crossingTakes": [
+    {
+      "takeId": "PM-CROSS-E1",
+      "eventId": "E1",
+      "crossesDimming": true,
+      "windowStartFrame": 540,
+      "windowEndFrame": 720,
+      "direction": "dim",
+      "startFrame": 600,
+      "startTimestampSec": 10,
+      "levelBeforePU": 1000,
+      "levelAfterPU": 620,
+      "changePct": -38
+    },
+    {
+      "takeId": "PM-CROSS-E2",
+      "eventId": "E2",
+      "crossesDimming": true,
+      "windowStartFrame": 1440,
+      "windowEndFrame": 1620,
+      "direction": "brighten",
+      "startFrame": 1500,
+      "startTimestampSec": 25,
+      "levelBeforePU": 620,
+      "levelAfterPU": 970,
+      "changePct": 56.45
+    },
+    {
+      "takeId": "PM-CROSS-E3",
+      "eventId": "E3",
+      "crossesDimming": true,
+      "windowStartFrame": 2040,
+      "windowEndFrame": 2220,
+      "direction": "dim",
+      "startFrame": 2100,
+      "startTimestampSec": 35,
+      "levelBeforePU": 970,
+      "levelAfterPU": 480,
+      "changePct": -50.52
+    }
+  ]
+}

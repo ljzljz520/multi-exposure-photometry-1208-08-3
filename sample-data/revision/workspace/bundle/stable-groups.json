@@ -1,0 +1,18 @@
+{
+  "unit": "PU",
+  "episode": "rev-episode-E2",
+  "stableNeighborZones": [
+    {
+      "id": "neighbor-G2-tail",
+      "startFrame": 1400,
+      "endFrame": 1440,
+      "stableGroupId": "stable-02"
+    },
+    {
+      "id": "neighbor-G3-head",
+      "startFrame": 1560,
+      "endFrame": 1620,
+      "stableGroupId": "stable-03"
+    }
+  ]
+}

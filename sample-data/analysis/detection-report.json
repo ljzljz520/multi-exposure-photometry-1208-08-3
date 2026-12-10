@@ -1,0 +1,443 @@
+{
+  "generatedAt": "2026-12-10T17:11:09.462Z",
+  "channels": [
+    {
+      "id": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "lengthFrames": 18,
+      "samples": 3600
+    },
+    {
+      "id": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "lengthFrames": 2,
+      "samples": 3576
+    },
+    {
+      "id": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "lengthFrames": 10,
+      "samples": 3480
+    },
+    {
+      "id": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "lengthFrames": 1,
+      "samples": 3480
+    }
+  ],
+  "transitions": [
+    {
+      "sourceId": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "lengthFrames": 18,
+      "coarseFrame": 595,
+      "estimate": 600,
+      "interval": [
+        600,
+        600
+      ],
+      "fitInterval": [
+        600,
+        600
+      ],
+      "geometric": {
+        "geoLo": 600,
+        "geoHi": 600,
+        "preSideCount": 63,
+        "postSideCount": 71
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 999.358,
+      "muAfter": 619.47,
+      "delta": -379.888,
+      "fitSse": 95.1,
+      "fitPoints": 151,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "lengthFrames": 18,
+      "coarseFrame": 1498,
+      "estimate": 1500,
+      "interval": [
+        1500,
+        1500
+      ],
+      "fitInterval": [
+        1500,
+        1500
+      ],
+      "geometric": {
+        "geoLo": 1500,
+        "geoHi": 1500,
+        "preSideCount": 60,
+        "postSideCount": 74
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "brighten",
+      "muBefore": 619.599,
+      "muAfter": 969.165,
+      "delta": 349.566,
+      "fitSse": 100.76,
+      "fitPoints": 151,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "lengthFrames": 18,
+      "coarseFrame": 2085,
+      "estimate": 2100,
+      "interval": [
+        2100,
+        2100
+      ],
+      "fitInterval": [
+        2100,
+        2100
+      ],
+      "geometric": {
+        "geoLo": 2100,
+        "geoHi": 2100,
+        "preSideCount": 73,
+        "postSideCount": 61
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 969.22,
+      "muAfter": 479.607,
+      "delta": -489.613,
+      "fitSse": 97.59,
+      "fitPoints": 151,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "lengthFrames": 2,
+      "coarseFrame": 585,
+      "estimate": 600,
+      "interval": [
+        600,
+        600
+      ],
+      "fitInterval": [
+        600,
+        600
+      ],
+      "geometric": {
+        "geoLo": 600,
+        "geoHi": 600,
+        "preSideCount": 72,
+        "postSideCount": 45
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 1000.6,
+      "muAfter": 620.002,
+      "delta": -380.597,
+      "fitSse": 953.37,
+      "fitPoints": 119,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "lengthFrames": 2,
+      "coarseFrame": 1484,
+      "estimate": 1489,
+      "interval": [
+        1489,
+        1512
+      ],
+      "fitInterval": [
+        1489,
+        1512
+      ],
+      "geometric": {
+        "geoLo": 1489,
+        "geoHi": 1512,
+        "preSideCount": 63,
+        "postSideCount": 32
+      },
+      "tight": false,
+      "quality": "degraded",
+      "direction": "brighten",
+      "muBefore": 619.928,
+      "muAfter": 969.997,
+      "delta": 350.069,
+      "fitSse": 698.75,
+      "fitPoints": 95,
+      "preSamples": 126,
+      "postSamples": 123,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "lengthFrames": 2,
+      "coarseFrame": 2100,
+      "estimate": 2100,
+      "interval": [
+        2100,
+        2100
+      ],
+      "fitInterval": [
+        2100,
+        2100
+      ],
+      "geometric": {
+        "geoLo": 2100,
+        "geoHi": 2100,
+        "preSideCount": 58,
+        "postSideCount": 60
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 970.326,
+      "muAfter": 480.424,
+      "delta": -489.903,
+      "fitSse": 1009.94,
+      "fitPoints": 119,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "lengthFrames": 10,
+      "coarseFrame": 593,
+      "estimate": 600,
+      "interval": [
+        600,
+        600
+      ],
+      "fitInterval": [
+        600,
+        600
+      ],
+      "geometric": {
+        "geoLo": 600,
+        "geoHi": 600,
+        "preSideCount": 65,
+        "postSideCount": 61
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 998.65,
+      "muAfter": 619.325,
+      "delta": -379.325,
+      "fitSse": 108.56,
+      "fitPoints": 135,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "lengthFrames": 10,
+      "coarseFrame": 1498,
+      "estimate": 1500,
+      "interval": [
+        1500,
+        1500
+      ],
+      "fitInterval": [
+        1500,
+        1500
+      ],
+      "geometric": {
+        "geoLo": 1500,
+        "geoHi": 1500,
+        "preSideCount": 60,
+        "postSideCount": 66
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "brighten",
+      "muBefore": 619.342,
+      "muAfter": 968.75,
+      "delta": 349.407,
+      "fitSse": 123.72,
+      "fitPoints": 135,
+      "preSamples": 114,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "lengthFrames": 10,
+      "coarseFrame": 2090,
+      "estimate": 2100,
+      "interval": [
+        2100,
+        2100
+      ],
+      "fitInterval": [
+        2100,
+        2100
+      ],
+      "geometric": {
+        "geoLo": 2100,
+        "geoHi": 2100,
+        "preSideCount": 68,
+        "postSideCount": 58
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 968.553,
+      "muAfter": 479.424,
+      "delta": -489.129,
+      "fitSse": 134.05,
+      "fitPoints": 135,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "lengthFrames": 1,
+      "coarseFrame": 601,
+      "estimate": 600,
+      "interval": [
+        600,
+        600
+      ],
+      "fitInterval": [
+        600,
+        600
+      ],
+      "geometric": {
+        "geoLo": 600,
+        "geoHi": 600,
+        "preSideCount": 57,
+        "postSideCount": 60
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 999.542,
+      "muAfter": 619.505,
+      "delta": -380.037,
+      "fitSse": 2766.37,
+      "fitPoints": 117,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "lengthFrames": 1,
+      "coarseFrame": 1485,
+      "estimate": 1500,
+      "interval": [
+        1500,
+        1500
+      ],
+      "fitInterval": [
+        1500,
+        1500
+      ],
+      "geometric": {
+        "geoLo": 1500,
+        "geoHi": 1500,
+        "preSideCount": 73,
+        "postSideCount": 44
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "brighten",
+      "muBefore": 620.164,
+      "muAfter": 970.559,
+      "delta": 350.395,
+      "fitSse": 3220.44,
+      "fitPoints": 117,
+      "preSamples": 101,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    },
+    {
+      "sourceId": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "lengthFrames": 1,
+      "coarseFrame": 2094,
+      "estimate": 2100,
+      "interval": [
+        2100,
+        2100
+      ],
+      "fitInterval": [
+        2100,
+        2100
+      ],
+      "geometric": {
+        "geoLo": 2100,
+        "geoHi": 2100,
+        "preSideCount": 63,
+        "postSideCount": 53
+      },
+      "tight": true,
+      "quality": "strong",
+      "direction": "dim",
+      "muBefore": 970.238,
+      "muAfter": 480.22,
+      "delta": -490.018,
+      "fitSse": 3054.31,
+      "fitPoints": 117,
+      "preSamples": 126,
+      "postSamples": 126,
+      "hasPreSide": true,
+      "hasPostSide": true
+    }
+  ]
+}

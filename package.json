@@ -1,0 +1,24 @@
+{
+  "name": "joint-photometric-window",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Joint photometric window for two cameras' long/short exposures: aligned timeline, dimming certificates, raw-frame verification and 6M-pair dual-core performance.",
+  "scripts": {
+    "generate": "node scripts/generate-sample.mjs",
+    "analyze": "node scripts/run-analysis.mjs",
+    "revise": "node scripts/revise-demo.mjs",
+    "verify:artifacts": "node scripts/verify-artifacts.mjs",
+    "verify:ui": "node scripts/ui-smoke.mjs",
+    "bench": "node scripts/benchmark.mjs",
+    "test": "node --test test/*.test.mjs",
+    "verify": "node scripts/verify-all.mjs",
+    "start": "node src/node/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "puppeteer": "^26.1.0"
+  }
+}

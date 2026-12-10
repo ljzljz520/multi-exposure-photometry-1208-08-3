@@ -1,0 +1,262 @@
+{
+  "totalChecks": 16,
+  "passedChecks": 16,
+  "allPass": true,
+  "checks": [
+    {
+      "id": "stable-deviation<=0.3%",
+      "ok": true,
+      "detail": "max long/short mean deviation across 12 group×camera rows = 0.2134%"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-01",
+      "ok": true,
+      "detail": "CAM-A long mean 999.253 PU vs sealed 1000 PU (0.0747%)"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-02",
+      "ok": true,
+      "detail": "CAM-A long mean 619.536 PU vs sealed 620 PU (0.0749%)"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-03",
+      "ok": true,
+      "detail": "CAM-A long mean 969.265 PU vs sealed 970 PU (0.0758%)"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-04",
+      "ok": true,
+      "detail": "CAM-A long mean 479.590 PU vs sealed 480 PU (0.0855%)"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-05",
+      "ok": true,
+      "detail": "CAM-A long mean 479.572 PU vs sealed 480 PU (0.0892%)"
+    },
+    {
+      "id": "photometer-stable-PM-TAKE-STABLE-06",
+      "ok": true,
+      "detail": "CAM-A long mean 479.623 PU vs sealed 480 PU (0.0785%)"
+    },
+    {
+      "id": "event-E1-detected",
+      "ok": true,
+      "detail": "certificate CERT-E1 status=frame_precise"
+    },
+    {
+      "id": "event-E1-direction",
+      "ok": true,
+      "detail": "detected=dim sealed=dim"
+    },
+    {
+      "id": "event-E1-start-frame",
+      "ok": true,
+      "detail": "detected startFrame=600 sealed=600"
+    },
+    {
+      "id": "event-E2-detected",
+      "ok": true,
+      "detail": "certificate CERT-E2 status=frame_precise"
+    },
+    {
+      "id": "event-E2-direction",
+      "ok": true,
+      "detail": "detected=brighten sealed=brighten"
+    },
+    {
+      "id": "event-E2-start-frame",
+      "ok": true,
+      "detail": "detected startFrame=1500 sealed=1500"
+    },
+    {
+      "id": "event-E3-detected",
+      "ok": true,
+      "detail": "certificate CERT-E3 status=frame_precise"
+    },
+    {
+      "id": "event-E3-direction",
+      "ok": true,
+      "detail": "detected=dim sealed=dim"
+    },
+    {
+      "id": "event-E3-start-frame",
+      "ok": true,
+      "detail": "detected startFrame=2100 sealed=2100"
+    }
+  ],
+  "deviation": {
+    "tolerancePct": 0.3,
+    "maxAbsDeviationPct": 0.2134,
+    "allPass": true,
+    "rows": [
+      {
+        "groupId": "stable-01",
+        "recordId": "REC-G1",
+        "startFrame": 40,
+        "endFrame": 560,
+        "cameraId": "CAM-A",
+        "longMeanPU": 999.252681188382,
+        "shortMeanPU": 1000.6084773155868,
+        "longSamples": 520,
+        "shortSamples": 520,
+        "deviationPct": -0.1355,
+        "absDeviationPct": 0.1355,
+        "pass": true
+      },
+      {
+        "groupId": "stable-01",
+        "recordId": "REC-G1",
+        "startFrame": 40,
+        "endFrame": 560,
+        "cameraId": "CAM-B",
+        "longMeanPU": 998.7258652751891,
+        "shortMeanPU": 999.7522189349095,
+        "longSamples": 520,
+        "shortSamples": 520,
+        "deviationPct": -0.1027,
+        "absDeviationPct": 0.1027,
+        "pass": true
+      },
+      {
+        "groupId": "stable-02",
+        "recordId": "REC-G2",
+        "startFrame": 660,
+        "endFrame": 1440,
+        "cameraId": "CAM-A",
+        "longMeanPU": 619.5355325426264,
+        "shortMeanPU": 620.3342055643129,
+        "longSamples": 780,
+        "shortSamples": 780,
+        "deviationPct": -0.1287,
+        "absDeviationPct": 0.1287,
+        "pass": true
+      },
+      {
+        "groupId": "stable-02",
+        "recordId": "REC-G2",
+        "startFrame": 660,
+        "endFrame": 1440,
+        "cameraId": "CAM-B",
+        "longMeanPU": 619.284235955969,
+        "shortMeanPU": 619.8951048951058,
+        "longSamples": 660,
+        "shortSamples": 660,
+        "deviationPct": -0.0985,
+        "absDeviationPct": 0.0985,
+        "pass": true
+      },
+      {
+        "groupId": "stable-03",
+        "recordId": "REC-G3",
+        "startFrame": 1560,
+        "endFrame": 2020,
+        "cameraId": "CAM-A",
+        "longMeanPU": 969.2645943631562,
+        "shortMeanPU": 970.3900863475209,
+        "longSamples": 460,
+        "shortSamples": 460,
+        "deviationPct": -0.116,
+        "absDeviationPct": 0.116,
+        "pass": true
+      },
+      {
+        "groupId": "stable-03",
+        "recordId": "REC-G3",
+        "startFrame": 1560,
+        "endFrame": 2020,
+        "cameraId": "CAM-B",
+        "longMeanPU": 968.7408444648888,
+        "shortMeanPU": 970.4849498327758,
+        "longSamples": 460,
+        "shortSamples": 460,
+        "deviationPct": -0.1797,
+        "absDeviationPct": 0.1797,
+        "pass": true
+      },
+      {
+        "groupId": "stable-04",
+        "recordId": "REC-G4",
+        "startFrame": 2160,
+        "endFrame": 2460,
+        "cameraId": "CAM-A",
+        "longMeanPU": 479.58970786333936,
+        "shortMeanPU": 480.615307653828,
+        "longSamples": 300,
+        "shortSamples": 300,
+        "deviationPct": -0.2134,
+        "absDeviationPct": 0.2134,
+        "pass": true
+      },
+      {
+        "groupId": "stable-04",
+        "recordId": "REC-G4",
+        "startFrame": 2160,
+        "endFrame": 2460,
+        "cameraId": "CAM-B",
+        "longMeanPU": 479.3742902838869,
+        "shortMeanPU": 480.13461538461655,
+        "longSamples": 300,
+        "shortSamples": 300,
+        "deviationPct": -0.1584,
+        "absDeviationPct": 0.1584,
+        "pass": true
+      },
+      {
+        "groupId": "stable-05",
+        "recordId": "REC-G5",
+        "startFrame": 2500,
+        "endFrame": 2820,
+        "cameraId": "CAM-A",
+        "longMeanPU": 479.57185466904275,
+        "shortMeanPU": 480.2792021010512,
+        "longSamples": 320,
+        "shortSamples": 320,
+        "deviationPct": -0.1473,
+        "absDeviationPct": 0.1473,
+        "pass": true
+      },
+      {
+        "groupId": "stable-05",
+        "recordId": "REC-G5",
+        "startFrame": 2500,
+        "endFrame": 2820,
+        "cameraId": "CAM-B",
+        "longMeanPU": 479.52867218497215,
+        "shortMeanPU": 479.8557692307701,
+        "longSamples": 320,
+        "shortSamples": 320,
+        "deviationPct": -0.0682,
+        "absDeviationPct": 0.0682,
+        "pass": true
+      },
+      {
+        "groupId": "stable-06",
+        "recordId": "REC-G6",
+        "startFrame": 2860,
+        "endFrame": 3400,
+        "cameraId": "CAM-A",
+        "longMeanPU": 479.62337434579155,
+        "shortMeanPU": 480.35591870009364,
+        "longSamples": 540,
+        "shortSamples": 540,
+        "deviationPct": -0.1525,
+        "absDeviationPct": 0.1525,
+        "pass": true
+      },
+      {
+        "groupId": "stable-06",
+        "recordId": "REC-G6",
+        "startFrame": 2860,
+        "endFrame": 3400,
+        "cameraId": "CAM-B",
+        "longMeanPU": 479.4391696312923,
+        "shortMeanPU": 479.4658119658135,
+        "longSamples": 540,
+        "shortSamples": 540,
+        "deviationPct": -0.0056,
+        "absDeviationPct": 0.0056,
+        "pass": true
+      }
+    ]
+  }
+}

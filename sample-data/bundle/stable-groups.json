@@ -1,0 +1,48 @@
+{
+  "unit": "PU",
+  "tolerancePct": 0.3,
+  "groups": [
+    {
+      "id": "stable-01",
+      "recordId": "REC-G1",
+      "startFrame": 40,
+      "endFrame": 560,
+      "phase": "P0"
+    },
+    {
+      "id": "stable-02",
+      "recordId": "REC-G2",
+      "startFrame": 660,
+      "endFrame": 1440,
+      "phase": "P1"
+    },
+    {
+      "id": "stable-03",
+      "recordId": "REC-G3",
+      "startFrame": 1560,
+      "endFrame": 2020,
+      "phase": "P2"
+    },
+    {
+      "id": "stable-04",
+      "recordId": "REC-G4",
+      "startFrame": 2160,
+      "endFrame": 2460,
+      "phase": "P3"
+    },
+    {
+      "id": "stable-05",
+      "recordId": "REC-G5",
+      "startFrame": 2500,
+      "endFrame": 2820,
+      "phase": "P3"
+    },
+    {
+      "id": "stable-06",
+      "recordId": "REC-G6",
+      "startFrame": 2860,
+      "endFrame": 3400,
+      "phase": "P3"
+    }
+  ]
+}

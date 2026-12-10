@@ -1,0 +1,38 @@
+{
+  "bundleVersion": 1,
+  "recordFile": "records.jsonl",
+  "recordCount": 14400,
+  "okCount": 14136,
+  "missingCount": 264,
+  "channels": [
+    {
+      "key": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "exposureFrames": 18
+    },
+    {
+      "key": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "exposureFrames": 2
+    },
+    {
+      "key": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "exposureFrames": 10
+    },
+    {
+      "key": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "exposureFrames": 1
+    }
+  ],
+  "frameImage": {
+    "width": 320,
+    "height": 240,
+    "endpoint": "/api/frame"
+  }
+}

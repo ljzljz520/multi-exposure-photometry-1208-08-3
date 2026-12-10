@@ -1,0 +1,161 @@
+{
+  "generatedAt": "2026-12-10T17:11:51.987Z",
+  "baseUrl": "http://127.0.0.1:37595",
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "pageErrors": [],
+  "consoleErrors": [],
+  "checks": [
+    {
+      "name": "3 张调光凭证卡片",
+      "ok": true,
+      "detail": "got 3"
+    },
+    {
+      "name": "标定偏差表 12 行（6 组 × 2 台相机，每行比长/短）",
+      "ok": true,
+      "detail": "got 12"
+    },
+    {
+      "name": "缺口条目 2 条（CAM-B 整路 + CAM-A 漏帧）",
+      "ok": true,
+      "detail": "got 2"
+    },
+    {
+      "name": "修订面板显示 PROOF PASS",
+      "ok": true,
+      "detail": "REVISION PROOF PASS · 凭证与画格同步修订"
+    },
+    {
+      "name": "数据芯片含 14400 条 / 6 组 / 3 处",
+      "ok": true,
+      "detail": "14,400 条读数 · 4 通道 · 6 组稳灯 · 3 处调光"
+    },
+    {
+      "name": "封存真值芯片 16/16 PASS",
+      "ok": true,
+      "detail": "封存光电计真值核对 16/16 PASS"
+    },
+    {
+      "name": "Canvas 已按 DPR 分配尺寸",
+      "ok": true,
+      "detail": "1124x558"
+    },
+    {
+      "name": "主画布实际绘制了曲线/覆盖物（非空白）",
+      "ok": true,
+      "detail": "sampled colored pixels=59135"
+    },
+    {
+      "name": "点击曲线点弹出原始画格模态",
+      "ok": true,
+      "detail": "CAM-B · 短曝光 SHORT · 第 1000 帧原始画格"
+    },
+    {
+      "name": "画格元数据含标定 PU 与积分窗",
+      "ok": true,
+      "detail": "v=623.08"
+    },
+    {
+      "name": "模态内后一帧导航 f=1001",
+      "ok": true,
+      "detail": "CAM-B · 短曝光 SHORT · 第 1001 帧原始画格"
+    },
+    {
+      "name": "模态内前一帧导航回到 f=1000",
+      "ok": true,
+      "detail": "CAM-B · 短曝光 SHORT · 第 1000 帧原始画格"
+    },
+    {
+      "name": "关闭画格模态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击 E2 标记选中 CERT-E2 并缩放到事件窗口",
+      "ok": true,
+      "detail": "view=[1410,1590] span=180"
+    },
+    {
+      "name": "滚轮缩放改变视口跨度",
+      "ok": true,
+      "detail": "span=2952"
+    },
+    {
+      "name": "拖拽平移改变视口起点",
+      "ok": true,
+      "detail": "start 310 -> 648"
+    },
+    {
+      "name": "分机模式双泳道已绘制",
+      "ok": true,
+      "detail": "colored=56282"
+    },
+    {
+      "name": "CAM-A 独立播放头推进（各播各的）",
+      "ok": true,
+      "detail": "A f=98 · 00:01.633"
+    },
+    {
+      "name": "CAM-B 独立播放头推进（与 A 互不干扰）",
+      "ok": true,
+      "detail": "B f=76 · 00:01.267"
+    },
+    {
+      "name": "暂停 B 不影响 A 读数保持",
+      "ok": true,
+      "detail": "A f=113 · 00:01.883"
+    },
+    {
+      "name": "压力曲线确为 6,000,000 点",
+      "ok": true,
+      "detail": "points=6000000"
+    },
+    {
+      "name": "浏览器端 600 万点生成 < 1800ms",
+      "ok": true,
+      "detail": "gen=200.4ms"
+    },
+    {
+      "name": "LOD+绘制单帧 < 1800ms（缩放可渲染）",
+      "ok": true,
+      "detail": "lod=0.9 draw=126.7 total=127.60000000000001ms"
+    },
+    {
+      "name": "600 万曲线支持滚轮缩放",
+      "ok": true,
+      "detail": "span=2952"
+    },
+    {
+      "name": "顶栏性能芯片显示双核 600 万对 < 1.8s",
+      "ok": true,
+      "detail": "双核 6,000,000 对 187.63ms · 600万曲线 LOD+绘 26.07ms / 预算 1800ms"
+    },
+    {
+      "name": "E2 漏帧时刻 CAM-A/short f=1500 调出 SVG 占位画格",
+      "ok": true,
+      "detail": "CAM-A · 短曝光 SHORT · 第 1500 帧原始画格"
+    },
+    {
+      "name": "漏帧元数据标明 DROPPED 且无 RAW/PU",
+      "ok": true,
+      "detail": "通道CAM-A / 短曝光 SHORT帧号 f1500帧起始时间00:25.000 （f/60s）曝光积分窗[f=1500, f+L=1502) 槽位 · 时长 0.0333s记录状态短曝光漏帧 DROPPED（无画格，占位示意）RAW 原始计数—（墓碑无 raw）标定 dark / gain118 / 9.5952（标定单位 短曝光 SHORT）折算光度 PU—画格种子 frameSeed1326855891缺口/事件编号HOLE-C"
+    },
+    {
+      "name": "占位图注明确非真实成像",
+      "ok": true,
+      "detail": "缺失/漏帧占位画格（SVG 示意，非真实成像）"
+    },
+    {
+      "name": "浏览器无未捕获页面错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "浏览器控制台无 error 级消息",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

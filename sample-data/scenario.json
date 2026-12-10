@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "generatedBy": "scripts/generate-sample.mjs",
+  "fps": 60,
+  "nFrames": 3600,
+  "frameConvention": "frame f labels slot [f/FPS,(f+1)/FPS); exposure record keyed by start frame integrates [f,f+L)",
+  "cameras": [
+    {
+      "id": "CAM-A",
+      "label": "一号机 CAM-A",
+      "nativeUnit": "A-cal",
+      "long": {
+        "exposureFrames": 18,
+        "key": "long"
+      },
+      "short": {
+        "exposureFrames": 2,
+        "key": "short"
+      }
+    },
+    {
+      "id": "CAM-B",
+      "label": "二号机 CAM-B",
+      "nativeUnit": "B-cal",
+      "long": {
+        "exposureFrames": 10,
+        "key": "long"
+      },
+      "short": {
+        "exposureFrames": 1,
+        "key": "short"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "startFrame": 600,
+      "direction": "dim",
+      "label": "第一次调光（调暗）",
+      "levelBefore": 1000,
+      "levelAfter": 620,
+      "note": "干净的瞬时调光，四通道均可定位"
+    },
+    {
+      "id": "E2",
+      "startFrame": 1500,
+      "direction": "brighten",
+      "label": "第二次调光（调亮，跨长曝光+短曝光漏帧）",
+      "levelBefore": 620,
+      "levelAfter": 970,
+      "tricky": true,
+      "note": "b=1500 落在 CAM-A 18 帧长曝光积分窗内；CAM-A 短曝光自 1488 起漏帧"
+    },
+    {
+      "id": "E3",
+      "startFrame": 2100,
+      "direction": "dim",
+      "label": "第三次调光（调暗）",
+      "levelBefore": 970,
+      "levelAfter": 480,
+      "note": "干净的瞬时调光，四通道均可定位"
+    }
+  ],
+  "stableGroups": [
+    {
+      "id": "stable-01",
+      "recordId": "REC-G1",
+      "startFrame": 40,
+      "endFrame": 560,
+      "phase": "P0",
+      "nominalLevel": 1000
+    },
+    {
+      "id": "stable-02",
+      "recordId": "REC-G2",
+      "startFrame": 660,
+      "endFrame": 1440,
+      "phase": "P1",
+      "nominalLevel": 620
+    },
+    {
+      "id": "stable-03",
+      "recordId": "REC-G3",
+      "startFrame": 1560,
+      "endFrame": 2020,
+      "phase": "P2",
+      "nominalLevel": 970
+    },
+    {
+      "id": "stable-04",
+      "recordId": "REC-G4",
+      "startFrame": 2160,
+      "endFrame": 2460,
+      "phase": "P3",
+      "nominalLevel": 480
+    },
+    {
+      "id": "stable-05",
+      "recordId": "REC-G5",
+      "startFrame": 2500,
+      "endFrame": 2820,
+      "phase": "P3",
+      "nominalLevel": 480
+    },
+    {
+      "id": "stable-06",
+      "recordId": "REC-G6",
+      "startFrame": 2860,
+      "endFrame": 3400,
+      "phase": "P3",
+      "nominalLevel": 480
+    }
+  ],
+  "observationHoles": [
+    {
+      "id": "HOLE-CAMB-GAP",
+      "cameraId": "CAM-B",
+      "exposures": [
+        "long",
+        "short"
+      ],
+      "startFrame": 1240,
+      "endFrame": 1360,
+      "kind": "camera_outage",
+      "label": "二号机 CAM-B 整路观测缺失"
+    },
+    {
+      "id": "HOLE-CAMA-SE-DROP",
+      "cameraId": "CAM-A",
+      "exposures": [
+        "short"
+      ],
+      "startFrame": 1488,
+      "endFrame": 1512,
+      "kind": "frame_drop",
+      "label": "一号机 CAM-A 短曝光漏帧区间",
+      "linkedEvent": "E2"
+    }
+  ],
+  "calibration": {
+    "version": "cal-2026-12-10",
+    "jointUnit": "PU",
+    "frameRateHz": 60,
+    "cameras": {
+      "CAM-A": {
+        "label": "一号机 CAM-A",
+        "calibrationUnit": "A-cal",
+        "toJoint": 1,
+        "exposures": {
+          "long": {
+            "exposureFrames": 18,
+            "dark": 120,
+            "gain": 9.607679999999998,
+            "gainErrorPct": 0.08
+          },
+          "short": {
+            "exposureFrames": 2,
+            "dark": 118,
+            "gain": 9.5952,
+            "gainErrorPct": -0.05
+          }
+        }
+      },
+      "CAM-B": {
+        "label": "二号机 CAM-B",
+        "calibrationUnit": "B-cal",
+        "toJoint": 0.9992,
+        "exposures": {
+          "long": {
+            "exposureFrames": 10,
+            "dark": 124,
+            "gain": 10.40416,
+            "gainErrorPct": 0.04
+          },
+          "short": {
+            "exposureFrames": 1,
+            "dark": 122,
+            "gain": 10.391680000000001,
+            "gainErrorPct": -0.08
+          }
+        }
+      }
+    }
+  }
+}

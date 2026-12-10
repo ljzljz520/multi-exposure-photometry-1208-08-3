@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236ea1ff'/%3E%3Cpath d='M5 20 L11 12 L16 18 L21 9 L27 20' stroke='%23061020' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>联合光度窗口 · Joint Photometric Window</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">JPW</div>
+      <div class="brand-text">
+        <h1>联合光度窗口</h1>
+        <div class="subtitle">两台相机 · 长/短曝光读数统一到一条光度时间轴 · 调光凭证联动原始画格</div>
+      </div>
+    </div>
+    <div class="status-chips">
+      <span id="chip-data" class="chip chip-muted">数据加载中…</span>
+      <span id="chip-seal" class="chip chip-ok">光电计真值封存校验</span>
+      <span id="chip-perf" class="chip chip-info" title="双核 600 万对读数 + 缩放曲线渲染">性能自检 …</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card chart-card">
+      <div class="toolbar">
+        <div class="seg" id="mode-seg" role="tablist">
+          <button type="button" data-mode="joint" class="seg-btn active">联合时间轴</button>
+          <button type="button" data-mode="split" class="seg-btn">分机各播</button>
+          <button type="button" data-mode="stress" class="seg-btn">600 万对压力</button>
+        </div>
+        <div class="toggles">
+          <label class="tg"><input type="checkbox" id="tg-long" checked><span class="dot dot-le"></span>长曝光</label>
+          <label class="tg"><input type="checkbox" id="tg-short" checked><span class="dot dot-se"></span>短曝光</label>
+          <label class="tg"><input type="checkbox" id="tg-gaps" checked>缺口带</label>
+          <label class="tg"><input type="checkbox" id="tg-events" checked>调光标记</label>
+          <label class="tg"><input type="checkbox" id="tg-ranges" checked>起始范围</label>
+        </div>
+        <div class="zoom-controls">
+          <button type="button" id="btn-zoom-out" title="缩小">－</button>
+          <button type="button" id="btn-zoom-in" title="放大">＋</button>
+          <button type="button" id="btn-reset">重置</button>
+        </div>
+      </div>
+
+      <div class="chart-wrap" id="chart-wrap">
+        <canvas id="chart"></canvas>
+        <div id="chart-tooltip" class="tooltip hidden"></div>
+        <div id="loading-overlay" class="loading-overlay hidden">正在装载读数与 LOD…</div>
+      </div>
+      <div class="overview-wrap">
+        <canvas id="overview"></canvas>
+        <div class="overview-hint">总览 · 拖动/点击定位视口</div>
+      </div>
+
+      <div class="playbar" id="playbar">
+        <div class="play-group" id="play-group-joint">
+          <button type="button" id="btn-play" class="play-btn">▶ 播放</button>
+          <span class="play-readout" id="play-readout">f=— · 00:00.000</span>
+        </div>
+        <div class="play-group hidden" id="play-group-split">
+          <button type="button" id="btn-play-a" class="play-btn play-a">▶ 播 CAM-A</button>
+          <span class="play-readout" id="readout-a">A f=—</span>
+          <button type="button" id="btn-play-b" class="play-btn play-b">▶ 播 CAM-B</button>
+          <span class="play-readout" id="readout-b">B f=—</span>
+        </div>
+        <label class="speed-label">速度
+          <select id="play-speed">
+            <option value="0.25">0.25×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+            <option value="4">4×</option>
+            <option value="10">10×</option>
+          </select>
+        </label>
+        <button type="button" id="btn-run-bench" class="ghost-btn">重跑双核基准</button>
+        <span class="hint-text">滚轮缩放 · 拖拽平移 · 单击曲线/标记调出原始画格 · 双击复位</span>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="card">
+        <div class="card-head">
+          <h2>调光凭证</h2>
+          <span id="cert-count" class="count-badge"></span>
+        </div>
+        <div id="cert-list" class="cert-list">
+          <div class="muted">加载中…</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>稳灯段标定偏差</h2>
+          <span class="limit-badge">阈值 ≤ 0.3%</span>
+        </div>
+        <div id="calib-summary" class="calib-summary"></div>
+        <div id="calib-table" class="table-scroll"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h2>观测缺口</h2></div>
+        <div id="gap-list" class="gap-list"></div>
+        <div class="legend-gap">
+          <span class="swatch swatch-camgap"></span>相机整路缺失（红线斜纹）
+          <span class="swatch swatch-drop"></span>短曝光漏帧（琥珀斜纹）
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h2>凭证 ↔ 画格同步修订</h2></div>
+        <div id="revision-panel" class="revision-panel"><div class="muted">加载中…</div></div>
+      </section>
+    </aside>
+  </main>
+
+  <div id="frame-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="原始画格核对">
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="frame-title">原始画格</h3>
+        <div class="modal-actions">
+          <button type="button" id="frame-prev" class="ghost-btn">← 前一帧</button>
+          <button type="button" id="frame-next" class="ghost-btn">后一帧 →</button>
+          <button type="button" id="frame-zoom-event" class="ghost-btn hidden">定位调光事件</button>
+          <button type="button" id="frame-close" class="icon-btn" data-close="1">✕</button>
+        </div>
+      </div>
+      <div class="frame-body">
+        <div class="frame-img-wrap">
+          <img id="frame-img" alt="该时刻的相机原始画格">
+          <div id="frame-img-note" class="frame-img-note"></div>
+        </div>
+        <table class="frame-meta" id="frame-meta"></table>
+      </div>
+      <div class="frame-footer" id="frame-footer"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

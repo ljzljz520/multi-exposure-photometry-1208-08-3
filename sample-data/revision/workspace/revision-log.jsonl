@@ -1,0 +1,2 @@
+{"seq":1,"at":"2026-12-10T00:00:00.000Z","revisionId":"rev-stage1-baseline","action":"create-stage1-workspace","detail":"CAM-A long exposure + on-board short exposure with frame-drop hole [1488,1512); independent short not yet ingested","recordCount":440}
+{"seq":2,"at":"2026-12-10T00:05:00.000Z","revisionId":"rev-2-add-independent-se","action":"add-independent-short-exposure","supplementFile":"supplement/independent-short-exposure.jsonl","addedRecordCount":220,"addedSourceId":"CAM-A/short-independent","certificate":{"id":"CERT-E2","fromRevision":1,"toRevision":2}}

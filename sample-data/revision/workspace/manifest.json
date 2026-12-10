@@ -1,0 +1,5296 @@
+{
+  "manifestVersion": 2,
+  "revision": 2,
+  "revisionId": "rev-2-add-independent-se",
+  "updatedAt": "2026-12-10T00:05:00.000Z",
+  "recordFile": "bundle/records.jsonl",
+  "recordCount": 660,
+  "frameSize": {
+    "width": 320,
+    "height": 240
+  },
+  "records": [
+    {
+      "id": "CAM-A:long:f1400",
+      "f": 1400,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7112a28bd48e85fda9db503ef6058c73f816898613b1c5bd3e83d69821a5fbe7"
+    },
+    {
+      "id": "CAM-A:short:f1400",
+      "f": 1400,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "46aa519397e12a9e9535d27221f50c2939e0fb8d1b1b2197856a6c14b9d1792f"
+    },
+    {
+      "id": "CAM-A:long:f1401",
+      "f": 1401,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b6c42eeee9e8275a3c9f457bd95b013d10222b99bd19e4fbaa220a1969b19f37"
+    },
+    {
+      "id": "CAM-A:short:f1401",
+      "f": 1401,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0f3b68e93ed216d8b1072bc5d9f7c59e3fe8e100e5fc1c0a5e700d87053a4a10"
+    },
+    {
+      "id": "CAM-A:long:f1402",
+      "f": 1402,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f521e0ded7c2ba6b024b4a1906540ab881e2109683e38c281741b9e15f4a89e0"
+    },
+    {
+      "id": "CAM-A:short:f1402",
+      "f": 1402,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "e3682d759acbfddf4df3ffecd3455dc304b97d4b53d58e34c0f5c5f3ca0e1716"
+    },
+    {
+      "id": "CAM-A:long:f1403",
+      "f": 1403,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "efcef565f433308f1c0f48354fb1b099b55590d50c7653585d1d0dec53e673a0"
+    },
+    {
+      "id": "CAM-A:short:f1403",
+      "f": 1403,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "651dfd78aeb706407a12df8dc8fcb86620ca4cb0ae19d087956cb5b11ed18fd3"
+    },
+    {
+      "id": "CAM-A:long:f1404",
+      "f": 1404,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "656387ff520505916358a299a80368a1e5f0c43dd58f946c6305f3f285dc8c9e"
+    },
+    {
+      "id": "CAM-A:short:f1404",
+      "f": 1404,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "52e1ad6a524afd3905b60b58ac1686fbb5e2006077090a1a19f7efc1bb8b9500"
+    },
+    {
+      "id": "CAM-A:long:f1405",
+      "f": 1405,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0fa4e823da1b67a67b3ec050bede80bcd0b594b4ea8163c6156dfc592b4221b8"
+    },
+    {
+      "id": "CAM-A:short:f1405",
+      "f": 1405,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b2e638541e588fe454f40ce8c0d9330374070ccfe8eda3cb24b6e5c441611c92"
+    },
+    {
+      "id": "CAM-A:long:f1406",
+      "f": 1406,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "72279455b2369c92cf8bd327eed114afd0a7c19eb9f77c8e1d1f96bf7cddcc8c"
+    },
+    {
+      "id": "CAM-A:short:f1406",
+      "f": 1406,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3a0d498ef289dccde3ac36d405c25d0d314aed058d2423f80df93dd25036c918"
+    },
+    {
+      "id": "CAM-A:long:f1407",
+      "f": 1407,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6e8867d1fd986116369f47231c9e656d12e082ef953486b4909bd5e0e251a6a0"
+    },
+    {
+      "id": "CAM-A:short:f1407",
+      "f": 1407,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "45d25ec3097b9a97de18336dd110dd9a3cabe012cfd7072a0822df065ea0633e"
+    },
+    {
+      "id": "CAM-A:long:f1408",
+      "f": 1408,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "83931290bb8615b7b2a69f81629dfc5a518203aa552b9a685437c920cc294bb0"
+    },
+    {
+      "id": "CAM-A:short:f1408",
+      "f": 1408,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c781cd2be4042c4aba69c53a29c89ba24e5db2245dc8f5e732fa792290ece774"
+    },
+    {
+      "id": "CAM-A:long:f1409",
+      "f": 1409,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b3bfc137547cfc957a37dcc04faa46bcdc00c13d75e44fad70792a7e5eb289c6"
+    },
+    {
+      "id": "CAM-A:short:f1409",
+      "f": 1409,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7a737888f484a92bfed15a6acf51532145f06f64215d2837d7f272364b9b6ac3"
+    },
+    {
+      "id": "CAM-A:long:f1410",
+      "f": 1410,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f0d71075defafeedc7bacfc6d14f1116dd0d7241f27b209020d03568537c13de"
+    },
+    {
+      "id": "CAM-A:short:f1410",
+      "f": 1410,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "e21aa725c72956b0fb010fc0f1d08b4434422fa3e24b5b7db4eff9c8edd3da52"
+    },
+    {
+      "id": "CAM-A:long:f1411",
+      "f": 1411,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7dd597ce1dc387e780031059acdab5753990ab57e948241e818d47f2232bf28b"
+    },
+    {
+      "id": "CAM-A:short:f1411",
+      "f": 1411,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d3b822768a988bcb7fe525bd9002fd96f3b0e1da0e1ee735fbdf536d124900b3"
+    },
+    {
+      "id": "CAM-A:long:f1412",
+      "f": 1412,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "38a13b88ec616f7d78691b49d6316e753cfcb492d232017f2df9e963dd3bf17b"
+    },
+    {
+      "id": "CAM-A:short:f1412",
+      "f": 1412,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "524063552e29c00249dce1ab538bfc6e429f7e2e468c0bed221b15eeef37bd06"
+    },
+    {
+      "id": "CAM-A:long:f1413",
+      "f": 1413,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7e19c62e30924c866851420d481cc8e95f8e201909948acc1bd060bee0792e1a"
+    },
+    {
+      "id": "CAM-A:short:f1413",
+      "f": 1413,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "150994352cedf5a0e58321575503434a05cf0f46fd0fa4ef6e2d512d67954865"
+    },
+    {
+      "id": "CAM-A:long:f1414",
+      "f": 1414,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "daeb0d916d4c986c29e40c69d05bd5a141301b24f7238bae3a9446569de8193c"
+    },
+    {
+      "id": "CAM-A:short:f1414",
+      "f": 1414,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "1d4da08362276ac375cd329cb135aa0ed624076a40ce89482827938d95c29596"
+    },
+    {
+      "id": "CAM-A:long:f1415",
+      "f": 1415,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8270dfdc8583c382386515694b01496ce229397a188b558a76f571ff2e8eefdb"
+    },
+    {
+      "id": "CAM-A:short:f1415",
+      "f": 1415,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3408301ac6909c7527ffe6e35fda90afa87abc79a1b1914c19ec3bf844ed2a60"
+    },
+    {
+      "id": "CAM-A:long:f1416",
+      "f": 1416,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "64675a7b10e20c0b6d5d7b21791d6889ecba8f5aa244ea52fd2121949e0e1930"
+    },
+    {
+      "id": "CAM-A:short:f1416",
+      "f": 1416,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "8c4f8da855f44909af5ac5a67ca8e678e6efaafada52b710e2e5326afd32b6ad"
+    },
+    {
+      "id": "CAM-A:long:f1417",
+      "f": 1417,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b229c2e37af3d0dd9ca977f228635843091c6b48e88f230332da79b5cf404c00"
+    },
+    {
+      "id": "CAM-A:short:f1417",
+      "f": 1417,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "6249fa82a5441af000d71f8824b1d0c2487778e0fbd7e61eb666ecc43cb9697f"
+    },
+    {
+      "id": "CAM-A:long:f1418",
+      "f": 1418,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f701c72d0ac37e2c42e6ae4c72673c991f90d578446720b3f439671f09ed5196"
+    },
+    {
+      "id": "CAM-A:short:f1418",
+      "f": 1418,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "cbdf639070b52a7026e684c76d2c39925b4248987a868123a07715f5e15f0f7c"
+    },
+    {
+      "id": "CAM-A:long:f1419",
+      "f": 1419,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "75d2323ac1dbae303b13f8a7beedb3f01694125a7bd03cfedff11307626f8740"
+    },
+    {
+      "id": "CAM-A:short:f1419",
+      "f": 1419,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2f588f815a3c0d2a52a398fe0a7ec4f08155019f7da85d4d52eff48b7fb78b9e"
+    },
+    {
+      "id": "CAM-A:long:f1420",
+      "f": 1420,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "20f6b51f7465e41a34169d738002bab66faa4ef77fcb8c8c939739fc2804bb4f"
+    },
+    {
+      "id": "CAM-A:short:f1420",
+      "f": 1420,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "383c00b7fe799fe259177737d7a73a1245f418c10f6b20edaece772e21726109"
+    },
+    {
+      "id": "CAM-A:long:f1421",
+      "f": 1421,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "495b227bc726a9b5e2087fc6436b3a4c11ec903189cfd5cd0a54c8098c8bfabc"
+    },
+    {
+      "id": "CAM-A:short:f1421",
+      "f": 1421,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4fa44f2da40c0db9097ee8180dc5d09933aa3fbf814ab1c2e570edc540651dde"
+    },
+    {
+      "id": "CAM-A:long:f1422",
+      "f": 1422,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "468ecba0d19dc4b66e70dc5e9099484dd32b6597e2be7e5655d3ca2ab1854c55"
+    },
+    {
+      "id": "CAM-A:short:f1422",
+      "f": 1422,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "473215d4eaa21c39168c81157e135d805fe159bb4eb880a7d5295686f3cf9a5d"
+    },
+    {
+      "id": "CAM-A:long:f1423",
+      "f": 1423,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d1d1fb1e6a6cd37bf89303123123a935827cd08cef9624ccd9ceddec17a55183"
+    },
+    {
+      "id": "CAM-A:short:f1423",
+      "f": 1423,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b8985711ca1e3d6339ec9ad7a44c860f022f1e737386bc9faf14655470b023ee"
+    },
+    {
+      "id": "CAM-A:long:f1424",
+      "f": 1424,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "72d29395d7d032e4d1e1d413e24b3a58b5fa6f0f5e4b0d31dcc59132079657ad"
+    },
+    {
+      "id": "CAM-A:short:f1424",
+      "f": 1424,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "a27cc751d9f9a22ec84771e843d6d4c3f0d412bb0f97639d7c3ab4a0e2618d6e"
+    },
+    {
+      "id": "CAM-A:long:f1425",
+      "f": 1425,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "40254431a36b7d47f860e301ee13f739247a8e7fba3c7186cd37e5209f808530"
+    },
+    {
+      "id": "CAM-A:short:f1425",
+      "f": 1425,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b216de162643dbd0f27a2e6618a41d6961328ebed29931d3c6f134282589fa1c"
+    },
+    {
+      "id": "CAM-A:long:f1426",
+      "f": 1426,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c1a495056ab2a4c789d76912ac9f4e12c1c162ec80fa0a59f4f60cc8cad32a27"
+    },
+    {
+      "id": "CAM-A:short:f1426",
+      "f": 1426,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "61c4bedf6a3d373b763d3fbf8c56f30fca79b0cfc396dc36fcd4f64543a18a38"
+    },
+    {
+      "id": "CAM-A:long:f1427",
+      "f": 1427,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f28b5ff35397da55d4b0734e075086f6bcea9a6ee407c65e0d506d5d65520497"
+    },
+    {
+      "id": "CAM-A:short:f1427",
+      "f": 1427,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "14cc0455bc5a2523f55dba2c1a86468645f85c2e158f9141e855febfbf25db25"
+    },
+    {
+      "id": "CAM-A:long:f1428",
+      "f": 1428,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "58876543b523201d80eeb47e2f6cb39195237252873025ca8b1c4b99bb60d036"
+    },
+    {
+      "id": "CAM-A:short:f1428",
+      "f": 1428,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d20cbc1a68292a3edf69a72d431f8cfa5d7504d051f7979d6ddcd1162ef2c07a"
+    },
+    {
+      "id": "CAM-A:long:f1429",
+      "f": 1429,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c745d0c584ef43a65f9ab5c3d44d6b48d3ba98da84a3b624284ea8b3732c042d"
+    },
+    {
+      "id": "CAM-A:short:f1429",
+      "f": 1429,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "86cdb0ffe93052f33ee52cbf1a5cc4fc32b4503c3b63bea239533b8611208a80"
+    },
+    {
+      "id": "CAM-A:long:f1430",
+      "f": 1430,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "75b497aa2002b99f950ec51a6c07ec99cd769737ef4e97e6b00bac8fe7625a34"
+    },
+    {
+      "id": "CAM-A:short:f1430",
+      "f": 1430,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "6ae7ee14a274dd09b0f3be4aa5d3ba72683fe5ed032499fe39a50c3d95a62b90"
+    },
+    {
+      "id": "CAM-A:long:f1431",
+      "f": 1431,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f59c703d9a1b2e2f7f1fc378726413dc6e70499da4e5903a9c2b7d73292dc699"
+    },
+    {
+      "id": "CAM-A:short:f1431",
+      "f": 1431,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b775f194807e34ed590b4dfb1e7e11338f98f8e58848ddaae5d13e45429b4176"
+    },
+    {
+      "id": "CAM-A:long:f1432",
+      "f": 1432,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "eb9340dfa2b75a633b8f7378ad5f3e2f44645607999f61dfd5770bb80f1b1fe4"
+    },
+    {
+      "id": "CAM-A:short:f1432",
+      "f": 1432,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2d8e7dc6b705e388c50463f528bc9abbae62f83f0926749fa170b41904648c04"
+    },
+    {
+      "id": "CAM-A:long:f1433",
+      "f": 1433,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "da030b4c2440b2513c9cafc1ff83c2e62be03355070ebb03c238eeeb8bae6008"
+    },
+    {
+      "id": "CAM-A:short:f1433",
+      "f": 1433,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b125ccd1aa4dd370c4927e40dce9842bc8f30f4c9f0034ca34eaf465cddb02b2"
+    },
+    {
+      "id": "CAM-A:long:f1434",
+      "f": 1434,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b0b864457f79754b20bce931d948a8cb2b10ec0f097e9aeea8c78af9312a5079"
+    },
+    {
+      "id": "CAM-A:short:f1434",
+      "f": 1434,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3dccd84f67baf11e5924e86e51a16c5dd036cd1c2a8deb93e2a90784a03f5fb2"
+    },
+    {
+      "id": "CAM-A:long:f1435",
+      "f": 1435,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d3d8fba1f414a859222b8a3c444d047c6f61b015b3bd0e356adf2c98abb13405"
+    },
+    {
+      "id": "CAM-A:short:f1435",
+      "f": 1435,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3f37e5ce54e3f786142be91a871ee0d8c4cbdaeffb3d62621614fc13ba38f182"
+    },
+    {
+      "id": "CAM-A:long:f1436",
+      "f": 1436,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0a1a4e09e34e7d15506d61e7a5c4c059e094f9beae1d2b47eabc23cae7131d22"
+    },
+    {
+      "id": "CAM-A:short:f1436",
+      "f": 1436,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "391bc694e0a18b20c069d579cfdc940e2ae67f0f69ed548832d4a4c5df3ab86f"
+    },
+    {
+      "id": "CAM-A:long:f1437",
+      "f": 1437,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "01b47d475b0046603ede6a0d7ff4ec80b921b2cc3a121cb328d8e3ad77fb192e"
+    },
+    {
+      "id": "CAM-A:short:f1437",
+      "f": 1437,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d582a932910075ebdec8773cbb03a1e90d4d2130f9a6a8d61b447951f9d5e7a4"
+    },
+    {
+      "id": "CAM-A:long:f1438",
+      "f": 1438,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "997b3a744ab51bda00171a9afef4ac57334fab2942929e4358131b2ce58ce088"
+    },
+    {
+      "id": "CAM-A:short:f1438",
+      "f": 1438,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0e0f2156e5c77aeb4f69bbaf97a575a5f3e4b12f05046d3ce08c35ad1f920953"
+    },
+    {
+      "id": "CAM-A:long:f1439",
+      "f": 1439,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c356e200ddb2f4320f857163ff717ee037a37419e63c85cf69ce081c9cdc0147"
+    },
+    {
+      "id": "CAM-A:short:f1439",
+      "f": 1439,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "00d4c33efd8ae3b9df4f4c81dc5b0fe25e4180f86f2bb9e6d5b6c117d84e1711"
+    },
+    {
+      "id": "CAM-A:long:f1440",
+      "f": 1440,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a7e018cc992c2a9984cd05ddfcfe71b936ef298c9661fe4c3f19a0d5e183eb26"
+    },
+    {
+      "id": "CAM-A:short:f1440",
+      "f": 1440,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "5e6057a0135d48fcf78237b149edec6a1065448f16a2cc530e39f1d7a9c9ee71"
+    },
+    {
+      "id": "CAM-A:long:f1441",
+      "f": 1441,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d363cc26033073ad4e05df581be496743320ef0f1d40eaef2e0c448d215ef912"
+    },
+    {
+      "id": "CAM-A:short:f1441",
+      "f": 1441,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b89f2c804200bc2a60d5c55b58990a846deecff06c2dfb6c08d74846507056f4"
+    },
+    {
+      "id": "CAM-A:long:f1442",
+      "f": 1442,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "2cd1aa86dcbcf6b1c15813a51d875b3d7eb51d9823e5369f5fa4dfa6460661d6"
+    },
+    {
+      "id": "CAM-A:short:f1442",
+      "f": 1442,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3e0b4f1b630e8744ba325f1434c9a189b6d2cb8dbb82929e38d4d7506cac8d35"
+    },
+    {
+      "id": "CAM-A:long:f1443",
+      "f": 1443,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7f595ac62ac2eb36026682f29566619044de317005caf1673ff62e38dd73c3d0"
+    },
+    {
+      "id": "CAM-A:short:f1443",
+      "f": 1443,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b81296dbd6c8a9f05bdafd2cbd6b9ed11e611ab126a7eccc9d9b18d28a1f535b"
+    },
+    {
+      "id": "CAM-A:long:f1444",
+      "f": 1444,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d43e9387332b6223f4fbd78c1371bcc491a65b93a3623ed962da259b9d5bb33e"
+    },
+    {
+      "id": "CAM-A:short:f1444",
+      "f": 1444,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "17acef2403ba4551a03f8db899af38347e9f498d4380145184f3089940c24fe4"
+    },
+    {
+      "id": "CAM-A:long:f1445",
+      "f": 1445,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d69c1f0a153e2956de64aee2ca56cd354d301c97082ae4566bede5ae963be483"
+    },
+    {
+      "id": "CAM-A:short:f1445",
+      "f": 1445,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4ddb9f87b8bd88d0178ccee6dcb9d135ad1b750393d40cab3254d7cf8b1d8c23"
+    },
+    {
+      "id": "CAM-A:long:f1446",
+      "f": 1446,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d692f6d7750a571b797f4cdee71eee34618845ce1629c9e3469e2adf06cbd9e3"
+    },
+    {
+      "id": "CAM-A:short:f1446",
+      "f": 1446,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f827ce0ed2d9100ca89d6aa63917cf7cfed90cfbad84fc537a9ad8c2322f5082"
+    },
+    {
+      "id": "CAM-A:long:f1447",
+      "f": 1447,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0f89ee023547095b3f36dc14423ff9f89d807d3db1b33bfcbbaec0c8abf453af"
+    },
+    {
+      "id": "CAM-A:short:f1447",
+      "f": 1447,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4be3f83ccd37fa75b95e038f67cddaa2474e08c17da879048a6a48f6eb90f026"
+    },
+    {
+      "id": "CAM-A:long:f1448",
+      "f": 1448,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b6ffa0f2133d1d6ae749ba26a7633164c1626fa11898b28ac77bde58e1eb79d5"
+    },
+    {
+      "id": "CAM-A:short:f1448",
+      "f": 1448,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f1a060f28484ed8b965530bf11c8a56af8ecb8ec4c65c6763378ddc90632bcc3"
+    },
+    {
+      "id": "CAM-A:long:f1449",
+      "f": 1449,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a59caa5d70960de30245b09eab71a61170360ef418ca732e6671ddb5da384ff4"
+    },
+    {
+      "id": "CAM-A:short:f1449",
+      "f": 1449,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b854fcd5a79808eacfb17ce08b2f2506e93b2e52707ab7c1594c8c6f6926ddc5"
+    },
+    {
+      "id": "CAM-A:long:f1450",
+      "f": 1450,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a9618d563c1897a503516b14a2266465df37e7ff013517565aedd3e0efe4e2fb"
+    },
+    {
+      "id": "CAM-A:short:f1450",
+      "f": 1450,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0f9a1c6d135b5f13134104bab0b528b305c937aadb02861dde0ece31565e5655"
+    },
+    {
+      "id": "CAM-A:long:f1451",
+      "f": 1451,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "12975bc8a4ba812c8dfdf0ad7c341a9a9dbd5c748cae6114bb90d3580297776b"
+    },
+    {
+      "id": "CAM-A:short:f1451",
+      "f": 1451,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9582da6721e993c8d9f46d12546cdbfa5c91d8986d57855fbebaa28b058f30c4"
+    },
+    {
+      "id": "CAM-A:long:f1452",
+      "f": 1452,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d610a1f6d620334d36d76ed99c2231b57eb801a06aa8caea4bbeb6249d862d1c"
+    },
+    {
+      "id": "CAM-A:short:f1452",
+      "f": 1452,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "1bbf6ed5a31cae43cccacc14217e8058b06ee8cdd0d75bcf74ef2d4a0aa7ff51"
+    },
+    {
+      "id": "CAM-A:long:f1453",
+      "f": 1453,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "17777d30c2639eaf24aa4093802216fd4be501c9edfdfa02480fa47117efa9b5"
+    },
+    {
+      "id": "CAM-A:short:f1453",
+      "f": 1453,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "918c786a31e21b3e5d4f7fa9d4e3c21a78b33f048e0b36e01a4757280f1f0600"
+    },
+    {
+      "id": "CAM-A:long:f1454",
+      "f": 1454,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "595b7ebd7fa3fca7573c56424bc2fc43e20aa84f8f5a804de9f4365ba5c075b6"
+    },
+    {
+      "id": "CAM-A:short:f1454",
+      "f": 1454,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9554c51879eda8d850e4e2e5056ec60b1607080e234b142871d68e909ce78663"
+    },
+    {
+      "id": "CAM-A:long:f1455",
+      "f": 1455,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f15724a57da276dc5ea21053b349d37d8a9a2376e056daf6ada1996d7ea09446"
+    },
+    {
+      "id": "CAM-A:short:f1455",
+      "f": 1455,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4e0a584d8821103c749c216df9344a1955b3463a7724824444e253c04dd33353"
+    },
+    {
+      "id": "CAM-A:long:f1456",
+      "f": 1456,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3216cec1bcc724acc8384da3b39b831547eeb945dee5702b0c5ea5c6ff1dccb6"
+    },
+    {
+      "id": "CAM-A:short:f1456",
+      "f": 1456,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "652c0944c5b2f0d478c8d6408485543b53f3e403f2b71ac5bc64bab17f86c6e5"
+    },
+    {
+      "id": "CAM-A:long:f1457",
+      "f": 1457,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0a61524ad2291a30bca10f057c37439254cdfd8dd2821cb3981786ce2ec31194"
+    },
+    {
+      "id": "CAM-A:short:f1457",
+      "f": 1457,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4766a61e9b4a9e79495a2f6bb23a0dd0d175d2d6d0786367b6107c51fe1d1eab"
+    },
+    {
+      "id": "CAM-A:long:f1458",
+      "f": 1458,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "85cad1fda002ed7b2226484cc23d796dc59ca517e8723012d4cbee960d8823ac"
+    },
+    {
+      "id": "CAM-A:short:f1458",
+      "f": 1458,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3b54e20a31d67725b3a0e078a8664f482d5f549377ff8982252a269fc7337283"
+    },
+    {
+      "id": "CAM-A:long:f1459",
+      "f": 1459,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d1f8aa3de2f0eac6c78cb0753ae9b5e5368edf507ef84a823df9c5103902b41c"
+    },
+    {
+      "id": "CAM-A:short:f1459",
+      "f": 1459,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "cce06524f0f81defcdb37611793e5510d74bfc9e8b7916a92119f33f108b072c"
+    },
+    {
+      "id": "CAM-A:long:f1460",
+      "f": 1460,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "398070d4c8add365c62af4eb0fc9dc4329a04971974c57d1aa780461cf1f7c15"
+    },
+    {
+      "id": "CAM-A:short:f1460",
+      "f": 1460,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b84ed6c89fd255a38aec3f930c66c74b99ce78100d39ccc1861856315828f0c1"
+    },
+    {
+      "id": "CAM-A:long:f1461",
+      "f": 1461,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "77a296f43ffdc7ddfd26f37c128cfd74a550ca42571aaa6898bf2a9ad1ccae56"
+    },
+    {
+      "id": "CAM-A:short:f1461",
+      "f": 1461,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ffffe61a397e733acf0efc6597f71df9c445a02079677dd0c2df91c44b2422f6"
+    },
+    {
+      "id": "CAM-A:long:f1462",
+      "f": 1462,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a70f13c71ebc5bfc26deb46aaf47f060c637c3392d67d2fb5c2f92c4ef5a5e83"
+    },
+    {
+      "id": "CAM-A:short:f1462",
+      "f": 1462,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "049eacb4544926230d383c00f4a695a1524f6db2ceb26235569bfa616728dc75"
+    },
+    {
+      "id": "CAM-A:long:f1463",
+      "f": 1463,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "5b67ecd16c24671bd0ac963b31205ac997d8520ce4fa95ec1866535f7af34bd2"
+    },
+    {
+      "id": "CAM-A:short:f1463",
+      "f": 1463,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "47c844e31a9709849c1f674a3021c3328e4584ec3faa83b144dbdc800ff5b828"
+    },
+    {
+      "id": "CAM-A:long:f1464",
+      "f": 1464,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "1ca0723733df352fba2692bfa75571df95d6ea45cfe002d1eb1cb6d062f88db1"
+    },
+    {
+      "id": "CAM-A:short:f1464",
+      "f": 1464,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "19029457e2ee2db2e6d62a7ffd71888c88c1abe93c72a2cbfa7cb2dcc8172438"
+    },
+    {
+      "id": "CAM-A:long:f1465",
+      "f": 1465,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "9dc6c3fe7e527903568ada5dae4f247081fefacbb133041f0735c24ae0e2b774"
+    },
+    {
+      "id": "CAM-A:short:f1465",
+      "f": 1465,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "298ccf0b88c531e6e946f144ac9a25457231d60f204aec9f919f2c51b974d158"
+    },
+    {
+      "id": "CAM-A:long:f1466",
+      "f": 1466,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bdee3a3a54070c06a51ffa6a6f2143aa406b44b37140435a281c89f0a7df637e"
+    },
+    {
+      "id": "CAM-A:short:f1466",
+      "f": 1466,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "515052e5f480381b3064ae630ccbde90d9d8b743d06205bfdb19467a20559889"
+    },
+    {
+      "id": "CAM-A:long:f1467",
+      "f": 1467,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c8b7460ee74dcbbc73f0ec370386eebc2c556973b227f9477105ecaf8a51ed4e"
+    },
+    {
+      "id": "CAM-A:short:f1467",
+      "f": 1467,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9e76d8a4399848648344cc07a8ae594463f02fb7d4f664ed454f63d3ca4ce6ab"
+    },
+    {
+      "id": "CAM-A:long:f1468",
+      "f": 1468,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6b8ec018d6e41ac29d75c36e74e10be7a14d0678654a3298251cf0f3247b5320"
+    },
+    {
+      "id": "CAM-A:short:f1468",
+      "f": 1468,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "73e5ac0bf6784e08a4f32f613217ca4b9481665e94427527427b4bb13a241682"
+    },
+    {
+      "id": "CAM-A:long:f1469",
+      "f": 1469,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "9b8f245f14a68d07eae4970dd5d836525256cd1a272c8ccf46672e5512724c27"
+    },
+    {
+      "id": "CAM-A:short:f1469",
+      "f": 1469,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "52e6463f4d02e01ad641643dad0c725c39c2e6fd7c1a67ef89818475557e02f8"
+    },
+    {
+      "id": "CAM-A:long:f1470",
+      "f": 1470,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "5cb29bef7169d1d7e389e214bdc949a203bcf3edd68dd9d588c0be09b87146c6"
+    },
+    {
+      "id": "CAM-A:short:f1470",
+      "f": 1470,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "60ec424fcfacc6302ed91a3e5d754ccba2b222e3422cd121f0bb8836410f6bb6"
+    },
+    {
+      "id": "CAM-A:long:f1471",
+      "f": 1471,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "595d295c991b108a14053dd27f862ef50aa861175b2cc7b90a3372d82452bafc"
+    },
+    {
+      "id": "CAM-A:short:f1471",
+      "f": 1471,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "717a9e5818dd8c8b8329d1da0acca498d0de3174925149b0a59d83bccd586a4a"
+    },
+    {
+      "id": "CAM-A:long:f1472",
+      "f": 1472,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d0a05293c583e45d218292e6c61e4f4ac84c5a09b1dd1a9cf2aec3be8c7f8b19"
+    },
+    {
+      "id": "CAM-A:short:f1472",
+      "f": 1472,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9e00d7c27561ad6925764b38f0ce53d9d88f2bf761cb3a567f954c2d956d6009"
+    },
+    {
+      "id": "CAM-A:long:f1473",
+      "f": 1473,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "75a7bc8ef4fff28b608216b55143819ba232137f478f1c19d6c0a98965f55a43"
+    },
+    {
+      "id": "CAM-A:short:f1473",
+      "f": 1473,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "57e77c4449852e84c2b833b1d33d8ff18864e2e18922a6f5dba26c867c994259"
+    },
+    {
+      "id": "CAM-A:long:f1474",
+      "f": 1474,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8ba13d92785a48ac05dcf18785e3786d3335b44164a9cab18fd4c259fd413089"
+    },
+    {
+      "id": "CAM-A:short:f1474",
+      "f": 1474,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "684adfb0416c95dfd69e5fc3303acd089eb92a38bd89156f7dac5c4e61e7b3d6"
+    },
+    {
+      "id": "CAM-A:long:f1475",
+      "f": 1475,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3ad705553baba22f179ef9ad9d0d4919fc7f5aba1abe1053d8564b14de2c3416"
+    },
+    {
+      "id": "CAM-A:short:f1475",
+      "f": 1475,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4e5fe58248887b5e83793982d0423aa58f49e3eeeab8b05d566b2d411bf1a0e3"
+    },
+    {
+      "id": "CAM-A:long:f1476",
+      "f": 1476,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "26349c0d828d5d1a81d1b70d8742408943c42379762b6d265a6ecb3bff75a3c7"
+    },
+    {
+      "id": "CAM-A:short:f1476",
+      "f": 1476,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0072aa256ad80b087629ffca82cf5ebf04f4200ae02f44e6ac5fde4dc93bce53"
+    },
+    {
+      "id": "CAM-A:long:f1477",
+      "f": 1477,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a3fe49daffc3ad3ae89f8948e4cfa25cd287a5cac5a08ee64511281843622ecf"
+    },
+    {
+      "id": "CAM-A:short:f1477",
+      "f": 1477,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "80b1382a627e17d6fcd0de5f66fcbafafe455c03251d64592570a2ef93d92d8d"
+    },
+    {
+      "id": "CAM-A:long:f1478",
+      "f": 1478,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "9da1666968d643807c62b6d780d74cccb9e9ccea5619ed92aa5771a0b8f0e2e4"
+    },
+    {
+      "id": "CAM-A:short:f1478",
+      "f": 1478,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7c3137fad6837b7e3a133b1a2d99940ee53afab7abcac331b23b455adc563377"
+    },
+    {
+      "id": "CAM-A:long:f1479",
+      "f": 1479,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7a84e42a883233d051eb14cb81e0dee31046e27dde61f420e2aeeca2ad27e1d1"
+    },
+    {
+      "id": "CAM-A:short:f1479",
+      "f": 1479,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b6c436a1bb29c5ca700582214bf5c7a57eae45ccc567833d07245fe0e492d2ff"
+    },
+    {
+      "id": "CAM-A:long:f1480",
+      "f": 1480,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fac9b7470e683335e8c007651044ce6cc1296194253bf42c830499bbe0828440"
+    },
+    {
+      "id": "CAM-A:short:f1480",
+      "f": 1480,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "975daf0146ce0f47a1fa809031501d37c7bb37a0fbd60b167c4a272e18797dfc"
+    },
+    {
+      "id": "CAM-A:long:f1481",
+      "f": 1481,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d1ed0eb57232386818f57c282b0c56a292ec13a1f60905d299e44eb068d18adb"
+    },
+    {
+      "id": "CAM-A:short:f1481",
+      "f": 1481,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b4e64dd3354d6027df8a0240d7dd9f98f77c86fba63771eef2b2001ea7a3856e"
+    },
+    {
+      "id": "CAM-A:long:f1482",
+      "f": 1482,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bf86d76f6ade53e0819610062f9181857b97a22ae6c406307a175052cc0a4ea4"
+    },
+    {
+      "id": "CAM-A:short:f1482",
+      "f": 1482,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "dec62420f2686d5250c516866d6a44af3bddc854d60056b72ee580b3dfd91b20"
+    },
+    {
+      "id": "CAM-A:long:f1483",
+      "f": 1483,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "215d57146ca29e3dab9a3aa61d9fbbf882f22dda7216456c21d5d51c42770acf"
+    },
+    {
+      "id": "CAM-A:short:f1483",
+      "f": 1483,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2857e2cdecf1422ecc8c826b6deee88c64c80835897a58622949be560cb16c35"
+    },
+    {
+      "id": "CAM-A:long:f1484",
+      "f": 1484,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bbaa8ccc2f1c24a879b376b444ffb7e1b66778b2d0371d6a7f349359f97d9554"
+    },
+    {
+      "id": "CAM-A:short:f1484",
+      "f": 1484,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "90ab50118c2610c907fc104eca599a4d855b608a29fc8b530e13f7c68584ab46"
+    },
+    {
+      "id": "CAM-A:long:f1485",
+      "f": 1485,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "89ff58b9cfbb9eaedce074993db5a21926c5a2b59940cd0b931c71d054f1c541"
+    },
+    {
+      "id": "CAM-A:short:f1485",
+      "f": 1485,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0b4202c2e9e0b2603e83c0071fa63e5ed004fff730b71662f55cd20bbdfa53ac"
+    },
+    {
+      "id": "CAM-A:long:f1486",
+      "f": 1486,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "2544450b767363b24ddd54c06156fbe0b1aa417895a315963ff0518ec172dbf2"
+    },
+    {
+      "id": "CAM-A:short:f1486",
+      "f": 1486,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "1d556ebfbc94c5744a3bc72707d20b93ee49a017c0d09f483daea8989291ab5f"
+    },
+    {
+      "id": "CAM-A:long:f1487",
+      "f": 1487,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "009114351e2fe7662bb8d6ce73c979dd982ca8fa391e504d5a60a61b10bba41d"
+    },
+    {
+      "id": "CAM-A:short:f1487",
+      "f": 1487,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "716972f670f2aee482c3aba444281f47bad7d692a26ae7e60c15975206a18181"
+    },
+    {
+      "id": "CAM-A:long:f1488",
+      "f": 1488,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3cbac3e15ba860fed493bc306c79259d4b15185e59ed727f5a10745e18a52b5b"
+    },
+    {
+      "id": "CAM-A:short:f1488",
+      "f": 1488,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "c422f0824e3e47fe176d1c4b61a299c5556e3a61072c43c3188d15ef632ddccb"
+    },
+    {
+      "id": "CAM-A:long:f1489",
+      "f": 1489,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "09c40987dc5897ec59d2bf829e38f48ab84e56e6f84d9cacc909200ef9129d41"
+    },
+    {
+      "id": "CAM-A:short:f1489",
+      "f": 1489,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "23220eee09ac8bea99fa092469b7934c3879b2faf4004fb128eb72dc6bd804fa"
+    },
+    {
+      "id": "CAM-A:long:f1490",
+      "f": 1490,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "85bfee576c4ad2f3124e7ac07558271518634658daf3b07ad3f99b59baea414e"
+    },
+    {
+      "id": "CAM-A:short:f1490",
+      "f": 1490,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "b5835bef105d9b93ccfeb21cf1002d7cf6a958930c610d1358a942f8ee061a2f"
+    },
+    {
+      "id": "CAM-A:long:f1491",
+      "f": 1491,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "1159d44550aa28b34f20f0aac16945c829a6d30f4cffe50935e2093c142f3800"
+    },
+    {
+      "id": "CAM-A:short:f1491",
+      "f": 1491,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "f85e652917fec3d7d55befe5071b3afe39b0662198f11c29da97481859a4127c"
+    },
+    {
+      "id": "CAM-A:long:f1492",
+      "f": 1492,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ae9a4c6d0f9e4cc4613d3850e94ac3e4db9e81a23da6e302d9ad4d2eaf64d810"
+    },
+    {
+      "id": "CAM-A:short:f1492",
+      "f": 1492,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "6adc7457e0a36a1907fed1139626769bc1cdb9bc5a611082d24156a676cd9b9b"
+    },
+    {
+      "id": "CAM-A:long:f1493",
+      "f": 1493,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3137394934f0e970c529f2ce0ffe320104dfb8f2a10e076c08bdc9d58016eaec"
+    },
+    {
+      "id": "CAM-A:short:f1493",
+      "f": 1493,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "5c902f9ceea22925e362de824955eb8cb283fa7c252bfdb35699ed4b62a6bdcf"
+    },
+    {
+      "id": "CAM-A:long:f1494",
+      "f": 1494,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "156ee3a5781dda3d808c0e45b1159c6a8e382727d3abef7aefb08e77bcca60b5"
+    },
+    {
+      "id": "CAM-A:short:f1494",
+      "f": 1494,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "1f91058e18f54a9bdf852f16e056ec6092984d4198749fec69a7ce36d63efa69"
+    },
+    {
+      "id": "CAM-A:long:f1495",
+      "f": 1495,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "cd7983f2443bb80f16334d444d1d598df12b639199cee2c671550a6bf02cc3ce"
+    },
+    {
+      "id": "CAM-A:short:f1495",
+      "f": 1495,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "344b66953b5995634b910eaf7acb9296c33fa439761a7ca6133a9fe031cc9c0b"
+    },
+    {
+      "id": "CAM-A:long:f1496",
+      "f": 1496,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a5e359da744d0258e1395409736e7c040da0647d630face851bfed3c1de8bbff"
+    },
+    {
+      "id": "CAM-A:short:f1496",
+      "f": 1496,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "eb1125c6829fedce1122e1ef6f517efe06430a9c93320334bb889ca3079e55b2"
+    },
+    {
+      "id": "CAM-A:long:f1497",
+      "f": 1497,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a16d39ea75a36e8ad39afaf2e04991ef32e660d4d6667113ac500a8b0eb88b17"
+    },
+    {
+      "id": "CAM-A:short:f1497",
+      "f": 1497,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "a7aab44d5719168b8f16a513fcee328ee1cb336d463fbb2e18c1d107f39750a8"
+    },
+    {
+      "id": "CAM-A:long:f1498",
+      "f": 1498,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6c58a764942f6f6e4251eeb9d3fd1e0f9d8ec29064dd3459098215c17fc82dc2"
+    },
+    {
+      "id": "CAM-A:short:f1498",
+      "f": 1498,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "91a1410196c0ffd1b77f452d62e1815116f3b5b91f5328120ec392533ea4fcae"
+    },
+    {
+      "id": "CAM-A:long:f1499",
+      "f": 1499,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e45921075963ff6d742eb3a8304282ce159b14a3893c3c85c90b1546c10424e7"
+    },
+    {
+      "id": "CAM-A:short:f1499",
+      "f": 1499,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "d0ee6b64604594357cf3ed4ba0099f1520569841e44c2de4aa4eca63bc9ef784"
+    },
+    {
+      "id": "CAM-A:long:f1500",
+      "f": 1500,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "73e4cd77e87a03342f3f81b4fcd40212aeab09d0df28a74c3d5dd1e608a74d8c"
+    },
+    {
+      "id": "CAM-A:short:f1500",
+      "f": 1500,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "540842574c844b477e5610b36150453385a1453b4fadd0bb37ba22d1fd651907"
+    },
+    {
+      "id": "CAM-A:long:f1501",
+      "f": 1501,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "dec4928d5be8fd88c310a3e0717ba6074e40c27753473c3ca648dfcc1ad02aec"
+    },
+    {
+      "id": "CAM-A:short:f1501",
+      "f": 1501,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "bdfe53a22253232ff566e52d62ea655910f9a1e57c83c570ab7009ce2cad37f6"
+    },
+    {
+      "id": "CAM-A:long:f1502",
+      "f": 1502,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a5ed4b36f8083e39944cc502d3cd825aa1e88006a77067005755bfcbebdc2619"
+    },
+    {
+      "id": "CAM-A:short:f1502",
+      "f": 1502,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "acd59bc87b520faca3ee745e7b3e2cad28bcdfcff64dbec98912fdb34a620551"
+    },
+    {
+      "id": "CAM-A:long:f1503",
+      "f": 1503,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "4d745062bbc44469ffa586e0bf1c400f58c2cd3ac9416c2ade750b8b10aeffc0"
+    },
+    {
+      "id": "CAM-A:short:f1503",
+      "f": 1503,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "a4d1ac1d58fcd76577f77f746894b8b31cfab067000d45050c4c2bf86e6e56eb"
+    },
+    {
+      "id": "CAM-A:long:f1504",
+      "f": 1504,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fdbcf8fdb68bf3652dffeaf7b6b779a84cc944a88bd3ec623c2c1a289361389b"
+    },
+    {
+      "id": "CAM-A:short:f1504",
+      "f": 1504,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "e009f3031f53b69d69a84ee4d81add80ccfa5cf6f2381501f17a44d9211f50c1"
+    },
+    {
+      "id": "CAM-A:long:f1505",
+      "f": 1505,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "2252819375164d7732c77dd829d53b2094724e430e435b37f350d57aa4600232"
+    },
+    {
+      "id": "CAM-A:short:f1505",
+      "f": 1505,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "7ef5ad0141984e206d1cf50cbd76415fde633b270b196e2eedfbd4e333e55ede"
+    },
+    {
+      "id": "CAM-A:long:f1506",
+      "f": 1506,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a5ff7adcd5aa25393aa617d73f3d09b341f894c576dc1da1c5f8c71fccc086a7"
+    },
+    {
+      "id": "CAM-A:short:f1506",
+      "f": 1506,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "617d3e5536719c635e42bee8d9b74b161f2f7a86670694a9b9f600fcca753612"
+    },
+    {
+      "id": "CAM-A:long:f1507",
+      "f": 1507,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "abd6695a13653e45bc227c306495e527b256ad126ab62452a86752d77b3a4dd2"
+    },
+    {
+      "id": "CAM-A:short:f1507",
+      "f": 1507,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "88f3b313579e1b506210994fb0ff76df19086aaa138d260bb75dba5741b9d234"
+    },
+    {
+      "id": "CAM-A:long:f1508",
+      "f": 1508,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e0b812d778d2ef9520ae1523a4ef2aaef7ea2cde9f145e7ef9a136f1a3f1cfec"
+    },
+    {
+      "id": "CAM-A:short:f1508",
+      "f": 1508,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "e9be33b586ff3b1cb4c44ed3fa260e77ff5e562b429a4f4f3f37514daebb7680"
+    },
+    {
+      "id": "CAM-A:long:f1509",
+      "f": 1509,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "cc1aca280d3da5be6e0558cc9dad821c04227f5343158db0c630ac42c92a481d"
+    },
+    {
+      "id": "CAM-A:short:f1509",
+      "f": 1509,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "c695222d76f22faee637e651e7550f37153474e961f33d8124942aeec3b45ab2"
+    },
+    {
+      "id": "CAM-A:long:f1510",
+      "f": 1510,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "161275327378686bb8b989531d9a4d2fc8b2c59157e4745c386416f43ca902ff"
+    },
+    {
+      "id": "CAM-A:short:f1510",
+      "f": 1510,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "8d5a072e38e65fc4149b4ff157f2bfe68e7f7fb40b6f87728ffc1396a0b23cb5"
+    },
+    {
+      "id": "CAM-A:long:f1511",
+      "f": 1511,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "76347d3a8d43d1783e06f6edcd5137299e1449f970afc7352160582f09146295"
+    },
+    {
+      "id": "CAM-A:short:f1511",
+      "f": 1511,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "dropped",
+      "sha256": "2093d97478a679cf47985dc2d3cf2e29c6fb4bdcfd1354ad3dfecd08330e7448"
+    },
+    {
+      "id": "CAM-A:long:f1512",
+      "f": 1512,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "da0b4fe1f8678a78f832c54789be2b173c1bbb50c52b5b560abb5eeb4ba60175"
+    },
+    {
+      "id": "CAM-A:short:f1512",
+      "f": 1512,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9e0bc1c6ee17c79ab594b4175fa1b3a0d753d82d85f957850aa5bae3ebcd749c"
+    },
+    {
+      "id": "CAM-A:long:f1513",
+      "f": 1513,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e6e84ff9f9454062f4338dfd3314ee728982518cb8b771d61f86dc27101baa90"
+    },
+    {
+      "id": "CAM-A:short:f1513",
+      "f": 1513,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9f7fa75903131f71f1e15d3a9b35e70e2e0e477048025388de469a24c4ad2c90"
+    },
+    {
+      "id": "CAM-A:long:f1514",
+      "f": 1514,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a939e6647db4f2367e1ffd493e74a7ffb3187616e5e4893b7abff4d900a18a71"
+    },
+    {
+      "id": "CAM-A:short:f1514",
+      "f": 1514,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ab048a8a142774b60f59370f16b70c1f9834bec2ce4f8a3aff90857f9e834e26"
+    },
+    {
+      "id": "CAM-A:long:f1515",
+      "f": 1515,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "066cdabbf7e099645f033e9c6029abfebd62969cdba26521b5eb6c6a417f8425"
+    },
+    {
+      "id": "CAM-A:short:f1515",
+      "f": 1515,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ced83ac2187ad1d07a8e1acfd4b70b73d1e259a51ad08d839f96502791cccb6f"
+    },
+    {
+      "id": "CAM-A:long:f1516",
+      "f": 1516,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "beca891dd645d58bf4edcaa04d24601569540835e0e88a0f72bbb404f8d912ae"
+    },
+    {
+      "id": "CAM-A:short:f1516",
+      "f": 1516,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "480d62e844d4d7dcea9f338b10bdadcee4264dcbff3f77a2fa447b7f742e17f4"
+    },
+    {
+      "id": "CAM-A:long:f1517",
+      "f": 1517,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "463de50f4b65a8d221c3fe4946976bbfa08f070ea585374e1855e4645ce0dd62"
+    },
+    {
+      "id": "CAM-A:short:f1517",
+      "f": 1517,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b23d4ebdbcbf136c99c3dfdd0f0fe82db40fe7dca53238c0a9f4b11479e5ed50"
+    },
+    {
+      "id": "CAM-A:long:f1518",
+      "f": 1518,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "624b6cb76d6df020eaa312e6e89f2972059bcf868814ff2ec786068cd76fbfde"
+    },
+    {
+      "id": "CAM-A:short:f1518",
+      "f": 1518,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7f763c6f2d82b4ab88c3195ba9055beea00d5c3456514ca9ffa2dafb27f32b4b"
+    },
+    {
+      "id": "CAM-A:long:f1519",
+      "f": 1519,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bb1b355761a9318bb0579968b32c9c614949455697915da9c3cbe0509f8044bf"
+    },
+    {
+      "id": "CAM-A:short:f1519",
+      "f": 1519,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ec9ff3c962ff8d7b3967379eaf47acc420cac81d816537c0c1dea58db4096400"
+    },
+    {
+      "id": "CAM-A:long:f1520",
+      "f": 1520,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ab81c33be2db57f3b70ee5036464ae02ebe05e57d1fed56d61335f899a5259bd"
+    },
+    {
+      "id": "CAM-A:short:f1520",
+      "f": 1520,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f69c2710e570b1d15e411dc4e81fe0687493a4f6931bb99684ffe66d3e239d63"
+    },
+    {
+      "id": "CAM-A:long:f1521",
+      "f": 1521,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "31c4caa4c5005c1b4b09e586906dc1712ce1ab805730dbcc61c84126b59983b5"
+    },
+    {
+      "id": "CAM-A:short:f1521",
+      "f": 1521,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "69f7536141e0e25c85e56428d5f1ef78a3835889439601ed47f24cfca321a15c"
+    },
+    {
+      "id": "CAM-A:long:f1522",
+      "f": 1522,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "518acc89bffe6e51f5e83ff67114dd3716e985d4e8fe8dd04a3ccf121e91379d"
+    },
+    {
+      "id": "CAM-A:short:f1522",
+      "f": 1522,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bcdbe8c52566f9f0d54da28c3bb8df566ad0ef68b06fab97989f4fa13ab2457e"
+    },
+    {
+      "id": "CAM-A:long:f1523",
+      "f": 1523,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e4a845a15ea52459641543cd5d5405ecaf448b5a5edef8a66f1f091f6a751168"
+    },
+    {
+      "id": "CAM-A:short:f1523",
+      "f": 1523,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "32144b561515040e599d34e27a7299365dc0a803590b7dbfd17b06fa1c34a5f4"
+    },
+    {
+      "id": "CAM-A:long:f1524",
+      "f": 1524,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "9df0ac4bdb2e453a513d192e562d9a25a81a219260ac2a6bf6934181a351f174"
+    },
+    {
+      "id": "CAM-A:short:f1524",
+      "f": 1524,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "36ddca2c53100a1d5e5e1f0005d2c732765b79d951586fe2f46dc2e5291c2f9b"
+    },
+    {
+      "id": "CAM-A:long:f1525",
+      "f": 1525,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "4abef5bb23b568aab5b5bf2e3a3eaeb8ddfd895eca2d26303c46ec8756c59d22"
+    },
+    {
+      "id": "CAM-A:short:f1525",
+      "f": 1525,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "5ce26d115012c6ea5ee219000e22890c337e0d717248c640360fa874f9d4ac95"
+    },
+    {
+      "id": "CAM-A:long:f1526",
+      "f": 1526,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e5451ac330fbb8efee3f8e309d067a36f4905d6408f995819efeca39bca03c3c"
+    },
+    {
+      "id": "CAM-A:short:f1526",
+      "f": 1526,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "16d3eca6277221b8987eae6a736ad3ad7847781e4cad22d718afbf4c1220eceb"
+    },
+    {
+      "id": "CAM-A:long:f1527",
+      "f": 1527,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e79ebd83232f6272155fe4636dd8622b82307bd07a49eba70ca62372dac2fa65"
+    },
+    {
+      "id": "CAM-A:short:f1527",
+      "f": 1527,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b6eccb0bea669c3017055fa0b60ad81d7982d08398e14e073278038814da3f4a"
+    },
+    {
+      "id": "CAM-A:long:f1528",
+      "f": 1528,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6b8e6ee22f6c47102f0f42efd54d2c3269a1edd3aa21919807c879bd43c2d32e"
+    },
+    {
+      "id": "CAM-A:short:f1528",
+      "f": 1528,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ef4e64d62067f60726b2e18fdbf02e693dae5ab83984e5bf8be9cacc1e0f1681"
+    },
+    {
+      "id": "CAM-A:long:f1529",
+      "f": 1529,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "1607990dec27d3411f559a08432bebc34f09b81d457fe47ad7a715c55f75b370"
+    },
+    {
+      "id": "CAM-A:short:f1529",
+      "f": 1529,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bb5b49d0b3b416eed9debee3764dc62b5d414083e2ffe4f5268c37ad40e90ee7"
+    },
+    {
+      "id": "CAM-A:long:f1530",
+      "f": 1530,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e456b1c5a8d044bfadcb242f3994e3206bc608f5fad3299348e35e72b3f56c73"
+    },
+    {
+      "id": "CAM-A:short:f1530",
+      "f": 1530,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "945942c96f411335b2b2e335f153ba75a863fede708c31db3347d013400d5e1c"
+    },
+    {
+      "id": "CAM-A:long:f1531",
+      "f": 1531,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c281c60e24327528c4e30074da80e34e2f7ff83509ddf5b7ad4b018d2bff607a"
+    },
+    {
+      "id": "CAM-A:short:f1531",
+      "f": 1531,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "34716c0d8e5e21c0a3731616f68941e4eba1db6bacea4ad8385a161d0294639f"
+    },
+    {
+      "id": "CAM-A:long:f1532",
+      "f": 1532,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "13239c829417a5eaaa4943d1bac0b040814725f3badea01a569c40053e2ae726"
+    },
+    {
+      "id": "CAM-A:short:f1532",
+      "f": 1532,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "170ea77fb0dc7f2cb70fe1d41aea3a8e08595a36c2eda7605e96dd95b68fc126"
+    },
+    {
+      "id": "CAM-A:long:f1533",
+      "f": 1533,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "63860e3cabddf4576bc74bc361984f40d25b7ce0e1e548a3cb6387097bd9bd4c"
+    },
+    {
+      "id": "CAM-A:short:f1533",
+      "f": 1533,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "36898b08e4af3855c8894c4df1f8e66697180d4b76105f294228fdca649bdc85"
+    },
+    {
+      "id": "CAM-A:long:f1534",
+      "f": 1534,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b7e340d11e356470084142fa3dc012ce5443b41b4f4957c8f5b317f42a008d5c"
+    },
+    {
+      "id": "CAM-A:short:f1534",
+      "f": 1534,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "931a4624aa0fa553f14343b6c25466b9963612da425aa43d6a84c2d9f15a8190"
+    },
+    {
+      "id": "CAM-A:long:f1535",
+      "f": 1535,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "9ca154741fc418c3ab857e135a6301865fff622302d4e3ba935faa2e5929aef3"
+    },
+    {
+      "id": "CAM-A:short:f1535",
+      "f": 1535,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "044fedbdf7b61b3d0cb98825d58756ba37dc820e9f07a6ca40288e44d671d329"
+    },
+    {
+      "id": "CAM-A:long:f1536",
+      "f": 1536,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3275413af4d3da230664e2bfeb7b9b0044f66fdb0ab7a1e5048f3f33c8bcc444"
+    },
+    {
+      "id": "CAM-A:short:f1536",
+      "f": 1536,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c211ccdb5c334b1c427c15699341e10ff18ce78abb8ed85a4713a55b40c27398"
+    },
+    {
+      "id": "CAM-A:long:f1537",
+      "f": 1537,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "2fc43152671c11384ce404bda71068f497a9c878163c50a57b32ec49f4d16c90"
+    },
+    {
+      "id": "CAM-A:short:f1537",
+      "f": 1537,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c626fe58e09362e35673645416022a30296123af7a91a884a37254b02c4c9fc2"
+    },
+    {
+      "id": "CAM-A:long:f1538",
+      "f": 1538,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "d48b8fe8c4c25125aa3b38297420afae1e01d350992d87fddbe267e33baecbd2"
+    },
+    {
+      "id": "CAM-A:short:f1538",
+      "f": 1538,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "39a655fb6a35badf446ba8e1c4af5705575429ebb01510113deb3b5000063184"
+    },
+    {
+      "id": "CAM-A:long:f1539",
+      "f": 1539,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "90e69a2f6befa296a30680ad6e6f50d26588f41b86fa6832da3c5e695a0e26f2"
+    },
+    {
+      "id": "CAM-A:short:f1539",
+      "f": 1539,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "579a587c0c47d7d640f479033345d113ad3e82386dd02e116ef7dc5dd5a5102a"
+    },
+    {
+      "id": "CAM-A:long:f1540",
+      "f": 1540,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ee30dd72bb260da181f10ea7880ec06f373ed3400533356794992ccc9a2ea910"
+    },
+    {
+      "id": "CAM-A:short:f1540",
+      "f": 1540,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "6f4c4296c99896f1bcf4d940d083db2b93758df9e8b2d1096971b371fd5444ad"
+    },
+    {
+      "id": "CAM-A:long:f1541",
+      "f": 1541,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "215d3ccc4cc9492f543e38bd4cee6389750484ed08a02baa14d7e2268137f9ca"
+    },
+    {
+      "id": "CAM-A:short:f1541",
+      "f": 1541,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "e498745431f50c0cbf7af3542a3c8f3ffa212bf3484041b54e577d3b57fab50b"
+    },
+    {
+      "id": "CAM-A:long:f1542",
+      "f": 1542,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "291788cf32411ca8803f70289e30c179de28147f0ff3b70ba5a02c5c0e816a0d"
+    },
+    {
+      "id": "CAM-A:short:f1542",
+      "f": 1542,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d266367283b80cc962277710622fff95087f2761b4b51f99bc605ba78735d904"
+    },
+    {
+      "id": "CAM-A:long:f1543",
+      "f": 1543,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b619c14112f522b8028fe0ca7224c2a4a225d60b31f9041f767bd022ebcee1d2"
+    },
+    {
+      "id": "CAM-A:short:f1543",
+      "f": 1543,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bac532d0b819f46d965227c15f489b2db3d13e06dbf5c469847d176d2726deb8"
+    },
+    {
+      "id": "CAM-A:long:f1544",
+      "f": 1544,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8f1151d2def56d27dc7465e899833a1c4395d8838839a8282461789b6cc3f312"
+    },
+    {
+      "id": "CAM-A:short:f1544",
+      "f": 1544,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c02b70ac2bcc7a2da76d324a93405ea7d1eb22238224018457bfd72106576eca"
+    },
+    {
+      "id": "CAM-A:long:f1545",
+      "f": 1545,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "87886e36ce5299dba1a242db95d2677d49ef7db23b5b284a4da58b2441ef572d"
+    },
+    {
+      "id": "CAM-A:short:f1545",
+      "f": 1545,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ce8312b571814ed16ef8bfb5e74b5b350b20daf3964d0a76ad92db947176db93"
+    },
+    {
+      "id": "CAM-A:long:f1546",
+      "f": 1546,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "02dc187522756096cec724d4d20a27ce4d1e568a59f48cc975edb660490a7016"
+    },
+    {
+      "id": "CAM-A:short:f1546",
+      "f": 1546,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2c0b26b001a9617fc94cafb86a6a8509f8357c520a3b5ab04332e8b4590eaeb8"
+    },
+    {
+      "id": "CAM-A:long:f1547",
+      "f": 1547,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "f327ea2f90f364bd98d37770caa3bb0d59ed40c5b55768c1535003b144a69439"
+    },
+    {
+      "id": "CAM-A:short:f1547",
+      "f": 1547,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "4e2ed89d18c317992fb103319156ffd817d93ef572859b43502a7387045e2b72"
+    },
+    {
+      "id": "CAM-A:long:f1548",
+      "f": 1548,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a54a450320858ad155ad060e6dca398297b42bc840a801926c264e74b833dbfb"
+    },
+    {
+      "id": "CAM-A:short:f1548",
+      "f": 1548,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "35a70614e86590d6e85150f25e03273c3592db023b252663e6ec5497d6d03e8d"
+    },
+    {
+      "id": "CAM-A:long:f1549",
+      "f": 1549,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a3ae2d3b1fb8ea2ec661d738daed02bc849e88330ea4c04b770b494c11d740c4"
+    },
+    {
+      "id": "CAM-A:short:f1549",
+      "f": 1549,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "705a54f27e3480440b42da6b8db4ed3b7bbea2e0419d2ea82799736c0607b9a2"
+    },
+    {
+      "id": "CAM-A:long:f1550",
+      "f": 1550,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "19a8fc7d10fb76f5684f43390765764384c6236747fe0133f6a131778650accb"
+    },
+    {
+      "id": "CAM-A:short:f1550",
+      "f": 1550,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "925bd9f72473b0000227b3deaf9136cf06034bb8c8bc60e12952a734b4d8e959"
+    },
+    {
+      "id": "CAM-A:long:f1551",
+      "f": 1551,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fd3670b5efcc035faef8bd0b866d2b24400778437c44b8b3213d3828125ee9a4"
+    },
+    {
+      "id": "CAM-A:short:f1551",
+      "f": 1551,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d84113467c94493c395661d59a0a118e1bbab4d030f66319a0b763bbdd9668d5"
+    },
+    {
+      "id": "CAM-A:long:f1552",
+      "f": 1552,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "99e2ce16e18673f9cf9723ea581bc4c9a3aec7ab5a95804349a86e7e40caa969"
+    },
+    {
+      "id": "CAM-A:short:f1552",
+      "f": 1552,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "40213152f1c9f0261c173062f2b66372b6cfe4ed37e9c706ae45bd1499a3e803"
+    },
+    {
+      "id": "CAM-A:long:f1553",
+      "f": 1553,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b16f53988a3c6b9680fb3cc28c0fe46aa1b718b1124473ab664d4c432f59e4ca"
+    },
+    {
+      "id": "CAM-A:short:f1553",
+      "f": 1553,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "269f825be5bf2096d473e0ba8a87e7cbdac655fee444d33042186fa213b71d0f"
+    },
+    {
+      "id": "CAM-A:long:f1554",
+      "f": 1554,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b3847bdf02e3e0ead8fd2d4b334af748fa2c9e0de26d2a030e8e64e9329ee813"
+    },
+    {
+      "id": "CAM-A:short:f1554",
+      "f": 1554,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "dd59f4efaa5830bee5244f79e7153cbe6ce80740142dc269af360d2ee8ab15f8"
+    },
+    {
+      "id": "CAM-A:long:f1555",
+      "f": 1555,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c346faefad4674035707720ffdd9e8a122996392eb77f6fb7e243aee561ac2d5"
+    },
+    {
+      "id": "CAM-A:short:f1555",
+      "f": 1555,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "3d5a189c165c5b5f84247df573fb0676ca827552cb290ff7d662816f5b4a299f"
+    },
+    {
+      "id": "CAM-A:long:f1556",
+      "f": 1556,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "1f846ee46a4b694bf7c07a7bbd1d45e7c058f5ac360d3ad956c8f508ad40b63c"
+    },
+    {
+      "id": "CAM-A:short:f1556",
+      "f": 1556,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "332c87e3134f09c75dd7246c7648277a060819ee18893207c34763a72201dbd4"
+    },
+    {
+      "id": "CAM-A:long:f1557",
+      "f": 1557,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "b1a5a6076193f129cbee46437798146c81f4d63c0e010178f000606147502798"
+    },
+    {
+      "id": "CAM-A:short:f1557",
+      "f": 1557,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "1c1e87c41d210cd0fe60b3e7af37593c155dd2d75cfc6cb33d8ac89275ff7b14"
+    },
+    {
+      "id": "CAM-A:long:f1558",
+      "f": 1558,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "09f6d4ea84e6e6bded7c86575dca87b47c90bb2b9ea39e9724ddfcf4f605796e"
+    },
+    {
+      "id": "CAM-A:short:f1558",
+      "f": 1558,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "e39fc466c26997a82e5713a07f8847bd8aea1c8cc0d11e51a3b191e294a1ab56"
+    },
+    {
+      "id": "CAM-A:long:f1559",
+      "f": 1559,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "25f571cb680ec58201f98e5854c4acda437ac4ac71bc20ed1160161c155e39df"
+    },
+    {
+      "id": "CAM-A:short:f1559",
+      "f": 1559,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "a140e786b208b2026ebcd06f2058602ba88dacd8f5a5048291c7e4702d4361b6"
+    },
+    {
+      "id": "CAM-A:long:f1560",
+      "f": 1560,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8f9c917b5919e1d31fac296c783849053400d45eab8cddf444ee8afa45123aea"
+    },
+    {
+      "id": "CAM-A:short:f1560",
+      "f": 1560,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "6d2d4d3b92f2b85b88d4ef587b73394bc97050ccaf9a97c7c4bfeeb56d933132"
+    },
+    {
+      "id": "CAM-A:long:f1561",
+      "f": 1561,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c63f8ac6c0dac145b42487d4a2c392b9dbbe4234b34af632c64cf2c0e393c21d"
+    },
+    {
+      "id": "CAM-A:short:f1561",
+      "f": 1561,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "eca5c558d7b67c0c651bd73adc727635bd830bca629b91b73ea3326266339bb7"
+    },
+    {
+      "id": "CAM-A:long:f1562",
+      "f": 1562,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "72c80c6e4dbc1702206f1c65cb17e26196e24b4241b289de4bc53a7193c09d51"
+    },
+    {
+      "id": "CAM-A:short:f1562",
+      "f": 1562,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "27bacbbf8e4102f40eb6ffc2204735a4abe252a64618c787c433cd0acbf8f91e"
+    },
+    {
+      "id": "CAM-A:long:f1563",
+      "f": 1563,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8be1be0ac1df6ffdfb7867c1cb60c4efa55997eb701fa36acbef56251305e510"
+    },
+    {
+      "id": "CAM-A:short:f1563",
+      "f": 1563,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f4917874712feb687cc177be8af95ba4f7e9a52cb13d7f9c83e065238f137d81"
+    },
+    {
+      "id": "CAM-A:long:f1564",
+      "f": 1564,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "5bc7e490af3a88798b5619a2c05a3f7a3264168dfa6df3b16dfdc6769786d8be"
+    },
+    {
+      "id": "CAM-A:short:f1564",
+      "f": 1564,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f0fc4851402038a2e69d563a5fde8885e2ebe0cbff5dbc2682801fd036ac7c92"
+    },
+    {
+      "id": "CAM-A:long:f1565",
+      "f": 1565,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ac31d532b7ba1bb9685b2336873f5328e18af807fb6615c4d2a8529fa41862a8"
+    },
+    {
+      "id": "CAM-A:short:f1565",
+      "f": 1565,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7491425c6b517a4022fd6e52bd5f651277b1c83f0ecd108cabfbd272df22018f"
+    },
+    {
+      "id": "CAM-A:long:f1566",
+      "f": 1566,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c316dfbb9d8ddbf547ebc8f9b95897b1957fa982b0602f8a1cce3236a182e455"
+    },
+    {
+      "id": "CAM-A:short:f1566",
+      "f": 1566,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b61c6e2f37379eb6cf6f53d98f9457b545bb6ebeabd1439674bcae9295350568"
+    },
+    {
+      "id": "CAM-A:long:f1567",
+      "f": 1567,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "facfa6661d5e7660dcfc60f7c5079f0e9c208e3b6c75e9a4ed331040a467c75c"
+    },
+    {
+      "id": "CAM-A:short:f1567",
+      "f": 1567,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ebe7c798fd1dc2316b7e4977a6693b84abf3722e7ed419cd55c228106a35c8e4"
+    },
+    {
+      "id": "CAM-A:long:f1568",
+      "f": 1568,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "5da9f15eefb6a8ef993c9c75452c1687298b19611b19e8fb2e1b1134f1f9eed3"
+    },
+    {
+      "id": "CAM-A:short:f1568",
+      "f": 1568,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d0dd65d63b3311f3689ff8d87ad5b0983796ffa92ae84f3e5f52831ccbaca9ce"
+    },
+    {
+      "id": "CAM-A:long:f1569",
+      "f": 1569,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6b2521e7fa6c9bdf39817cfafbd52f51f0c44234b8eaeab8ea1e8ccd39ceba88"
+    },
+    {
+      "id": "CAM-A:short:f1569",
+      "f": 1569,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "924d440e4ed760bfe4b6658cc5522b0d96af0d77d2c9bfb60909150f75a2e441"
+    },
+    {
+      "id": "CAM-A:long:f1570",
+      "f": 1570,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fd6389b595fbc7225e08e7a4a81eb97dea1c2a24f2ac85ea01ea8364f9dbe966"
+    },
+    {
+      "id": "CAM-A:short:f1570",
+      "f": 1570,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "15db3a36a658f280dfe553f089aa79d3168d26fe5aa7f4356bf45a0670e2f852"
+    },
+    {
+      "id": "CAM-A:long:f1571",
+      "f": 1571,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "83751ed5a4de641393bc47a62a37a4bd24e37b1621d3a281d0daff0eb79631b4"
+    },
+    {
+      "id": "CAM-A:short:f1571",
+      "f": 1571,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "da25bb1e95a18a02d91129b7800ebcdcff0c64890ad27485b36b9281d4dcc9b7"
+    },
+    {
+      "id": "CAM-A:long:f1572",
+      "f": 1572,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "22ed7bc346fd3346a94364e56c2482f7749122557374524dec897f3e9a55e640"
+    },
+    {
+      "id": "CAM-A:short:f1572",
+      "f": 1572,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "eecf3740a38fd01f94703d22a769e6da464a97270445f60b9fca1457304dc611"
+    },
+    {
+      "id": "CAM-A:long:f1573",
+      "f": 1573,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "4036c83c847b95f5ec48cdf12e0cac01002915f5e729e1bff7fad011639fff91"
+    },
+    {
+      "id": "CAM-A:short:f1573",
+      "f": 1573,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2759b103a7832efbd0458e6720ab95b3868087c05c903d3440ad5feb86c9b7e8"
+    },
+    {
+      "id": "CAM-A:long:f1574",
+      "f": 1574,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7dd8d4c72cbd935a25c721741753a8d2decb66521aeb914496d52472ecd0eb30"
+    },
+    {
+      "id": "CAM-A:short:f1574",
+      "f": 1574,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "19347d988c058a404a07a470b074b1f172fbef479198c09de329d5a178a8b93d"
+    },
+    {
+      "id": "CAM-A:long:f1575",
+      "f": 1575,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "02015b096deb4b3ded1696488f65ed7350dd2f6ec74bd5f8d8c7bcab6600ce9e"
+    },
+    {
+      "id": "CAM-A:short:f1575",
+      "f": 1575,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f2198905f29f49b42d1274804f0537b81ca795338dd3a0b22ea467d98be32192"
+    },
+    {
+      "id": "CAM-A:long:f1576",
+      "f": 1576,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "848315c8fd61742e6cf8688d71201379f3c068a9ded68dcfb1552462fd36aac0"
+    },
+    {
+      "id": "CAM-A:short:f1576",
+      "f": 1576,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "78276392d1b802358b8ce419656cf65d5f6d74f673ae592b953376118ace87c0"
+    },
+    {
+      "id": "CAM-A:long:f1577",
+      "f": 1577,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fe38c87684eeac6d5431454ea58e4a3357eb73baff0996f15da866139e84317f"
+    },
+    {
+      "id": "CAM-A:short:f1577",
+      "f": 1577,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f58ac7c2249b6f92b3c80017457ba2951c52fabcac42f9454093a49435e8cf27"
+    },
+    {
+      "id": "CAM-A:long:f1578",
+      "f": 1578,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "56c52fd1994cde92a8f08ec65f4421f2b13ba50d27772987d7cf372980670198"
+    },
+    {
+      "id": "CAM-A:short:f1578",
+      "f": 1578,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ed21f5c8a1e5e02e838a10c8e7c2f9432bc43300c01df0c1ae678880bda16ac1"
+    },
+    {
+      "id": "CAM-A:long:f1579",
+      "f": 1579,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3ee9efb1d517390b1f40f2ca381f3ad186527641487cf863414b8c3f8e32bc9f"
+    },
+    {
+      "id": "CAM-A:short:f1579",
+      "f": 1579,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "53f235d0c594af13f47e9fcce6f5bbd1fb43bd9681c85fe5dade40a69ae5c8e8"
+    },
+    {
+      "id": "CAM-A:long:f1580",
+      "f": 1580,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "287b9787abd6e09f601bd24eb656946ab14575518b6fc62d5ad26427df3203b2"
+    },
+    {
+      "id": "CAM-A:short:f1580",
+      "f": 1580,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "a8b158412ff82fe1acb870fbb1508224689a0d14aaea92ce064901edce867e1b"
+    },
+    {
+      "id": "CAM-A:long:f1581",
+      "f": 1581,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "11550e96b362bfadab0eb15251c788c98d381da20896b2e393d7cf32ce4809c5"
+    },
+    {
+      "id": "CAM-A:short:f1581",
+      "f": 1581,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "1f5bdc750327d934e3d22514dda7ea7e12f60262d1498dd5f18a3086a9c83912"
+    },
+    {
+      "id": "CAM-A:long:f1582",
+      "f": 1582,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "8dcd18ad006672778194071c668890f4563dfbc2d0a924ee976041650b0b39ba"
+    },
+    {
+      "id": "CAM-A:short:f1582",
+      "f": 1582,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "69fdb990ebc46ce925f7d087eb67897ce3a77ef822dbc761b6c1cc1514c4e26a"
+    },
+    {
+      "id": "CAM-A:long:f1583",
+      "f": 1583,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3cae336056a992721697c008cdab0cc4f28df48bd62d780498a99a1336979142"
+    },
+    {
+      "id": "CAM-A:short:f1583",
+      "f": 1583,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "73027c186e25df4523d023ac990abfaf59de8db9b81533fa2dd8d48bdc47230d"
+    },
+    {
+      "id": "CAM-A:long:f1584",
+      "f": 1584,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "126e4bcb944890b12cae530f42e05ba6029792147bd3e401da754e4f52704e09"
+    },
+    {
+      "id": "CAM-A:short:f1584",
+      "f": 1584,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ebbcd71a8c5ff36ac16534119c644a9f847df2110d21fa2052eddaa76051c356"
+    },
+    {
+      "id": "CAM-A:long:f1585",
+      "f": 1585,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "92a7e9081eba027150986b787be6bdae64779782f50f0967e57d9768ed614950"
+    },
+    {
+      "id": "CAM-A:short:f1585",
+      "f": 1585,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0e8abd22eaf100d2a7c94f8114f422f8bf80c0efe0d4e6a8f79764f6845e49d3"
+    },
+    {
+      "id": "CAM-A:long:f1586",
+      "f": 1586,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bbccd9b1b8e6699ff2d7bebf43054234a3357a308bed6079d8646f0714cee2d6"
+    },
+    {
+      "id": "CAM-A:short:f1586",
+      "f": 1586,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c49056fae2f866d75e4a08c113879146a53e3dfaf815517e21e90e9e568a8ba2"
+    },
+    {
+      "id": "CAM-A:long:f1587",
+      "f": 1587,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "12007421696c6effb70e9082e3fd846cfaf0b36203c7e23882c615947600c7cf"
+    },
+    {
+      "id": "CAM-A:short:f1587",
+      "f": 1587,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b7251935734522c6afe7c6d5cdc6c1292d3ef417eba4013a60ff4fd6db9bfdc4"
+    },
+    {
+      "id": "CAM-A:long:f1588",
+      "f": 1588,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "312963e8ce5cbd85daa3fd89e1ab9b177fed4483f774623163d2913e5d6fb289"
+    },
+    {
+      "id": "CAM-A:short:f1588",
+      "f": 1588,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "adec1f603d8d2281f60f35e553597b682e8240f1ae241937f90998a55f201907"
+    },
+    {
+      "id": "CAM-A:long:f1589",
+      "f": 1589,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "620e7c8de1cb89a7a05c2f8b61171b8a0ba6fae21bcd475047a89b730edff4e4"
+    },
+    {
+      "id": "CAM-A:short:f1589",
+      "f": 1589,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b87b63f697e06d6c01f590f6d5a0b8eb354b299e464b1da4c21c6d4c5e9513ef"
+    },
+    {
+      "id": "CAM-A:long:f1590",
+      "f": 1590,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "12fb665e53bc98723866960787f65810b4ed271d17c3b949c3b90af73df55038"
+    },
+    {
+      "id": "CAM-A:short:f1590",
+      "f": 1590,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b06f0a00c2a7c4129c117857b9b4b871c2f0a034109fa4cca6d513e85fdf8dc2"
+    },
+    {
+      "id": "CAM-A:long:f1591",
+      "f": 1591,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3fc60057d225a7bd9b2ee8c649366645eed98c9942f628948c138dbc3b61c424"
+    },
+    {
+      "id": "CAM-A:short:f1591",
+      "f": 1591,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0f25cec6fd51a0618fb71550691d42c80be7191e4f1a7744a483138167de6995"
+    },
+    {
+      "id": "CAM-A:long:f1592",
+      "f": 1592,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e0c96967a9706a0cd4cc6badf6bcaeebcaa9f37e43aae384ad936280f2b31515"
+    },
+    {
+      "id": "CAM-A:short:f1592",
+      "f": 1592,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d34503ee7db8b267209b5dbd89ac3705ab84a720569cd2b347c4d88a30b7b009"
+    },
+    {
+      "id": "CAM-A:long:f1593",
+      "f": 1593,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "1294cdf908234cadd1b7516657a23036d4275e8100291902dc5c933e572f70d0"
+    },
+    {
+      "id": "CAM-A:short:f1593",
+      "f": 1593,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "e26b93b91defdb4b7f377d01b231cbc91cde383db28f94f63f88384e7d0cd680"
+    },
+    {
+      "id": "CAM-A:long:f1594",
+      "f": 1594,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0ae4418e259a20eabfa13209618b1536a856be8aac4bf87118ad11da3eaf1895"
+    },
+    {
+      "id": "CAM-A:short:f1594",
+      "f": 1594,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d96ec7f93934bdd2a4ae52cf8308a8ff0e813c471b8000d6c111c1f1cb0b2180"
+    },
+    {
+      "id": "CAM-A:long:f1595",
+      "f": 1595,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6d8eefa0313124c10c83cfe9b83050cffe86d9868903f47c5a851844b400f3bd"
+    },
+    {
+      "id": "CAM-A:short:f1595",
+      "f": 1595,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7f8f8dae31efa747f8d88c16949d22d76311c2c47b0b76f55a45f7d06238a2e9"
+    },
+    {
+      "id": "CAM-A:long:f1596",
+      "f": 1596,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "2e72a9575bbceb4548aaf4ac044c670c718f145171308cd30ffa42478cab50c0"
+    },
+    {
+      "id": "CAM-A:short:f1596",
+      "f": 1596,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "018b02ac5a941b499c0161dc70923a356c1d26f5c892eb5ebada0f523fd1633e"
+    },
+    {
+      "id": "CAM-A:long:f1597",
+      "f": 1597,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "49070dfe330cbf370e673f2cb685551bb89d904883d1a4fee32f8f8221f898a1"
+    },
+    {
+      "id": "CAM-A:short:f1597",
+      "f": 1597,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "93fe73e1fcf89efc4b8863089bfa42bbf7d824f406a075ec165990e08bf5dbc1"
+    },
+    {
+      "id": "CAM-A:long:f1598",
+      "f": 1598,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e1f48f7fdc9006863f08b8f29e340846bcc8e366d251d76e6eedfb89a34060f5"
+    },
+    {
+      "id": "CAM-A:short:f1598",
+      "f": 1598,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "675cb15e0bc5d5205e6b153347145df6a97458bb21cf37130f2d8eafbf74b7f1"
+    },
+    {
+      "id": "CAM-A:long:f1599",
+      "f": 1599,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "85e0a68d9a0a702831c0b3d8613147538f44c3d7ce0d99f1edafc49c3ba166d1"
+    },
+    {
+      "id": "CAM-A:short:f1599",
+      "f": 1599,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "023a69ffb8ffb89f84e0a652a735b7c926726de5508b732ff91dd861b6b98941"
+    },
+    {
+      "id": "CAM-A:long:f1600",
+      "f": 1600,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6baf17a762b606c86882746488b8218e932696d425737d812fc25736d2cd3666"
+    },
+    {
+      "id": "CAM-A:short:f1600",
+      "f": 1600,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "f68d7e3ca3996ccfcf92b379976cee10f5c851ef52fc680e53a26192371b031f"
+    },
+    {
+      "id": "CAM-A:long:f1601",
+      "f": 1601,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "351eb03fcfb182f99188e1a723c52efae1d8127fcb75d3f3efe1ee9c5304743f"
+    },
+    {
+      "id": "CAM-A:short:f1601",
+      "f": 1601,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "0a0ca98e9b4dd4b6c263c350fbf4ac633ed6d075e032d608791316e242729cb5"
+    },
+    {
+      "id": "CAM-A:long:f1602",
+      "f": 1602,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ed62ff8d0995bbb50331b00adc708658f5b0c615ba05e8289cc734bd1b87ddbf"
+    },
+    {
+      "id": "CAM-A:short:f1602",
+      "f": 1602,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "6c88e4da3c690fc75d27adbff4e573d2bba422694b9938ead48b6bb795b92075"
+    },
+    {
+      "id": "CAM-A:long:f1603",
+      "f": 1603,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "58ae40dcdd4d523a87da4d829e994eb508330d115c7912f6b2af94228551df5e"
+    },
+    {
+      "id": "CAM-A:short:f1603",
+      "f": 1603,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "edf2fd25bb130477d4b9e4c86022c2701e7ca7412a6e47e6960e94a1cdb4f37f"
+    },
+    {
+      "id": "CAM-A:long:f1604",
+      "f": 1604,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "a3b1814ad5ff2421b33c4a97e95119880433cbcdc1cba28bc853ad2fc94bd50d"
+    },
+    {
+      "id": "CAM-A:short:f1604",
+      "f": 1604,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "7a367ca72c3658b34b598ea987aa549170b953f965c03f941033433d1c1e235d"
+    },
+    {
+      "id": "CAM-A:long:f1605",
+      "f": 1605,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7e1c50d6728d96e2231b08097a00553ecf45ddd49e162bbaaf8dc9f485575b74"
+    },
+    {
+      "id": "CAM-A:short:f1605",
+      "f": 1605,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "ee784587da0663b290959d3cfc5346dc49d2ca979ece60082537aaca42efdbb4"
+    },
+    {
+      "id": "CAM-A:long:f1606",
+      "f": 1606,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "48f322c50f9b787cb54d3115bac3748ca7d9322c1d42ef2f01aa76f88282b6d5"
+    },
+    {
+      "id": "CAM-A:short:f1606",
+      "f": 1606,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "d5a8a544f4b75c97b065544aec06177696c3b35cb52f5a4185dcf24d320c34e8"
+    },
+    {
+      "id": "CAM-A:long:f1607",
+      "f": 1607,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "3b20b56434b9c27da736e6ec217bc46b5a3f670011eef633e8d139830bdd3bb2"
+    },
+    {
+      "id": "CAM-A:short:f1607",
+      "f": 1607,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bcada374ec7ed63445d9d3b63afc50b71bf01b0bf32238c5db8530ff9f77436f"
+    },
+    {
+      "id": "CAM-A:long:f1608",
+      "f": 1608,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "e7f4156422faff8ebd7d88f241f129547219152cd464b592850f1fd93effcc11"
+    },
+    {
+      "id": "CAM-A:short:f1608",
+      "f": 1608,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "5052c9c7aa876ba9f150ce9c6085388f1efd3518fe56ad5957c80d1eff288288"
+    },
+    {
+      "id": "CAM-A:long:f1609",
+      "f": 1609,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "c26557f0844482d024af7448483606d22be07a6aaa4b6e58af537ba05383d792"
+    },
+    {
+      "id": "CAM-A:short:f1609",
+      "f": 1609,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "b2ee5580982fc0a056daa59c71794c8ebf21eb78173e32de6e40b0bc63bc102e"
+    },
+    {
+      "id": "CAM-A:long:f1610",
+      "f": 1610,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "703e86bdb68da341306b10e15e8e2381781787218e00003e4767c4adceef2c8e"
+    },
+    {
+      "id": "CAM-A:short:f1610",
+      "f": 1610,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "50b6b03a6f085105a37adc70bf9ddd27f61d08b34e62bd0ba5e48f74c15a1b85"
+    },
+    {
+      "id": "CAM-A:long:f1611",
+      "f": 1611,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6f68ea1806d5760e5aaf55a08cadf98244cd0b9cc744e52fc8a73c84e04ae9a8"
+    },
+    {
+      "id": "CAM-A:short:f1611",
+      "f": 1611,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bcb00f01cd6ec041cb8922389db78566297d71f1e9cd599375b8b2248aea79c8"
+    },
+    {
+      "id": "CAM-A:long:f1612",
+      "f": 1612,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "fa3bc9bdb6dee0bd0bca66c745b2a753c5468e44f2b1e05b166527c2de2198ba"
+    },
+    {
+      "id": "CAM-A:short:f1612",
+      "f": 1612,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "5edc29e61856796527087a32450a3e43db5a7434df36d6f321eb382d2545bd7e"
+    },
+    {
+      "id": "CAM-A:long:f1613",
+      "f": 1613,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "ef384b778ad805590c850899c6096c034ce3a21387eb3e95036febd2be7f9f6b"
+    },
+    {
+      "id": "CAM-A:short:f1613",
+      "f": 1613,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "9b116c05820b0e61bcba3a856f9ebb1c6c9be8d61334535a427a20574ec30725"
+    },
+    {
+      "id": "CAM-A:long:f1614",
+      "f": 1614,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7a5ec946c8faa3cd04ea89be7321f2b09cf19efe13898f057e43d375be39b43e"
+    },
+    {
+      "id": "CAM-A:short:f1614",
+      "f": 1614,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "bd609c0c5562a09c9de9f4d1f31843aed7bb12aa3337109f6af20f2239116ece"
+    },
+    {
+      "id": "CAM-A:long:f1615",
+      "f": 1615,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "6a4070c18db23276c08b3ae8996800b76909c06fb295d71f9386d8a4a31c6cba"
+    },
+    {
+      "id": "CAM-A:short:f1615",
+      "f": 1615,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "63c1212b5ea921321e9bd8ebc6e66e280acddb760bde2bc8cd01f96df96f64cc"
+    },
+    {
+      "id": "CAM-A:long:f1616",
+      "f": 1616,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "da5cb9b64b0b84348f208f74f74f43f193cefece4515cbfbf4b52b34e1c199ce"
+    },
+    {
+      "id": "CAM-A:short:f1616",
+      "f": 1616,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "c62b2900b9851259d81068c760b69db99a48951eedf3e4ae4f833aafbbca959e"
+    },
+    {
+      "id": "CAM-A:long:f1617",
+      "f": 1617,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "0828428df25364e7b1ef6bb6442e3c8f82aa904fd6eb89b2d7fb3caf04be5816"
+    },
+    {
+      "id": "CAM-A:short:f1617",
+      "f": 1617,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "5094f33e9c3ee8aeadcd5c1349137a9c838d3252f83c27d81b5eb1ca0e7905c4"
+    },
+    {
+      "id": "CAM-A:long:f1618",
+      "f": 1618,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "bc1eb60f4588c417bc9a6ba1ffdde2b8ae631377aa81f8cb23340047c8bcecde"
+    },
+    {
+      "id": "CAM-A:short:f1618",
+      "f": 1618,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "49e8e87acc5be8c19013b3956288c79365428271b94fffc3700335be0b3893ff"
+    },
+    {
+      "id": "CAM-A:long:f1619",
+      "f": 1619,
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "status": "ok",
+      "sha256": "7b6ecaec3f5e7ded2154a6cca46e7e69d42cf6896346ae6737322fc55876bbad"
+    },
+    {
+      "id": "CAM-A:short:f1619",
+      "f": 1619,
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "status": "ok",
+      "sha256": "2b227d433fa3757228fec3a3fe71a010928bc2bfe6d0a85186d7180777cb4547"
+    },
+    {
+      "id": "CAM-A:short-independent:f1400",
+      "f": 1400,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9f90ac0f1bbe85f97b152299352f0d13920e58c92ea1cc86f71b9882e8ed03e8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1401",
+      "f": 1401,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e1b068e9c769d4eaf52cb96742dab7e01fa12cc0677e8648169ec25ee2abc130"
+    },
+    {
+      "id": "CAM-A:short-independent:f1402",
+      "f": 1402,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "db48392b8138c94d68a933e5b6985d72c17e4f6fe60aa2949e1c4781d4f745e2"
+    },
+    {
+      "id": "CAM-A:short-independent:f1403",
+      "f": 1403,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ad6f55435f8ac87b66b9ee9f94d760ba7eb214f504f655b3e5348ba558e4a5d6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1404",
+      "f": 1404,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "03c4d82ced467c0ba823258c195855056ed265576ecdbbc9c7e73b50315c3ed5"
+    },
+    {
+      "id": "CAM-A:short-independent:f1405",
+      "f": 1405,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3ef0cf078d9b4ef85001097d82630aa20e93f8dfae9553de6b841991029dd66a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1406",
+      "f": 1406,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "0389adec70ee75c37e6e3ed89ed321b1bea9e295f10c3e8ac28f976e36f9134b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1407",
+      "f": 1407,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7c85b8843f276fbc265b3f26090b60637f0ec6021ef704328683df4ddcd14942"
+    },
+    {
+      "id": "CAM-A:short-independent:f1408",
+      "f": 1408,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3f4c705a7920f3a56b87e96ac14ca1ea89647b97482e490a078ee1f28b7bc89f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1409",
+      "f": 1409,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4d6ecf4e2163c0ae9e5fdb338c3dcebb30559d1bcc789c53414c13fe305af59a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1410",
+      "f": 1410,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "cab1705bccd5168c57fa057d95a472568b12215cdef6f6f8295baf44886b0bc9"
+    },
+    {
+      "id": "CAM-A:short-independent:f1411",
+      "f": 1411,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "eef42c21009faa65c9d07b2df1fe613d634aa9cf53a04746a70930c6da217e7c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1412",
+      "f": 1412,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b944e05e7cde5f7623eb26ec1c178a07a32f77370b7a01bcdcd1149d6892fe08"
+    },
+    {
+      "id": "CAM-A:short-independent:f1413",
+      "f": 1413,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3281090315e1d2b92b7ee0e030a97c071418d6e653b84bac2e0831b73b8fc984"
+    },
+    {
+      "id": "CAM-A:short-independent:f1414",
+      "f": 1414,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b6a84fe7353318c9e6176b0c4d3b3bfa10db408d1e46b0dfa0bed8d6fec8c2be"
+    },
+    {
+      "id": "CAM-A:short-independent:f1415",
+      "f": 1415,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "07f0a9fdcb94faf5ec3d7101213fc28388fb05ba2f0d95e39c7cc6f0fb73ba4b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1416",
+      "f": 1416,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "75a8511f96cf1016edce9c4e889c10794dcdf67cbdf72cf9975f960556f43eeb"
+    },
+    {
+      "id": "CAM-A:short-independent:f1417",
+      "f": 1417,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c95ec428bd6e239549eac8f6dce395a1b78512139204a4ba11df8b2eaf1eba5c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1418",
+      "f": 1418,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "061fefb2c3768f2a90a34497c64d79e34801e0e58b72422481415e23d90b9c4a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1419",
+      "f": 1419,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b7b5f2201ab569523b7e066fd948c91dd86cddf776f1761ebedcde4610ee8f7e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1420",
+      "f": 1420,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4772f74c513e5fadcccedf6e127f33a1736666316cb53c084dbe1f94404bb3a0"
+    },
+    {
+      "id": "CAM-A:short-independent:f1421",
+      "f": 1421,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5c18e73197e590a65bde0f0c6ab65f37a75ba6b427b8ae1e32b8fdf6908b569e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1422",
+      "f": 1422,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b7c731768a787acb3a9e5fdcd548223719dce50fda3a99452ab1637395c0ffd3"
+    },
+    {
+      "id": "CAM-A:short-independent:f1423",
+      "f": 1423,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "70ced420b9ef41f70566fcf570c54a93bb416977be8897465fcf888547ba85a5"
+    },
+    {
+      "id": "CAM-A:short-independent:f1424",
+      "f": 1424,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "70e80d6f32f1236fb85b6dae31c2fa3b305df643052a247815709e07b498027f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1425",
+      "f": 1425,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c611a5a22bd74ff4d6f5e5a9f9c8177c82009a10d81c9c7d72a1b6d0f36c9de8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1426",
+      "f": 1426,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "85bde79c4d467324b96ccb2e43f5fb2bc1a0c2335c03758cbb68a46f62053447"
+    },
+    {
+      "id": "CAM-A:short-independent:f1427",
+      "f": 1427,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d5d253299044b14bcded0fc83f50b641dac9de27ed00cf43f5ee2833bb5973b4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1428",
+      "f": 1428,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "1c1bc70eee576fc94140c288bf87be06ca19c2cf65a8428f158ee4b30cfd15a9"
+    },
+    {
+      "id": "CAM-A:short-independent:f1429",
+      "f": 1429,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "fc6a1881fe36d538550ba25065fd56bae73bf08920520a0f0aabec01188eb7b6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1430",
+      "f": 1430,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "54b6714e1f7e93228436a6d3800e4cf4e86ebda1d001b45e182e219a0c0ad6b4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1431",
+      "f": 1431,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5ff3d827c32a1ce64bb4b9a14c0bcd2b75e18fd7dc10307e2cc0216165a8e204"
+    },
+    {
+      "id": "CAM-A:short-independent:f1432",
+      "f": 1432,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "db5d3cf2965c5bdfc11e875374e1d6d424230cb5529628d95f992fe3676f5835"
+    },
+    {
+      "id": "CAM-A:short-independent:f1433",
+      "f": 1433,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "aa3f8489f2b292b171c4a9db69cafa7489492af4aac99284969f3abf4cfb6165"
+    },
+    {
+      "id": "CAM-A:short-independent:f1434",
+      "f": 1434,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "42e332d3bd6d02799e568f04876de25e427dde1e252c89101e89973d6f78594d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1435",
+      "f": 1435,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3cbf4b72c28400abc3896d40d011cec344edc49fd290f9cae3d681866a8b3d37"
+    },
+    {
+      "id": "CAM-A:short-independent:f1436",
+      "f": 1436,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "16b31d397e71f18ad996c0da613829db97415ed214010f0b5525c5d5dfce4470"
+    },
+    {
+      "id": "CAM-A:short-independent:f1437",
+      "f": 1437,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "63480c0d961ca335520a0b16ef8fe59fa375246fb9a7449926ea3ae41091986e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1438",
+      "f": 1438,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e272e6db5cdf7c1c5e69285a18dd35159671fed22101faca3b511759a5bd9456"
+    },
+    {
+      "id": "CAM-A:short-independent:f1439",
+      "f": 1439,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d654810171f37800b611e7a1138abe39959aafc1d2d5882a99a19af1bf5f25df"
+    },
+    {
+      "id": "CAM-A:short-independent:f1440",
+      "f": 1440,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "eec5d5f7c54ca8dc77d4e2628fcedb7a9432081b1b5c6c52fdf1633332ab3828"
+    },
+    {
+      "id": "CAM-A:short-independent:f1441",
+      "f": 1441,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "8acf66414d531a08e33dec38d4d148026d621a7113b27f6943505ce1ce38a0fd"
+    },
+    {
+      "id": "CAM-A:short-independent:f1442",
+      "f": 1442,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "8fb29c5880a5161709c3d17ed6a01563a01c85bc6d42f5251ea8760673f0708a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1443",
+      "f": 1443,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "bc189bda97dd522c5350a6bae576a56bc8f1444681ddacc1a1b1a1632502446f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1444",
+      "f": 1444,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ca5c05661fa801a6bcc2c9f402b4a19464191c6af8727168a94561f96f9be4cf"
+    },
+    {
+      "id": "CAM-A:short-independent:f1445",
+      "f": 1445,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "1b8b8edc2b7927164e2b261c9b24e6e577b3a36b4055eead2bd205b8400b80e1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1446",
+      "f": 1446,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "38983bc94bab79374b8dc8d09823dc80d8755c7bef115ef233bd99e1b2118f71"
+    },
+    {
+      "id": "CAM-A:short-independent:f1447",
+      "f": 1447,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d0a0a487320e349431f9f8ef5e051fd68eaaf3e2278bac0c338b52e7fb6befa2"
+    },
+    {
+      "id": "CAM-A:short-independent:f1448",
+      "f": 1448,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9af5dc367aa85fc1d2b220279ad47e6a789740a1570b0b142b1c2a606a4f815c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1449",
+      "f": 1449,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "126914048568e940c486983d07ae2bf87cb986a663fd50122ed5d8b3fa4af8e1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1450",
+      "f": 1450,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7e5bc7f5262efe7325abc39eec54ee74ad69ea2c8426e2dd98f603b118782d03"
+    },
+    {
+      "id": "CAM-A:short-independent:f1451",
+      "f": 1451,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f3dda708cc955b02aef23d06c4e070d90018ff4de65b447078d52a6fe9ec6d99"
+    },
+    {
+      "id": "CAM-A:short-independent:f1452",
+      "f": 1452,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5e7a198eaf70b771a2d6397e090e99eb679f31a3d5c0f8ebcb1de18dc0059966"
+    },
+    {
+      "id": "CAM-A:short-independent:f1453",
+      "f": 1453,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7d3b6b099437b5390901375689b7b12fcda96021bf4a91e67dcd7b64ecbeacc4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1454",
+      "f": 1454,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b28937553e2e7c25d9d8a2c7f12d3a1afac92268d39f056f1b83c147489f09b2"
+    },
+    {
+      "id": "CAM-A:short-independent:f1455",
+      "f": 1455,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9a0ac2546b7718fb319054b3e04aa2e0ffdec66829352188bb9f0155bc870390"
+    },
+    {
+      "id": "CAM-A:short-independent:f1456",
+      "f": 1456,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c8e37fd16871ffcd4f3840c516597199a2148c51b025ce3cc89c6ac824dd1620"
+    },
+    {
+      "id": "CAM-A:short-independent:f1457",
+      "f": 1457,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4fc585dc4c9aa944f482f26a2a24a360d5cbd0ed88c2dab60dca4751c3773b2d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1458",
+      "f": 1458,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b1ab157ee7421d7a84c5aaba21e922b5d1e0e410a7fbceb06c65755803030a22"
+    },
+    {
+      "id": "CAM-A:short-independent:f1459",
+      "f": 1459,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3945151e87362daabcb8817f0c04e7c2c3469d41b7b3b0764d3e2d5f6a24d4e4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1460",
+      "f": 1460,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f9970e3b9bb903cb43f1d647081667fce9f3f905f3ebaf33673a822a4ca06560"
+    },
+    {
+      "id": "CAM-A:short-independent:f1461",
+      "f": 1461,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "fa8085ee69c42e2b1db1f63874981be859c7591ae35b841421d331d8d89d6ddc"
+    },
+    {
+      "id": "CAM-A:short-independent:f1462",
+      "f": 1462,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "927a1b8a3e2459c680e8c166082d749780b76dd5a8bbdac604def43e9b1cae80"
+    },
+    {
+      "id": "CAM-A:short-independent:f1463",
+      "f": 1463,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "48e93117b5cb2a63a8a6b4d5c243c78e8e754bacd5d2ff86e66df7132441a902"
+    },
+    {
+      "id": "CAM-A:short-independent:f1464",
+      "f": 1464,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6e290c84ecfbca528c5e0c8e5c10227652806b3263178ac3992770d67ec4b7b6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1465",
+      "f": 1465,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "1e8304ee29b9b3df73b7ba148c59c19805cc89768eba6f9c2b6a3a9e74a97c85"
+    },
+    {
+      "id": "CAM-A:short-independent:f1466",
+      "f": 1466,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "aff470a0995510fe3ef6eda29c2864069fb6be338fa4d8461c6e38060c991360"
+    },
+    {
+      "id": "CAM-A:short-independent:f1467",
+      "f": 1467,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "fa10d51e8ab6511118a768df5bed82b087dfc9da3957a2c1caa854b4caec8972"
+    },
+    {
+      "id": "CAM-A:short-independent:f1468",
+      "f": 1468,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "0aceb247b61c137aabbe628ccac8c026bac864366fe779f6bddc8b4adb1d5747"
+    },
+    {
+      "id": "CAM-A:short-independent:f1469",
+      "f": 1469,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "dc6f0dc9ca9f026f2b7c55cda67eb3a508587dd4c532a0e3b5a8d610c24ef281"
+    },
+    {
+      "id": "CAM-A:short-independent:f1470",
+      "f": 1470,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7bb437e73210a0ea9670c370c2881d70c71c8896eaa43358ac247bcd7110a134"
+    },
+    {
+      "id": "CAM-A:short-independent:f1471",
+      "f": 1471,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e7fa6cb2a5b9785f0721dcd6ab02b2e39673fe78ff35c50c8884a0cdbf0c5ef6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1472",
+      "f": 1472,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7ddd6b4eb1ca62874226bf4cffd553c77978cef33c7f439d545d9d81a756784c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1473",
+      "f": 1473,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d497df124d6e0ed6675f81caabd0fd6912c5500a0fa99bc6ab6bc44638d3e6d0"
+    },
+    {
+      "id": "CAM-A:short-independent:f1474",
+      "f": 1474,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4f487d338916b29623f6acbdc139972780f82bc01ac2c998fd407cf62075cf08"
+    },
+    {
+      "id": "CAM-A:short-independent:f1475",
+      "f": 1475,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4f3dbb34a3077b8019d91f3321a919df573a91b0502545b54f70dba1ed5f2b2f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1476",
+      "f": 1476,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6e8d7d6bca2c17af4f664692e2b05ea457a114121d5c2590b7572ed85b379da6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1477",
+      "f": 1477,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4b152e4f664173272584dc7dd7c91d00a28b357163482add5d36927790a40d09"
+    },
+    {
+      "id": "CAM-A:short-independent:f1478",
+      "f": 1478,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6742f0c17604be7464921f2b498d3a2a30db221e6bcc720b8f9ca4a2e53271dd"
+    },
+    {
+      "id": "CAM-A:short-independent:f1479",
+      "f": 1479,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "a5df42d7a9e2476201c45a0ebc3158853de69fbdb82a381d1aed775cd618c5cc"
+    },
+    {
+      "id": "CAM-A:short-independent:f1480",
+      "f": 1480,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3ed5aff9daaaad6d98761518e6924a3bdc3f07cb53236c8a8c5d1322aca7c420"
+    },
+    {
+      "id": "CAM-A:short-independent:f1481",
+      "f": 1481,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "143bf802da51fb92c32e6910755a210b1937699d4e50f5475cb24e2aa1dccd2c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1482",
+      "f": 1482,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "bd5b5761ee3f716b0e2db9e56fa5cbcdf85fb6e4a2a25b3b0e33823d67bdd695"
+    },
+    {
+      "id": "CAM-A:short-independent:f1483",
+      "f": 1483,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ba26f0554aaf59662a301923a946fdb761c773ff592d70cf2b7c0f55182bbb2f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1484",
+      "f": 1484,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f2fd4bce07c6522acc78e6a178750bc8118989d8378a75a04c1c57b2bc13ff3a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1485",
+      "f": 1485,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "15753cd06cfb66fc0d0ef27d052920aff956fce8f36b0d9a4b7e561195a72813"
+    },
+    {
+      "id": "CAM-A:short-independent:f1486",
+      "f": 1486,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f2a3d0ecab6b34390ecc1ad5adb1fabc13e3006b3194643f8244d0ea85c1d0b7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1487",
+      "f": 1487,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "444259b7ef11604b864505673d6741095eb24cd6d91b2a2165af1b60a452f56f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1488",
+      "f": 1488,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d94b0a0c6b28733082c172686f3377eccaa3a8b494bf79cd8838d9133fe8dd9b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1489",
+      "f": 1489,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d56c25e5c379f9020daf604c54ca3e0dad8e95d948cd56952d16493b5de8a31b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1490",
+      "f": 1490,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9c7cccf6d782bbca8455a2ce71affa1b66c0550d9e2e62709d193e1310b3ada2"
+    },
+    {
+      "id": "CAM-A:short-independent:f1491",
+      "f": 1491,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "52f0fb2b715ee8e6a8a268087b52f6c9c16e0a957a82dcde41cbc090b6d80938"
+    },
+    {
+      "id": "CAM-A:short-independent:f1492",
+      "f": 1492,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "21c34a85cc49296707938db23b30cb061822340917ca38c88f2e5688e83773ee"
+    },
+    {
+      "id": "CAM-A:short-independent:f1493",
+      "f": 1493,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f1d6e2e295a42b82447aa6b59b55db803b64838ffe4353ea381026e794d1f461"
+    },
+    {
+      "id": "CAM-A:short-independent:f1494",
+      "f": 1494,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "21a27ec0654fb5b437a3c68ed600c72c3669a53d10213b6016add248b8f1478d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1495",
+      "f": 1495,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "eba63ad9618246df6196fddce73f5d649b579eef411eae83ee79065d70b91eb1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1496",
+      "f": 1496,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "bcc0df2fca027e043aaded5f6a57cc7fc772732fd5df0798f349bea248c7baaa"
+    },
+    {
+      "id": "CAM-A:short-independent:f1497",
+      "f": 1497,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "061f49cd62cabc491e623c2c8a4d9bd1e508d44a54e79474881c661e58d2a03d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1498",
+      "f": 1498,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c85b34274c3e93425ee5c92a96326bfb47987b7552688ad8089ff9d3f29dc04a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1499",
+      "f": 1499,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5d0ebeecf5fc46491c62b618983e2fe714062697618e522d9d014f0729bc66f3"
+    },
+    {
+      "id": "CAM-A:short-independent:f1500",
+      "f": 1500,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "aafb6f9d1f73c8f133195db57350512959c3df2f42a3571f93134f4956af2fbd"
+    },
+    {
+      "id": "CAM-A:short-independent:f1501",
+      "f": 1501,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "0b82e94982eb003a093eb4543ab1e0e398facebda1063a42e122d005358140cc"
+    },
+    {
+      "id": "CAM-A:short-independent:f1502",
+      "f": 1502,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "30b9eb78b18ce11dfdc98ac145eeac5b41cdbcba701fa0de729669432ea68493"
+    },
+    {
+      "id": "CAM-A:short-independent:f1503",
+      "f": 1503,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3685f1516ea485eca91ea8db0edb5091aa2307174155ab06500d700bdbf4ec92"
+    },
+    {
+      "id": "CAM-A:short-independent:f1504",
+      "f": 1504,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "8ebe53a542dcae254a4f8a1a22b3cf3dc6812e38a56d2694d38cbe81f9d43103"
+    },
+    {
+      "id": "CAM-A:short-independent:f1505",
+      "f": 1505,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ead8504b546d8f4a17d53228be729efedec6c685b673ed8080e55c3b3a6dc747"
+    },
+    {
+      "id": "CAM-A:short-independent:f1506",
+      "f": 1506,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "53b48b1e31c51395f6ba7f92fbba1de9401c0656cb83c1ba0d58e7ad092cd69b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1507",
+      "f": 1507,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "2f9b83dc062e9463e042fa11598ba73c33a27d65edf0c7264efffc99a24883b1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1508",
+      "f": 1508,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "a2a3b0b8ea50029f06ae642f181deff936e05ea5d6acb067b9e25605f33aee8d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1509",
+      "f": 1509,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e4dc8655c31cf5bf3dd1e3add555394f5ad9fef5082467103438dd76f06c1b3e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1510",
+      "f": 1510,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "1645b402702a394a9c7c4356892d525ffec6d545680fdf60d7bef9aa5ed05c82"
+    },
+    {
+      "id": "CAM-A:short-independent:f1511",
+      "f": 1511,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "691653cf24e7eb9bffa1bf1aa0fffe3130d0b15dfe465e27f57f00a5f6d3a799"
+    },
+    {
+      "id": "CAM-A:short-independent:f1512",
+      "f": 1512,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c6296eefef1c314d6f570a6e08f51e121c05d4e789affbbb8c460b60a7aef3e7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1513",
+      "f": 1513,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6e5f023976e1db31b779e1aa1c717948cef483257290330fb99b32be781a401a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1514",
+      "f": 1514,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "117bb8691e81c147cd6af5e0300d033cb9f0f53f91a6d49dd1add44a81abfad2"
+    },
+    {
+      "id": "CAM-A:short-independent:f1515",
+      "f": 1515,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ef4f81c8b2a880c6addb5bf6f8f00ea2826481fc74e785af9e70d9ecef9fcf2e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1516",
+      "f": 1516,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "62f4184064b1a52af10aae2803e06dd409d2f77c915187b7a9119485f6586096"
+    },
+    {
+      "id": "CAM-A:short-independent:f1517",
+      "f": 1517,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "865514b05ca2d0b4fe53d0dc05737818adda808b4b7248d2d7c9d0e61197620e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1518",
+      "f": 1518,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "709e70268077343271c1696b7f8d3e6130cf150a00a1a7e1fe431682c10a5b91"
+    },
+    {
+      "id": "CAM-A:short-independent:f1519",
+      "f": 1519,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e28a994c9cb6fd2b6869cefadca22b69443175900cb62287c53bd23619bb6098"
+    },
+    {
+      "id": "CAM-A:short-independent:f1520",
+      "f": 1520,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "2a828997bea3e2e2235281d882837ac745260b950faba621f95b23021ec89954"
+    },
+    {
+      "id": "CAM-A:short-independent:f1521",
+      "f": 1521,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b79d7503ad8592f44834dad989dee83addd224199af8b31465c09f0aa44e51b8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1522",
+      "f": 1522,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9cc1048582362e173b1e5d0a4ee61083d4c1a249694f881361e7edfe23f16759"
+    },
+    {
+      "id": "CAM-A:short-independent:f1523",
+      "f": 1523,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "8dd71d4fdeb88bb6e7565b83593ebbb854e9ee802116878db04900caa9389b88"
+    },
+    {
+      "id": "CAM-A:short-independent:f1524",
+      "f": 1524,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "8ed857120954ee979321fa1d33e6b58f2a0981ad7251e987002cc8129fb7ee1a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1525",
+      "f": 1525,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "a1f334483858123c085d41d88d12f0d4a2f26109a9aa73d369ed7df6a7e80185"
+    },
+    {
+      "id": "CAM-A:short-independent:f1526",
+      "f": 1526,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "44cdf5a2f4f7f6ff66dbbfea508d7d3fc6df8337aa0e273afeaf66f667a09587"
+    },
+    {
+      "id": "CAM-A:short-independent:f1527",
+      "f": 1527,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d9489c854e5ca33c3b00a558f6f4f36ee43396c5b1bac18aadae20697b0cd569"
+    },
+    {
+      "id": "CAM-A:short-independent:f1528",
+      "f": 1528,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3733bc9d18a7bd61c371b6ac35af0d5ae3ed08ebc01c57a5fec146ad1dd696b7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1529",
+      "f": 1529,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d88c0536f18770a511fd51b397998b43508dc1efe0a0b94735c8fa4685689057"
+    },
+    {
+      "id": "CAM-A:short-independent:f1530",
+      "f": 1530,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ec92ff5064d9770cb691543571d332e74a88bfce8251df65d415ea6023188f5c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1531",
+      "f": 1531,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6ae3e7cc87f11679e7990164643dbff093dfd4538675ab47cf1928c3a4a34af4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1532",
+      "f": 1532,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "07af766778a4b0de00342eaa4b0a33c3391087b876292a5fe9d22b780615b449"
+    },
+    {
+      "id": "CAM-A:short-independent:f1533",
+      "f": 1533,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "85d389d63b0802064e0a1c3bd03c65a322a4586ac5f5c262cd43901b59d0841e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1534",
+      "f": 1534,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "163ee60c1c250588469b0c613d6f8ec4e82e1b6cf6a3f09d897b990d255bd51a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1535",
+      "f": 1535,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ff728a01c01ce5076d9582a738b6b75e9f527b000fc83b869be092eba711d02d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1536",
+      "f": 1536,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "cccec42f0c2b8f73cf1f6ea99a16b614b445a78ee59f5bf66b6db98ac16b08e6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1537",
+      "f": 1537,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "acaa21eac5de000bb5605ee4a71d53314be1eddcc20c18f0ef9e46bb3ed78c05"
+    },
+    {
+      "id": "CAM-A:short-independent:f1538",
+      "f": 1538,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "769380b8ca42a25f610d36072348aeb6021738186443c796aaebf469531f4cee"
+    },
+    {
+      "id": "CAM-A:short-independent:f1539",
+      "f": 1539,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d4c1698e6268c6394b14de30adce1e1de01860046adfc79f6005e132136f06f7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1540",
+      "f": 1540,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3569cad36f57eadd3cc90dc2d4c4672987f49ca9aeb7797387a6aa17455734d4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1541",
+      "f": 1541,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c9b54303d262c19bc769258b9310aae0aa5139cf30b86ecb569a7209e46ccfad"
+    },
+    {
+      "id": "CAM-A:short-independent:f1542",
+      "f": 1542,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "cb5af37b53899e9b4d39987639dc4375cc0832066c74b4b9102d19890113530e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1543",
+      "f": 1543,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d99377b09069c53b70f96d178f9af1da424e804c51cf1b31f5ba76d472b8bda1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1544",
+      "f": 1544,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "d71c134d419ff6cc63a4c1c713b499f732c22e8092d4d429ea688a1520e04f22"
+    },
+    {
+      "id": "CAM-A:short-independent:f1545",
+      "f": 1545,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "dcdd3187d83eb8e9e898cce3ea5ed2f06bd0917673529a4f492292b54f0c2c06"
+    },
+    {
+      "id": "CAM-A:short-independent:f1546",
+      "f": 1546,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "73b910a54d77b0e2842072e47ebcd85f0955982f51ec18f824c3407411086488"
+    },
+    {
+      "id": "CAM-A:short-independent:f1547",
+      "f": 1547,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6caef75d6c565ff93d0d774ddf08076eb798bed3b346c17a09c2c846bb134faf"
+    },
+    {
+      "id": "CAM-A:short-independent:f1548",
+      "f": 1548,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "565a9c683482b409781dfd1ccca464bb0d1776768ea468b1b816f7f66ed6c54d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1549",
+      "f": 1549,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "109092e26efbbdac45e6f2af96d812161d20f76dcaca03fdb50bf1b8a5304da1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1550",
+      "f": 1550,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "36dc917d5f8e8fa98db7fae9f793444d5801cd3bae96784e811c18f95fd41035"
+    },
+    {
+      "id": "CAM-A:short-independent:f1551",
+      "f": 1551,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "47381614d8eb23035caf5e255bb371a83dd25c8473fe242371823f5c140800f9"
+    },
+    {
+      "id": "CAM-A:short-independent:f1552",
+      "f": 1552,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6bf1e0942d1c7f7b26261069f00e0f6e71c62331e20cd3bc879385a0c27c453f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1553",
+      "f": 1553,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4cf86a52305b12ce0fc0d0d5773f80e99f3c7a4ddb14ebd935fb55fbdea45085"
+    },
+    {
+      "id": "CAM-A:short-independent:f1554",
+      "f": 1554,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4cccb3376d5d6bb6965a71b9c44537de7da13fe5fd20255df217a0d8d620de8c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1555",
+      "f": 1555,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "6e4e586c39f79025699c95211261ac32c246acc20d0074267af6216a14f74be6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1556",
+      "f": 1556,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7777e9f2b949ab1a7ab1d29bac1b6aac817df62b94ad2f40141e14b9d7429c92"
+    },
+    {
+      "id": "CAM-A:short-independent:f1557",
+      "f": 1557,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "233bfb8d3f76c9cc00348f62c3f47607fe173daff410d285631ad84e8945f027"
+    },
+    {
+      "id": "CAM-A:short-independent:f1558",
+      "f": 1558,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e05765d049532ffd2a8cf90a05a47d11789525b87eddd9ef4e9a336b8ead062d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1559",
+      "f": 1559,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "56c4390e0513b6490a43407cf9973d28128b9561b5411df62ce4e18d91f840f8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1560",
+      "f": 1560,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5aafa914587d1668890bba02422e9dabbcc594a0593459c67dd46ed1ad92dcf8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1561",
+      "f": 1561,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "a892996ade437be5cef56139d7ae00da130b49949e3e0553f0901a572790397e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1562",
+      "f": 1562,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e6cd8eb94d2d479187fd6f3808f6e167304a63d4a7b05d1548c889ae391900fc"
+    },
+    {
+      "id": "CAM-A:short-independent:f1563",
+      "f": 1563,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "759f44bb3eee4ec729b977d9637918202d8019f43122297018a3df767ee04e71"
+    },
+    {
+      "id": "CAM-A:short-independent:f1564",
+      "f": 1564,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "69e31d113d6fa85ed8c108812f335ba3aaac4398efa2fa1c2fd6cdb21027a9cf"
+    },
+    {
+      "id": "CAM-A:short-independent:f1565",
+      "f": 1565,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "bbb014bab8181a3b77c265956de6087d9be8e499f19277a3ba5babb77e4c0f47"
+    },
+    {
+      "id": "CAM-A:short-independent:f1566",
+      "f": 1566,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "21fa13353ab38ce394a7d3c6c336ec86cb1809f9f21d0ef83f2cb3b02b69531d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1567",
+      "f": 1567,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5937bfd5b861653a0b8e0d0236bf4fee8c5e40dffbfcc0f152dc0a79ae07d42f"
+    },
+    {
+      "id": "CAM-A:short-independent:f1568",
+      "f": 1568,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4eaf53596dba7c71815d572a2444afb0c18e981bcd4e109d7858a3804fbbb8a6"
+    },
+    {
+      "id": "CAM-A:short-independent:f1569",
+      "f": 1569,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7050a0731786952899007fd69d9e2979d5285c31d138a75833470ffad5e07eba"
+    },
+    {
+      "id": "CAM-A:short-independent:f1570",
+      "f": 1570,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e33ad5c78a7cc396ca100d2199001dc21bf6cdaeea303886e4cc3ce8a8f2758b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1571",
+      "f": 1571,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "2aa17a53e002ede770df5d4162a739e5bed4ab596594affafcce7e739470e099"
+    },
+    {
+      "id": "CAM-A:short-independent:f1572",
+      "f": 1572,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "056963506961227f17b2adc39cab694e3c92d2bfb5279aa5ed9bf42de9b589c8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1573",
+      "f": 1573,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "dfe76f2295c5d4e11c959d6df83af0fa816288e97458eba299908697f0315b2a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1574",
+      "f": 1574,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "c4807489d1baa3615332d298837b2922a4344f72c9a3b848e9c0ba1fb310cf4e"
+    },
+    {
+      "id": "CAM-A:short-independent:f1575",
+      "f": 1575,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "fbead74b61e75a656106e75bcb1c8441a60db8a3182d1221417ca40bf7cfd2cb"
+    },
+    {
+      "id": "CAM-A:short-independent:f1576",
+      "f": 1576,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f9e8cb6d498f7eef89eaada87f5a18dacc397919e4030b195219ac306c783274"
+    },
+    {
+      "id": "CAM-A:short-independent:f1577",
+      "f": 1577,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "18edddd23c370b3ee5b456d147568ead15e2a96e59f6e8b4c9763a64ad6da52b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1578",
+      "f": 1578,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "a41745a55a38a4aff1eefbbc75a6c0786dc5916a8397d3dc276ee8d9496ba10b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1579",
+      "f": 1579,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "0e2aef6d2b5d43f0390080ee0fba12a3c4cdc6a3ed825317b9d9ef480916cb69"
+    },
+    {
+      "id": "CAM-A:short-independent:f1580",
+      "f": 1580,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ea2d0aa1b32f07b07a37ed20cc02b043ba04264dc529ca3b19e30cb63c1a764b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1581",
+      "f": 1581,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "53e2cb65e99d28027a0e796b4836e539ed74cc34147907ad313ef41389c1f485"
+    },
+    {
+      "id": "CAM-A:short-independent:f1582",
+      "f": 1582,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7a385d2fca48eda41d3127323221059a959995b8806522445619f73118bf848d"
+    },
+    {
+      "id": "CAM-A:short-independent:f1583",
+      "f": 1583,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "16fb6527414417e12c7d2eda6db2f6656c64e28f6a2538ee5d16a446072b6e4a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1584",
+      "f": 1584,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "5a247cca7c68976aa72bd35c94ac375cd92c603a00c2933202577f91505adf23"
+    },
+    {
+      "id": "CAM-A:short-independent:f1585",
+      "f": 1585,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e6891d49f4f99a7c0dcd744bbaf9cf67230ac90621f5b972da5a5b6f3b1d7b4b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1586",
+      "f": 1586,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "892f228fab34f8293703da5fc3bb405b15ecc169bbc066c73b2235141d246feb"
+    },
+    {
+      "id": "CAM-A:short-independent:f1587",
+      "f": 1587,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e245f7c8bc27d2315f4a052ad03b7b0bdeb0aeb1abc1b6895b7affc721258162"
+    },
+    {
+      "id": "CAM-A:short-independent:f1588",
+      "f": 1588,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "16379f363958eecad3110c6adbdd00f6049ab94fcf5cbf886a80406ce3cea2e8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1589",
+      "f": 1589,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b460e70e124d13b13cbd709dc22723f29b790d28c08b3f01cc39e9337ecf2d4a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1590",
+      "f": 1590,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "2c0016bd50ac31f1143df89521f9d047b7a2bca9c35ee35f1607e9b56b75a6c9"
+    },
+    {
+      "id": "CAM-A:short-independent:f1591",
+      "f": 1591,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f50d2c815e8193829a66f5cf2ea3927f8258bc2e9674c3ce8caab5d3cbb765eb"
+    },
+    {
+      "id": "CAM-A:short-independent:f1592",
+      "f": 1592,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "92d200d6c7f56cbd0b0ef4a7f299d14cb028e60872a3c429c23a48743d63ef09"
+    },
+    {
+      "id": "CAM-A:short-independent:f1593",
+      "f": 1593,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9aa2be47e4302e2dbf4916afaa0e667064f0668d63e1c80c52b71f9620ad1345"
+    },
+    {
+      "id": "CAM-A:short-independent:f1594",
+      "f": 1594,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b3e8576417c5428c877b9e29d962af3d8164f780643e8b3bac439410d02fbe3a"
+    },
+    {
+      "id": "CAM-A:short-independent:f1595",
+      "f": 1595,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4b1d48400144bcc6a23f99e7d987dd2db8a9ffbe9042694bee56f06688e44de9"
+    },
+    {
+      "id": "CAM-A:short-independent:f1596",
+      "f": 1596,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "33992835a27e124655bc1ea33fedcc64585154bf68aa47a573ee89b4e6a28c89"
+    },
+    {
+      "id": "CAM-A:short-independent:f1597",
+      "f": 1597,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f3ec6daa80234328ce637d03edf89f14a3470f5f45c1a658b379cb197dec2924"
+    },
+    {
+      "id": "CAM-A:short-independent:f1598",
+      "f": 1598,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "52ae4d282744df81c1fe83cefaed96c48818a4eb0e7c7fe54f2ba112142c2401"
+    },
+    {
+      "id": "CAM-A:short-independent:f1599",
+      "f": 1599,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "47c0d3db98fb19933c35c8674bb655617f30378c2b34b1bee589408ed6988204"
+    },
+    {
+      "id": "CAM-A:short-independent:f1600",
+      "f": 1600,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b0b7c9f17b516539742bf7013e8481fad40c79a9e4a665cb1fc2f4d1268770d7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1601",
+      "f": 1601,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b4b47fabe7e2a6c4aa60e1d0af2775879baf151c819b02c2882c9420e5c37c63"
+    },
+    {
+      "id": "CAM-A:short-independent:f1602",
+      "f": 1602,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "342970210341be54320b8378a3a8a5d8046d884762d63b36ca7d75905dd8ddea"
+    },
+    {
+      "id": "CAM-A:short-independent:f1603",
+      "f": 1603,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "9fc7be1ea760b6e07c238322c857374a52b341ab87c1a71b6f57bda122c24c9b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1604",
+      "f": 1604,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "64c8aac5384414b4d336fac178f0fd26e3112290002d326503ee6b6c68ba5ae7"
+    },
+    {
+      "id": "CAM-A:short-independent:f1605",
+      "f": 1605,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "ddb5ed2b3e3574244d2cf4fa2fcba3ae3fc638e28df63b46c6a7315b810aea53"
+    },
+    {
+      "id": "CAM-A:short-independent:f1606",
+      "f": 1606,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "e55df527ecbab17134f9b6bd385ab7082afa469d67f982bb484978c96cee5d79"
+    },
+    {
+      "id": "CAM-A:short-independent:f1607",
+      "f": 1607,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "4dd2d0c8c745c717a3755152d4c3314c06b5d0ce04202d2213f44940accf028b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1608",
+      "f": 1608,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "fa35affb5518ab23012b755bc24c25fe740e9baafd23524e7b2613f8667c6afc"
+    },
+    {
+      "id": "CAM-A:short-independent:f1609",
+      "f": 1609,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "15967badb01093b67f24d850640d292a5c23ae6d4c887c19ce79719b36945bc4"
+    },
+    {
+      "id": "CAM-A:short-independent:f1610",
+      "f": 1610,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "b79a1120a05259b5736eed505d1b888bd691d7c68b7dba94c47634d8521b57ba"
+    },
+    {
+      "id": "CAM-A:short-independent:f1611",
+      "f": 1611,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "51cd9828111c5641d2622953bb06d8115c8af0cbc488da5693cbbc2aa756903b"
+    },
+    {
+      "id": "CAM-A:short-independent:f1612",
+      "f": 1612,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "7adf2001a24f3a9b9bfc13017f5e8a8195b95d5f14ffc3c46e89b1a22ffb5386"
+    },
+    {
+      "id": "CAM-A:short-independent:f1613",
+      "f": 1613,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "3e4617449f3dfca7f467d5b41a4df6af7f151a29676a96ef97ac14afba9299e8"
+    },
+    {
+      "id": "CAM-A:short-independent:f1614",
+      "f": 1614,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "91dc09ad2464e7b176c74fdfbe725379585dbe4844fa593e3904a6e9270d11ac"
+    },
+    {
+      "id": "CAM-A:short-independent:f1615",
+      "f": 1615,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "908570b26b972565de7ff3993de7e824a4f3e5ec14ba169c974b3719588e4d0c"
+    },
+    {
+      "id": "CAM-A:short-independent:f1616",
+      "f": 1616,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "2e889879c4e18034b1e9ff9c5186a28095e5bd3e941eed29271d48420fdfd008"
+    },
+    {
+      "id": "CAM-A:short-independent:f1617",
+      "f": 1617,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "f7a49067d527442447040cf010b0cf18235f7bd65874b1fcc165356a1c52e3c1"
+    },
+    {
+      "id": "CAM-A:short-independent:f1618",
+      "f": 1618,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "99b700bd31760528118c636be295fb9b410190e26c652681125ac51839d6cb95"
+    },
+    {
+      "id": "CAM-A:short-independent:f1619",
+      "f": 1619,
+      "cameraId": "CAM-A",
+      "exposure": "short-independent",
+      "status": "ok",
+      "sha256": "663f29d38fb56100e14f1d3bce41850344513695ff6d6890975948b5b03e9092"
+    }
+  ],
+  "addedRecordCount": 220,
+  "addedSourceId": "CAM-A/short-independent"
+}

@@ -1,0 +1,28 @@
+{
+  "holes": [
+    {
+      "id": "HOLE-CAMB-GAP",
+      "cameraId": "CAM-B",
+      "exposures": [
+        "long",
+        "short"
+      ],
+      "startFrame": 1240,
+      "endFrame": 1360,
+      "kind": "camera_outage",
+      "label": "二号机 CAM-B 整路观测缺失"
+    },
+    {
+      "id": "HOLE-CAMA-SE-DROP",
+      "cameraId": "CAM-A",
+      "exposures": [
+        "short"
+      ],
+      "startFrame": 1488,
+      "endFrame": 1512,
+      "kind": "frame_drop",
+      "label": "一号机 CAM-A 短曝光漏帧区间",
+      "linkedEvent": "E2"
+    }
+  ]
+}

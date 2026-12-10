@@ -1,0 +1,465 @@
+{
+  "generatedAt": "2026-12-10T17:11:09.460Z",
+  "count": 3,
+  "certificates": [
+    {
+      "certificateId": "CERT-E1",
+      "eventId": "E1",
+      "revision": 1,
+      "status": "frame_precise",
+      "direction": "dim",
+      "startFrame": 600,
+      "startTimestampSec": 10,
+      "startRange": [
+        600,
+        600
+      ],
+      "consensusRange": [
+        600,
+        600
+      ],
+      "fusion": "intersection",
+      "precisionRule": ">=2 个独立紧证据源（CAM-A/long + CAM-A/short + CAM-B/long + CAM-B/short）一致，共识宽度 0 帧",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "sourceId": "CAM-A/long",
+          "cameraId": "CAM-A",
+          "exposure": "long",
+          "lengthFrames": 18,
+          "estimate": 600,
+          "interval": [
+            600,
+            600
+          ],
+          "fitInterval": [
+            600,
+            600
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 999.358,
+          "muAfter": 619.47,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 600,
+            "geoHi": 600,
+            "preSideCount": 63,
+            "postSideCount": 71
+          }
+        },
+        {
+          "sourceId": "CAM-A/short",
+          "cameraId": "CAM-A",
+          "exposure": "short",
+          "lengthFrames": 2,
+          "estimate": 600,
+          "interval": [
+            600,
+            600
+          ],
+          "fitInterval": [
+            600,
+            600
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 1000.6,
+          "muAfter": 620.002,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 600,
+            "geoHi": 600,
+            "preSideCount": 72,
+            "postSideCount": 45
+          }
+        },
+        {
+          "sourceId": "CAM-B/long",
+          "cameraId": "CAM-B",
+          "exposure": "long",
+          "lengthFrames": 10,
+          "estimate": 600,
+          "interval": [
+            600,
+            600
+          ],
+          "fitInterval": [
+            600,
+            600
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 998.65,
+          "muAfter": 619.325,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 600,
+            "geoHi": 600,
+            "preSideCount": 65,
+            "postSideCount": 61
+          }
+        },
+        {
+          "sourceId": "CAM-B/short",
+          "cameraId": "CAM-B",
+          "exposure": "short",
+          "lengthFrames": 1,
+          "estimate": 600,
+          "interval": [
+            600,
+            600
+          ],
+          "fitInterval": [
+            600,
+            600
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 999.542,
+          "muAfter": 619.505,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 600,
+            "geoHi": 600,
+            "preSideCount": 57,
+            "postSideCount": 60
+          }
+        }
+      ],
+      "issuedAt": "analysis",
+      "expectedEvent": {
+        "id": "E1",
+        "startFrame": 600,
+        "direction": "dim"
+      },
+      "sealedTruth": {
+        "takeId": "PM-CROSS-E1",
+        "eventId": "E1",
+        "crossesDimming": true,
+        "windowStartFrame": 540,
+        "windowEndFrame": 720,
+        "direction": "dim",
+        "startFrame": 600,
+        "startTimestampSec": 10,
+        "levelBeforePU": 1000,
+        "levelAfterPU": 620,
+        "changePct": -38
+      }
+    },
+    {
+      "certificateId": "CERT-E2",
+      "eventId": "E2",
+      "revision": 1,
+      "status": "frame_precise",
+      "direction": "brighten",
+      "startFrame": 1500,
+      "startTimestampSec": 25,
+      "startRange": [
+        1500,
+        1500
+      ],
+      "consensusRange": [
+        1500,
+        1500
+      ],
+      "fusion": "intersection",
+      "precisionRule": ">=2 个独立紧证据源（CAM-A/long + CAM-B/long + CAM-B/short）一致，共识宽度 0 帧",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "sourceId": "CAM-A/long",
+          "cameraId": "CAM-A",
+          "exposure": "long",
+          "lengthFrames": 18,
+          "estimate": 1500,
+          "interval": [
+            1500,
+            1500
+          ],
+          "fitInterval": [
+            1500,
+            1500
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "brighten",
+          "muBefore": 619.599,
+          "muAfter": 969.165,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 1500,
+            "geoHi": 1500,
+            "preSideCount": 60,
+            "postSideCount": 74
+          }
+        },
+        {
+          "sourceId": "CAM-A/short",
+          "cameraId": "CAM-A",
+          "exposure": "short",
+          "lengthFrames": 2,
+          "estimate": 1489,
+          "interval": [
+            1489,
+            1512
+          ],
+          "fitInterval": [
+            1489,
+            1512
+          ],
+          "tight": false,
+          "quality": "degraded",
+          "direction": "brighten",
+          "muBefore": 619.928,
+          "muAfter": 969.997,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 1489,
+            "geoHi": 1512,
+            "preSideCount": 63,
+            "postSideCount": 32
+          }
+        },
+        {
+          "sourceId": "CAM-B/long",
+          "cameraId": "CAM-B",
+          "exposure": "long",
+          "lengthFrames": 10,
+          "estimate": 1500,
+          "interval": [
+            1500,
+            1500
+          ],
+          "fitInterval": [
+            1500,
+            1500
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "brighten",
+          "muBefore": 619.342,
+          "muAfter": 968.75,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 1500,
+            "geoHi": 1500,
+            "preSideCount": 60,
+            "postSideCount": 66
+          }
+        },
+        {
+          "sourceId": "CAM-B/short",
+          "cameraId": "CAM-B",
+          "exposure": "short",
+          "lengthFrames": 1,
+          "estimate": 1500,
+          "interval": [
+            1500,
+            1500
+          ],
+          "fitInterval": [
+            1500,
+            1500
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "brighten",
+          "muBefore": 620.164,
+          "muAfter": 970.559,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 1500,
+            "geoHi": 1500,
+            "preSideCount": 73,
+            "postSideCount": 44
+          }
+        }
+      ],
+      "issuedAt": "analysis",
+      "expectedEvent": {
+        "id": "E2",
+        "startFrame": 1500,
+        "direction": "brighten"
+      },
+      "sealedTruth": {
+        "takeId": "PM-CROSS-E2",
+        "eventId": "E2",
+        "crossesDimming": true,
+        "windowStartFrame": 1440,
+        "windowEndFrame": 1620,
+        "direction": "brighten",
+        "startFrame": 1500,
+        "startTimestampSec": 25,
+        "levelBeforePU": 620,
+        "levelAfterPU": 970,
+        "changePct": 56.45
+      }
+    },
+    {
+      "certificateId": "CERT-E3",
+      "eventId": "E3",
+      "revision": 1,
+      "status": "frame_precise",
+      "direction": "dim",
+      "startFrame": 2100,
+      "startTimestampSec": 35,
+      "startRange": [
+        2100,
+        2100
+      ],
+      "consensusRange": [
+        2100,
+        2100
+      ],
+      "fusion": "intersection",
+      "precisionRule": ">=2 个独立紧证据源（CAM-A/long + CAM-A/short + CAM-B/long + CAM-B/short）一致，共识宽度 0 帧",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "sourceId": "CAM-A/long",
+          "cameraId": "CAM-A",
+          "exposure": "long",
+          "lengthFrames": 18,
+          "estimate": 2100,
+          "interval": [
+            2100,
+            2100
+          ],
+          "fitInterval": [
+            2100,
+            2100
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 969.22,
+          "muAfter": 479.607,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 2100,
+            "geoHi": 2100,
+            "preSideCount": 73,
+            "postSideCount": 61
+          }
+        },
+        {
+          "sourceId": "CAM-A/short",
+          "cameraId": "CAM-A",
+          "exposure": "short",
+          "lengthFrames": 2,
+          "estimate": 2100,
+          "interval": [
+            2100,
+            2100
+          ],
+          "fitInterval": [
+            2100,
+            2100
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 970.326,
+          "muAfter": 480.424,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 2100,
+            "geoHi": 2100,
+            "preSideCount": 58,
+            "postSideCount": 60
+          }
+        },
+        {
+          "sourceId": "CAM-B/long",
+          "cameraId": "CAM-B",
+          "exposure": "long",
+          "lengthFrames": 10,
+          "estimate": 2100,
+          "interval": [
+            2100,
+            2100
+          ],
+          "fitInterval": [
+            2100,
+            2100
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 968.553,
+          "muAfter": 479.424,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 2100,
+            "geoHi": 2100,
+            "preSideCount": 68,
+            "postSideCount": 58
+          }
+        },
+        {
+          "sourceId": "CAM-B/short",
+          "cameraId": "CAM-B",
+          "exposure": "short",
+          "lengthFrames": 1,
+          "estimate": 2100,
+          "interval": [
+            2100,
+            2100
+          ],
+          "fitInterval": [
+            2100,
+            2100
+          ],
+          "tight": true,
+          "quality": "strong",
+          "direction": "dim",
+          "muBefore": 970.238,
+          "muAfter": 480.22,
+          "hasPreSide": true,
+          "hasPostSide": true,
+          "geometric": {
+            "geoLo": 2100,
+            "geoHi": 2100,
+            "preSideCount": 63,
+            "postSideCount": 53
+          }
+        }
+      ],
+      "issuedAt": "analysis",
+      "expectedEvent": {
+        "id": "E3",
+        "startFrame": 2100,
+        "direction": "dim"
+      },
+      "sealedTruth": {
+        "takeId": "PM-CROSS-E3",
+        "eventId": "E3",
+        "crossesDimming": true,
+        "windowStartFrame": 2040,
+        "windowEndFrame": 2220,
+        "direction": "dim",
+        "startFrame": 2100,
+        "startTimestampSec": 35,
+        "levelBeforePU": 970,
+        "levelAfterPU": 480,
+        "changePct": -50.52
+      }
+    }
+  ]
+}

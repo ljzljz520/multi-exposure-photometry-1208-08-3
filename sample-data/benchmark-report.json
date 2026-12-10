@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-10T17:11:10.541Z",
+  "budgetMs": 1800,
+  "core": {
+    "kind": "dual-core-pair-pipeline",
+    "workerCount": 2,
+    "totalPairs": 6000000,
+    "pairsProcessed": 6000000,
+    "wallMs": 217.39,
+    "budgetMs": 1800,
+    "pass": true,
+    "workers": [
+      {
+        "chunkId": 0,
+        "pairs": 3000000,
+        "alignedPairs": 3000000,
+        "processMs": 24.319,
+        "meanA": 798.6008,
+        "meanB": 798.602,
+        "stdA": 189.6595,
+        "rangeA": [
+          617.72,
+          1002.02
+        ],
+        "crossChannelMeanDeviationPct": 0.0001,
+        "changeScan": {
+          "sampledIndex": 22032,
+          "approxPairIndex": 1410048,
+          "jumpPU": 379.95
+        }
+      },
+      {
+        "chunkId": 1,
+        "pairs": 3000000,
+        "alignedPairs": 3000000,
+        "processMs": 23.694,
+        "meanA": 798.6006,
+        "meanB": 798.5997,
+        "stdA": 189.6589,
+        "rangeA": [
+          617.72,
+          1002.02
+        ],
+        "crossChannelMeanDeviationPct": 0.0001,
+        "changeScan": {
+          "sampledIndex": 22032,
+          "approxPairIndex": 1410048,
+          "jumpPU": 379.79
+        }
+      }
+    ],
+    "aggregate": {
+      "meanA": 798.6007,
+      "meanB": 798.6009,
+      "longShortMeanDeviationPct": 0,
+      "perWorkerProcessMs": [
+        24.319,
+        23.694
+      ]
+    }
+  },
+  "render": {
+    "kind": "zoomable-curve-render",
+    "points": 6000000,
+    "widthPx": 1600,
+    "lodMs": 16.26,
+    "drawReplayMs": 0.46,
+    "totalMs": 16.72,
+    "budgetMs": 1800,
+    "pass": true,
+    "drawPoints": 6369,
+    "buckets": 1600,
+    "decimated": true,
+    "drawCalls": {
+      "beginPath": 1,
+      "moveTo": 1,
+      "lineTo": 6368,
+      "stroke": 1,
+      "moves": 1,
+      "lines": 6368
+    }
+  },
+  "allPass": true
+}

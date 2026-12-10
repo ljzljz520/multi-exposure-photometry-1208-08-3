@@ -1,0 +1,52 @@
+{
+  "version": "cal-2026-12-10+rev-independent-se",
+  "jointUnit": "PU",
+  "frameRateHz": 60,
+  "cameras": {
+    "CAM-A": {
+      "label": "一号机 CAM-A",
+      "calibrationUnit": "A-cal",
+      "toJoint": 1,
+      "exposures": {
+        "long": {
+          "exposureFrames": 18,
+          "dark": 120,
+          "gain": 9.607679999999998,
+          "gainErrorPct": 0.08
+        },
+        "short": {
+          "exposureFrames": 2,
+          "dark": 118,
+          "gain": 9.5952,
+          "gainErrorPct": -0.05
+        },
+        "short-independent": {
+          "exposureFrames": 1,
+          "dark": 117.5,
+          "gain": 9.602879999999999,
+          "gainErrorPct": 0.03,
+          "sourceId": "CAM-A/short-independent"
+        }
+      }
+    },
+    "CAM-B": {
+      "label": "二号机 CAM-B",
+      "calibrationUnit": "B-cal",
+      "toJoint": 0.9992,
+      "exposures": {
+        "long": {
+          "exposureFrames": 10,
+          "dark": 124,
+          "gain": 10.40416,
+          "gainErrorPct": 0.04
+        },
+        "short": {
+          "exposureFrames": 1,
+          "dark": 122,
+          "gain": 10.391680000000001,
+          "gainErrorPct": -0.08
+        }
+      }
+    }
+  }
+}

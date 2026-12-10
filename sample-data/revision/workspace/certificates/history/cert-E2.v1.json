@@ -1,0 +1,90 @@
+{
+  "certificateId": "CERT-E2",
+  "eventId": "E2",
+  "revision": 1,
+  "status": "range_only",
+  "direction": "brighten",
+  "startFrame": null,
+  "startRange": [
+    1489,
+    1512
+  ],
+  "consensusRange": [
+    1500,
+    1500
+  ],
+  "conservativeEnvelope": [
+    1489,
+    1512
+  ],
+  "fusion": "intersection",
+  "precisionRule": "独立紧证据源仅 1 个（需 >=2）",
+  "confidence": 0,
+  "evidence": [
+    {
+      "sourceId": "CAM-A/long",
+      "cameraId": "CAM-A",
+      "exposure": "long",
+      "lengthFrames": 18,
+      "estimate": 1500,
+      "interval": [
+        1500,
+        1500
+      ],
+      "fitInterval": [
+        1500,
+        1500
+      ],
+      "tight": true,
+      "quality": "strong",
+      "direction": "brighten",
+      "muBefore": 619.633,
+      "muAfter": 969.148,
+      "hasPreSide": true,
+      "hasPostSide": true,
+      "geometric": {
+        "geoLo": 1500,
+        "geoHi": 1500,
+        "preSideCount": 66,
+        "postSideCount": 68
+      }
+    },
+    {
+      "sourceId": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "lengthFrames": 2,
+      "estimate": 1489,
+      "interval": [
+        1489,
+        1512
+      ],
+      "fitInterval": [
+        1489,
+        1512
+      ],
+      "tight": false,
+      "quality": "degraded",
+      "direction": "brighten",
+      "muBefore": 620.945,
+      "muAfter": 970.508,
+      "hasPreSide": true,
+      "hasPostSide": true,
+      "geometric": {
+        "geoLo": 1489,
+        "geoHi": 1512,
+        "preSideCount": 60,
+        "postSideCount": 35
+      }
+    }
+  ],
+  "issuedAt": "analysis",
+  "expectedEvent": {
+    "id": "E2",
+    "startFrame": 1500,
+    "direction": "brighten"
+  },
+  "revisionId": "rev-stage1-baseline",
+  "frameManifestRevision": 1,
+  "workspaceId": "rev-episode-E2"
+}

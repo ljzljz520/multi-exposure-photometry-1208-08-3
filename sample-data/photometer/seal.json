@@ -1,0 +1,7 @@
+{
+  "algorithm": "sha256",
+  "canonicalSha256": "de273907b6feeacfd2c256cac452ade452e8ba5aceec7b33ca3e03013f9e494a",
+  "truthFile": "truth.json",
+  "sealedAt": "2026-12-10T00:00:00.000Z",
+  "verification": "npm run analyze  # recomputes canonical SHA-256"
+}

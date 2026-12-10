@@ -1,0 +1,42 @@
+{
+  "channelHoles": [
+    {
+      "key": "CAM-B/long",
+      "cameraId": "CAM-B",
+      "exposure": "long",
+      "startFrame": 1240,
+      "endFrame": 1360,
+      "durationFrames": 120,
+      "kind": "missing"
+    },
+    {
+      "key": "CAM-B/short",
+      "cameraId": "CAM-B",
+      "exposure": "short",
+      "startFrame": 1240,
+      "endFrame": 1360,
+      "durationFrames": 120,
+      "kind": "missing"
+    },
+    {
+      "key": "CAM-A/short",
+      "cameraId": "CAM-A",
+      "exposure": "short",
+      "startFrame": 1488,
+      "endFrame": 1512,
+      "durationFrames": 24,
+      "kind": "dropped"
+    }
+  ],
+  "cameraGaps": [
+    {
+      "id": "camera-gap-CAM-B-1240-1360",
+      "cameraId": "CAM-B",
+      "startFrame": 1240,
+      "endFrame": 1360,
+      "durationFrames": 120,
+      "durationSec": 2,
+      "label": "二号机 CAM-B 观测缺口"
+    }
+  ]
+}
