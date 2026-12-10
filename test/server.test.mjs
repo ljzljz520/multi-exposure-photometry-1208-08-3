@@ -152,3 +152,75 @@ describe('raw frame endpoint', () => {
     assert.equal(unknown.res.status, 404);
   });
 });
+
+describe('fragment version-selection API', () => {
+  test('GET /core/version-selection.js serves the isomorphic workflow core', async () => {
+    const { res, text } = await get('/core/version-selection.js');
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get('content-type'), /text\/javascript/);
+    assert.ok(text.includes('runVersionSelectionPipeline'));
+    assert.ok(text.includes('PREVIEW_P95_BUDGET_MS'));
+  });
+
+  test('/api/version-selection returns the canonical passing summary', async () => {
+    const { res, text } = await get('/api/version-selection');
+    assert.equal(res.status, 200);
+    const body = JSON.parse(text);
+    assert.equal(body.available, true);
+    const s = body.summary;
+    assert.equal(s.pass, true);
+    assert.equal(s.frame, 1008);
+    assert.equal(s.finalWindow.recommendedVersionId, 'plate-strokes');
+    assert.equal(s.signOff.versionId, 'plate-strokes');
+    assert.equal(s.signOff.cellCount, 5184);
+    assert.equal(s.grayCheck.pass, true);
+    assert.ok(s.grayCheck.doorplateGapPct < 1);
+    assert.equal(s.parity.pass, true);
+    assert.equal(s.parity.mismatchCount, 0);
+    // skipBenchmark -> no latency block in this lightweight endpoint.
+    assert.equal(s.latency, null);
+  });
+
+  test('/api/version-proof serves the sealed generated proof', async () => {
+    const { res, text } = await get('/api/version-proof');
+    assert.equal(res.status, 200);
+    const body = JSON.parse(text);
+    assert.equal(body.available, true);
+    assert.equal(body.proof.pipelinePass, true);
+    assert.equal(body.proof.gates.previewP95Within220Ms, true);
+    assert.ok(body.proof.seal.canonicalSha256.length === 64);
+    assert.ok(body.proof.artifacts.length >= 10);
+  });
+
+  test('/api/version-bench runs a real seek benchmark under the 220 ms budget', async () => {
+    const { res, text } = await get('/api/version-bench?n=31');
+    assert.equal(res.status, 200);
+    const b = JSON.parse(text);
+    assert.equal(b.samples, 31);
+    assert.equal(b.preview.schemes, 2);
+    assert.equal(b.budgetP95Ms, 220);
+    assert.ok(b.latency.p95Ms <= 220, `p95=${b.latency.p95Ms}`);
+    assert.equal(b.pass, true);
+  });
+
+  test('/api/version-preview returns a 960x540 PNG for either version', async () => {
+    for (const version of ['lamp-detail', 'plate-strokes']) {
+      const { res, buf } = await get(`/api/version-preview?frame=1008&version=${version}`);
+      assert.equal(res.status, 200, version);
+      assert.match(res.headers.get('content-type'), /image\/png/);
+      assert.ok(buf.subarray(0, 8).equals(PNG_MAGIC));
+      assert.equal(buf.readUInt32BE(16), 960); // IHDR width
+      assert.equal(buf.readUInt32BE(20), 540); // IHDR height
+      assert.ok(buf.length > 2000);
+    }
+  });
+
+  test('/api/version-preview rejects unknown version and out-of-range frame', async () => {
+    const badVersion = await get('/api/version-preview?frame=1008&version=nope');
+    assert.equal(badVersion.res.status, 400);
+    const badFrame = await get('/api/version-preview?frame=99999&version=plate-strokes');
+    assert.equal(badFrame.res.status, 400);
+    const nonInt = await get('/api/version-preview?frame=abc&version=plate-strokes');
+    assert.equal(nonInt.res.status, 400);
+  });
+});

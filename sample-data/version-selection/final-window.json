@@ -1,0 +1,346 @@
+{
+  "kind": "finalize-window",
+  "workflowId": "fragment-mosaic-version-selection",
+  "frame": 1008,
+  "tSec": 42,
+  "fps": 24,
+  "frozenMomentSharedByBothVersions": true,
+  "grid": {
+    "cols": 96,
+    "rows": 54,
+    "cells": 5184,
+    "previewWidth": 960,
+    "previewHeight": 540
+  },
+  "physicalSamples": [
+    {
+      "id": "TS-LAMP-01",
+      "kind": "lamp-core-transmission",
+      "label": "壁灯灯芯实物透射样片",
+      "refLabel": "灯芯饱和面积标定",
+      "metricKey": "lampCoreSaturatedCells",
+      "metricLabel": "灯芯饱和格数（面积）",
+      "range": [
+        24,
+        128
+      ],
+      "nominal": 72,
+      "unit": "cells@96x54",
+      "sourceAreaPerCellPx": 400,
+      "halfResAreaPerCellPx": 100
+    },
+    {
+      "id": "TS-PLATE-01",
+      "kind": "doorplate-strokes",
+      "label": "门牌笔画实物透射样片",
+      "refLabel": "可辨认门牌笔画标定",
+      "metricKey": "recognizableStrokeCount",
+      "metricLabel": "可辨认门牌笔画数",
+      "range": [
+        7,
+        8
+      ],
+      "nominal": 8,
+      "unit": "strokes/8"
+    }
+  ],
+  "versions": [
+    {
+      "versionId": "lamp-detail",
+      "label": "壁灯细节版",
+      "shortLabel": "留灯版",
+      "purpose": "高光保护色调：留住壁灯灯芯与灯面细节，抑制饱和扩散",
+      "accent": "#ffb454",
+      "frame": 1008,
+      "tSec": 42,
+      "metrics": {
+        "saturationThresholdQ": 252,
+        "lampCoreCells": 224,
+        "lampCoreSaturatedCells": 66,
+        "lampCoreSaturatedFraction": 0.2946,
+        "lampCoreSaturatedAreaHalfResPx": 6600,
+        "lampCoreSaturatedAreaSourcePx": 26400,
+        "lampPanelCells": 1920,
+        "lampPanelSaturatedCells": 66,
+        "lampPanelSaturatedFraction": 0.0344,
+        "recognizableStrokeCount": 0,
+        "totalStrokes": 8,
+        "strokes": [
+          {
+            "strokeId": "DP-S1",
+            "label": "门牌笔画 1 · 上横",
+            "cellCount": 31,
+            "strokeMeanQ": 14.39,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 11.3,
+            "weberContrast": 0.536,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S2",
+            "label": "门牌笔画 2 · 左竖",
+            "cellCount": 14,
+            "strokeMeanQ": 12.71,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 9.63,
+            "weberContrast": 0.457,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S3",
+            "label": "门牌笔画 3 · 右竖",
+            "cellCount": 14,
+            "strokeMeanQ": 13.5,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 10.41,
+            "weberContrast": 0.494,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S4",
+            "label": "门牌笔画 4 · 中横",
+            "cellCount": 26,
+            "strokeMeanQ": 11.62,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 8.53,
+            "weberContrast": 0.404,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S5",
+            "label": "门牌笔画 5 · 中竖",
+            "cellCount": 12,
+            "strokeMeanQ": 12.25,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 9.16,
+            "weberContrast": 0.435,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S6",
+            "label": "门牌笔画 6 · 下横",
+            "cellCount": 31,
+            "strokeMeanQ": 10.81,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 7.72,
+            "weberContrast": 0.366,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S7",
+            "label": "门牌笔画 7 · 左短竖",
+            "cellCount": 4,
+            "strokeMeanQ": 9.5,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 6.41,
+            "weberContrast": 0.304,
+            "recognizable": false
+          },
+          {
+            "strokeId": "DP-S8",
+            "label": "门牌笔画 8 · 右短竖",
+            "cellCount": 4,
+            "strokeMeanQ": 9,
+            "plateGroundMeanQ": 3.09,
+            "deltaQ": 5.91,
+            "weberContrast": 0.28,
+            "recognizable": false
+          }
+        ],
+        "meanQ": 79.14
+      },
+      "sampleChecks": [
+        {
+          "sampleId": "TS-LAMP-01",
+          "kind": "lamp-core-transmission",
+          "label": "壁灯灯芯实物透射样片",
+          "refLabel": "灯芯饱和面积标定",
+          "metricKey": "lampCoreSaturatedCells",
+          "metricLabel": "灯芯饱和格数（面积）",
+          "value": 66,
+          "range": [
+            24,
+            128
+          ],
+          "unit": "cells@96x54",
+          "nominal": 72,
+          "withinRange": true,
+          "marginToLower": 42,
+          "marginToUpper": 62
+        },
+        {
+          "sampleId": "TS-PLATE-01",
+          "kind": "doorplate-strokes",
+          "label": "门牌笔画实物透射样片",
+          "refLabel": "可辨认门牌笔画标定",
+          "metricKey": "recognizableStrokeCount",
+          "metricLabel": "可辨认门牌笔画数",
+          "value": 0,
+          "range": [
+            7,
+            8
+          ],
+          "unit": "strokes/8",
+          "nominal": 8,
+          "withinRange": false,
+          "marginToLower": -7,
+          "marginToUpper": 8
+        }
+      ],
+      "conforms": false,
+      "failedSampleIds": [
+        "TS-PLATE-01"
+      ]
+    },
+    {
+      "versionId": "plate-strokes",
+      "label": "门牌笔画版",
+      "shortLabel": "抠字版",
+      "purpose": "暗部提亮曲线：把门牌深处笔画拉到可辨认，同时肩部保护灯芯",
+      "accent": "#6ea1ff",
+      "frame": 1008,
+      "tSec": 42,
+      "metrics": {
+        "saturationThresholdQ": 252,
+        "lampCoreCells": 224,
+        "lampCoreSaturatedCells": 89,
+        "lampCoreSaturatedFraction": 0.3973,
+        "lampCoreSaturatedAreaHalfResPx": 8900,
+        "lampCoreSaturatedAreaSourcePx": 35600,
+        "lampPanelCells": 1920,
+        "lampPanelSaturatedCells": 89,
+        "lampPanelSaturatedFraction": 0.0464,
+        "recognizableStrokeCount": 8,
+        "totalStrokes": 8,
+        "strokes": [
+          {
+            "strokeId": "DP-S1",
+            "label": "门牌笔画 1 · 上横",
+            "cellCount": 31,
+            "strokeMeanQ": 127.23,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 80.27,
+            "weberContrast": 1.236,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S2",
+            "label": "门牌笔画 2 · 左竖",
+            "cellCount": 14,
+            "strokeMeanQ": 120.71,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 73.76,
+            "weberContrast": 1.135,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S3",
+            "label": "门牌笔画 3 · 右竖",
+            "cellCount": 14,
+            "strokeMeanQ": 123.71,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 76.76,
+            "weberContrast": 1.182,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S4",
+            "label": "门牌笔画 4 · 中横",
+            "cellCount": 26,
+            "strokeMeanQ": 115.12,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 68.16,
+            "weberContrast": 1.049,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S5",
+            "label": "门牌笔画 5 · 中竖",
+            "cellCount": 12,
+            "strokeMeanQ": 118.67,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 71.71,
+            "weberContrast": 1.104,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S6",
+            "label": "门牌笔画 6 · 下横",
+            "cellCount": 31,
+            "strokeMeanQ": 110.52,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 63.56,
+            "weberContrast": 0.978,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S7",
+            "label": "门牌笔画 7 · 左短竖",
+            "cellCount": 4,
+            "strokeMeanQ": 102.5,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 55.54,
+            "weberContrast": 0.855,
+            "recognizable": true
+          },
+          {
+            "strokeId": "DP-S8",
+            "label": "门牌笔画 8 · 右短竖",
+            "cellCount": 4,
+            "strokeMeanQ": 101.25,
+            "plateGroundMeanQ": 46.96,
+            "deltaQ": 54.29,
+            "weberContrast": 0.836,
+            "recognizable": true
+          }
+        ],
+        "meanQ": 120.89
+      },
+      "sampleChecks": [
+        {
+          "sampleId": "TS-LAMP-01",
+          "kind": "lamp-core-transmission",
+          "label": "壁灯灯芯实物透射样片",
+          "refLabel": "灯芯饱和面积标定",
+          "metricKey": "lampCoreSaturatedCells",
+          "metricLabel": "灯芯饱和格数（面积）",
+          "value": 89,
+          "range": [
+            24,
+            128
+          ],
+          "unit": "cells@96x54",
+          "nominal": 72,
+          "withinRange": true,
+          "marginToLower": 65,
+          "marginToUpper": 39
+        },
+        {
+          "sampleId": "TS-PLATE-01",
+          "kind": "doorplate-strokes",
+          "label": "门牌笔画实物透射样片",
+          "refLabel": "可辨认门牌笔画标定",
+          "metricKey": "recognizableStrokeCount",
+          "metricLabel": "可辨认门牌笔画数",
+          "value": 8,
+          "range": [
+            7,
+            8
+          ],
+          "unit": "strokes/8",
+          "nominal": 8,
+          "withinRange": true,
+          "marginToLower": 1,
+          "marginToUpper": 0
+        }
+      ],
+      "conforms": true,
+      "failedSampleIds": []
+    }
+  ],
+  "compliantVersionIds": [
+    "plate-strokes"
+  ],
+  "recommendedVersionId": "plate-strokes",
+  "allRequiredMetricsInRange": true
+}

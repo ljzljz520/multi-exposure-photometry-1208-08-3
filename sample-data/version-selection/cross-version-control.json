@@ -1,0 +1,10 @@
+{
+  "kind": "cross-version-negative-control",
+  "signOffId": "SIGNOFF-plate-strokes-f1008",
+  "signedVersionId": "plate-strokes",
+  "otherVersionId": "lamp-detail",
+  "detectedMismatch": true,
+  "mismatchCellCount": 5184,
+  "pass": false,
+  "expectation": "delivery built from the OTHER version must be detected on every cell"
+}

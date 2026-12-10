@@ -3,7 +3,10 @@
 //   6 stable groups / 3 marked events / sealed photometer truth + seal,
 //   calibration deviation <= 0.3%, 3/3 exact event recovery vs truth,
 //   camera gap + E2 drop geometry, revision proof (v1 range -> v2 precise,
-//   hashes/sync), and the dual-core 6M benchmark budget.
+//   hashes/sync), the dual-core 6M benchmark budget, and the fragment
+//   version-selection bundle (gray <1% + masked cell drop, shared final
+//   window vs two physical samples, one signed set, cell-exact parity,
+//   cross-version/tamper detection, P95 <= 220 ms, sealed artifact hashes).
 //
 // Run: npm run verify:artifacts
 
@@ -12,8 +15,16 @@ import path from 'node:path';
 import { readJson, readJsonl } from '../src/node/artifacts.js';
 import {
   SAMPLE_DIR, BUNDLE_DIR, PHOTOMETER_DIR, ANALYSIS_DIR, REVISION_DIR,
+  VERSION_SELECTION_DIR,
 } from '../src/node/paths.js';
-import { verifySeal } from '../src/node/seal.js';
+import { verifySeal, sha256Hex, canonicalString } from '../src/node/seal.js';
+import {
+  GRID_CELL_COUNT, SIGN_OFF_FRAME, VERSION_LAMP, VERSION_PLATE,
+  EXPOSURE_ROUNDTRIP_TOLERANCE_PCT, MASKED_CELL_MIN_CLEAR_DROP_PCT,
+  PREVIEW_P95_BUDGET_MS, verifyDeliveryParity,
+} from '../src/core/version-selection.js';
+
+const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
 
 const checks = [];
 function check(name, ok, detail = '') {
@@ -156,6 +167,137 @@ check('dual-core 6,000,000 pairs in exactly 2 workers under 1800 ms',
 check('6M-point zoomable curve LOD+draw under 1800 ms',
   bench?.render?.points === 6_000_000 && bench.render.pass === true && bench.render.totalMs <= 1800,
   `lod+draw=${bench?.render?.totalMs} ms (lod ${bench?.render?.lodMs} + draw ${bench?.render?.drawReplayMs})`);
+
+// ---- fragment version-selection bundle ---------------------------------------
+const VS_DIR = VERSION_SELECTION_DIR;
+const vsProof = readJsonSafe(path.join(VS_DIR, 'version-selection-proof.json'));
+check('version-selection proof exists, workflow id and pipelinePass=true',
+  !!vsProof && vsProof.kind === 'version-selection-proof' &&
+  vsProof.workflowId === 'fragment-mosaic-version-selection' && vsProof.pipelinePass === true,
+  vsProof ? `pipelinePass=${vsProof.pipelinePass}` : 'missing proof');
+
+if (vsProof) {
+  const falseGates = Object.entries(vsProof.gates ?? {}).filter(([, v]) => v !== true).map(([k]) => k);
+  check('all 11 version-selection acceptance gates are true',
+    Object.keys(vsProof.gates ?? {}).length === 11 && falseGates.length === 0,
+    falseGates.join(',') || `${Object.keys(vsProof.gates ?? {}).length} gates true`);
+
+  const { seal: proofSeal, ...proofCore } = vsProof;
+  check('version-selection proof embedded seal verifies (canonical SHA-256)',
+    verifySeal(proofCore, proofSeal), proofSeal?.canonicalSha256?.slice(0, 20) || 'no seal');
+
+  const hashMismatches = [];
+  for (const a of vsProof.artifacts ?? []) {
+    const file = path.join(VS_DIR, a.file);
+    if (!fs.existsSync(file)) { hashMismatches.push(`${a.file}:missing`); continue; }
+    const buf = fs.readFileSync(file);
+    const actualHash = sha256Hex(buf);
+    if (buf.length !== a.bytes || actualHash !== a.sha256) {
+      hashMismatches.push(`${a.file}:bytes ${buf.length}/${a.bytes} hash ${actualHash.slice(0, 12)}/${String(a.sha256).slice(0, 12)}`);
+    }
+  }
+  check(`proof registers ${vsProof.artifacts?.length ?? 0} artifacts and every byte/hash matches`,
+    (vsProof.artifacts?.length ?? 0) >= 11 && hashMismatches.length === 0,
+    hashMismatches.join('; ') || `${vsProof.artifacts?.length} files re-hashed OK`);
+}
+
+const gray = readJsonSafe(path.join(VS_DIR, 'gray-chart-check.json'));
+check('gray check passes and dark-doorplate round-trip gap is strictly < 1%',
+  gray?.pass === true && Number(gray.doorplate?.gapPct) < EXPOSURE_ROUNDTRIP_TOLERANCE_PCT &&
+  Number(gray.doorplate?.gapPct) < 1,
+  `gap=${gray?.doorplate?.gapPct}% (tolerance ${EXPOSURE_ROUNDTRIP_TOLERANCE_PCT}%)`);
+check('six known-transmittance patches all round-trip within 1%',
+  gray?.grayChart?.roundTripPass === true && (gray.grayChart.patches?.length ?? 0) === 6 &&
+  gray.grayChart.patches.every((p) => Number(p.roundTripGapPct) < EXPOSURE_ROUNDTRIP_TOLERANCE_PCT),
+  `maxGap=${gray?.grayChart?.maxRoundTripGapPct}%`);
+const probe = gray?.maskedStrokeProbe;
+check('genuinely masked stroke cell unambiguously drops past the clear-drop threshold',
+  probe?.detected === true && Number(probe.clearestCell?.dropPct) >= MASKED_CELL_MIN_CLEAR_DROP_PCT,
+  probe ? `${probe.clearestCell.cellId} ${probe.clearestCell.before} -> ${probe.clearestCell.after} (-${probe.clearestCell.dropPct}%; threshold ${probe.thresholdClearDropPct}%)` : 'missing probe');
+
+const windowDoc = readJsonSafe(path.join(VS_DIR, 'final-window.json'));
+check('final window freezes the SAME film frame f=1008 for both versions',
+  windowDoc?.frame === SIGN_OFF_FRAME && windowDoc.frozenMomentSharedByBothVersions === true &&
+  (windowDoc.versions?.length ?? 0) === 2, `frame=${windowDoc?.frame}`);
+const lampEval = windowDoc?.versions?.find((v) => v.versionId === VERSION_LAMP);
+const plateEval = windowDoc?.versions?.find((v) => v.versionId === VERSION_PLATE);
+const lampLampBand = lampEval?.sampleChecks?.find((c) => c.sampleId === 'TS-LAMP-01');
+const plateLampBand = plateEval?.sampleChecks?.find((c) => c.sampleId === 'TS-LAMP-01');
+const platePlateBand = plateEval?.sampleChecks?.find((c) => c.sampleId === 'TS-PLATE-01');
+check('lamp-detail hits lamp-core band (66 cells) but keeps 0/8 strokes -> correctly not signed',
+  lampEval?.conforms === false && lampEval.failedSampleIds?.includes('TS-PLATE-01') &&
+  lampLampBand?.withinRange === true &&
+  lampEval.metrics?.lampCoreSaturatedCells >= 24 && lampEval.metrics?.lampCoreSaturatedCells <= 128 &&
+  lampEval.metrics?.recognizableStrokeCount === 0,
+  `sat=${lampEval?.metrics?.lampCoreSaturatedCells} strokes=${lampEval?.metrics?.recognizableStrokeCount}`);
+check('plate-strokes lands in BOTH physical sample ranges (89 lamp cells, 8/8 strokes)',
+  plateEval?.conforms === true && (plateEval.failedSampleIds?.length ?? 1) === 0 &&
+  plateLampBand?.withinRange === true && platePlateBand?.withinRange === true &&
+  plateEval.metrics?.lampCoreSaturatedCells >= 24 && plateEval.metrics?.lampCoreSaturatedCells <= 128 &&
+  plateEval.metrics?.recognizableStrokeCount === 8,
+  `sat=${plateEval?.metrics?.lampCoreSaturatedCells} strokes=${plateEval?.metrics?.recognizableStrokeCount}`);
+check('final window recommends exactly plate-strokes',
+  windowDoc?.recommendedVersionId === VERSION_PLATE, `recommended=${windowDoc?.recommendedVersionId}`);
+
+const signManifest = readJsonSafe(path.join(VS_DIR, 'sign-off.json'));
+const signCellsFile = path.join(VS_DIR, 'sign-off-cells.jsonl');
+const deliveryCellsFile = path.join(VS_DIR, 'delivery-cells.jsonl');
+const signCells = exists(signCellsFile) ? readJsonl(signCellsFile) : [];
+const deliveryCells = exists(deliveryCellsFile) ? readJsonl(deliveryCellsFile) : [];
+check('sign-off-cells.jsonl and delivery-cells.jsonl each hold exactly 5184 rows',
+  signCells.length === GRID_CELL_COUNT && deliveryCells.length === GRID_CELL_COUNT,
+  `sign=${signCells.length} delivery=${deliveryCells.length}`);
+check('every cell row has index/cellId/integer q/FNV fingerprint',
+  signCells.every((c, i) => c.index === i && typeof c.cellId === 'string' &&
+    Number.isInteger(c.q) && Number.isInteger(c.fingerprint)));
+check('sign-off manifest signs exactly one set (plate-strokes) with gray + bands passing',
+  signManifest?.versionId === VERSION_PLATE && signManifest?.signedSetCount === 1 &&
+  signManifest?.cellCount === GRID_CELL_COUNT && signManifest?.grayCheckPass === true &&
+  signManifest?.calibrationConformance?.conforms === true &&
+  signManifest?.signedVersionIds?.length === 1,
+  signManifest?.signOffId ?? 'missing manifest');
+if (signManifest) {
+  const { seal: manifestSeal, ...manifestCore } = signManifest;
+  check('sign-off manifest seal verifies and cellsCanonicalSha256 matches the JSONL rows',
+    verifySeal(manifestCore, manifestSeal) === true &&
+    signManifest.cellsCanonicalSha256 === sha256Hex(canonicalString(signCells)),
+    `sealOk=${verifySeal(manifestCore, manifestSeal)} cellsHash=${String(signManifest.cellsCanonicalSha256).slice(0, 16)}`);
+}
+
+const parityDoc = readJsonSafe(path.join(VS_DIR, 'delivery-parity.json'));
+const rereadParity = verifyDeliveryParity(
+  { deliveryId: 'verify-artifacts-reread', signOffId: signManifest?.signOffId, versionId: VERSION_PLATE, cells: deliveryCells },
+  { signOffId: signManifest?.signOffId, versionId: VERSION_PLATE, cells: signCells },
+);
+check('delivery-parity.json is 0/5184 and a fresh JSONL read-back re-verifies cell-exact parity',
+  parityDoc?.pass === true && parityDoc.comparedCells === GRID_CELL_COUNT && parityDoc.mismatchCount === 0 &&
+  parityDoc.exactCellForCellSameVersion === true && rereadParity.pass === true && rereadParity.mismatchCount === 0,
+  `fileMismatches=${parityDoc?.mismatchCount} rereadMismatches=${rereadParity.mismatchCount}`);
+
+const crossDoc = readJsonSafe(path.join(VS_DIR, 'cross-version-control.json'));
+check('cross-version control detects delivering the other set on all 5184 cells',
+  crossDoc?.detectedMismatch === true && crossDoc.mismatchCellCount === GRID_CELL_COUNT && crossDoc.pass === false,
+  `mismatchCellCount=${crossDoc?.mismatchCellCount}`);
+
+const vsBench = readJsonSafe(path.join(VS_DIR, 'preview-latency-report.json'));
+check('101-point half-res dual-preview benchmark P95 <= 220 ms (sign-off points too)',
+  vsBench?.pass === true && (vsBench.samples ?? vsBench.sampleCount) === 101 &&
+  Array.isArray(vsBench.seeks) && vsBench.seeks.length === 101 &&
+  Number(vsBench.latency?.p95Ms) <= PREVIEW_P95_BUDGET_MS &&
+  Number(vsBench.latency?.signOffPointP95Ms) <= PREVIEW_P95_BUDGET_MS,
+  `p95=${vsBench?.latency?.p95Ms}ms signOffP95=${vsBench?.latency?.signOffPointP95Ms}ms samples=${vsBench?.samples} seeks=${vsBench?.seeks?.length}`);
+check('latency host record confirms the quad-core budget context',
+  vsBench?.host?.meetsQuadCoreBudget === true && vsBench.host.cpuCount >= 4 && vsBench.host.quadCoreBudget === 4,
+  `cpuCount=${vsBench?.host?.cpuCount} ${vsBench?.host?.platform}/${vsBench?.host?.arch}`);
+
+for (const version of [VERSION_LAMP, VERSION_PLATE]) {
+  const pngFile = path.join(VS_DIR, `preview-${version}-f${SIGN_OFF_FRAME}.png`);
+  const buf = fs.existsSync(pngFile) ? fs.readFileSync(pngFile) : null;
+  const isPng = !!buf && buf.subarray(0, 8).equals(PNG_MAGIC);
+  check(`preview ${version} canonical raster is a real 960x540 PNG`,
+    !!isPng && buf.readUInt32BE(16) === 960 && buf.readUInt32BE(20) === 540 && buf.length > 2000,
+    buf ? `${buf.length} bytes IHDR ${buf.readUInt32BE(16)}x${buf.readUInt32BE(20)}` : 'missing');
+}
 
 // ---- optional UI report (informational) --------------------------------------
 const uiReport = readJsonSafe(path.join(SAMPLE_DIR, 'ui-shots', 'ui-smoke-report.json'));

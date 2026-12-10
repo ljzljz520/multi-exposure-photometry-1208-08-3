@@ -6,11 +6,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJsonl, readJson, pathExists } from './artifacts.js';
-import { ROOT, SAMPLE_DIR, BUNDLE_DIR, ANALYSIS_DIR, REVISION_DIR, WEB_DIR, SRC_DIR } from './paths.js';
+import { ROOT, SAMPLE_DIR, BUNDLE_DIR, ANALYSIS_DIR, REVISION_DIR, VERSION_SELECTION_DIR, WEB_DIR, SRC_DIR } from './paths.js';
 import { calibrateAll } from '../core/calibration.js';
 import { renderRawRGBA, renderMissingSVG, FRAME_W, FRAME_H } from '../core/frame-image.js';
 import { encodePNG } from './png.js';
 import { runFullBenchmark } from './benchmark.js';
+import {
+  runVersionSelectionPipeline, summarizePipeline, runPreviewLatencyBenchmark,
+  seekDualPreview, VERSION_IDS, PREVIEW_WIDTH, PREVIEW_HEIGHT, TRIAL_FRAME_COUNT,
+} from '../core/version-selection.js';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -25,6 +29,9 @@ const MIME = {
 
 const frameCache = new Map(); // key -> Buffer (small LRU-ish cap)
 const FRAME_CACHE_MAX = 128;
+
+const versionPreviewCache = new Map(); // `${version}:${frame}` -> PNG Buffer
+const VERSION_PREVIEW_CACHE_MAX = 64;
 
 function loadBundle() {
   const recordsRaw = readJsonl(path.join(BUNDLE_DIR, 'records.jsonl'));
@@ -136,6 +143,53 @@ async function handleApi(req, res, url) {
       png = encodePNG(FRAME_W, FRAME_H, rgba);
       if (frameCache.size >= FRAME_CACHE_MAX) frameCache.delete(frameCache.keys().next().value);
       frameCache.set(cacheKey, png);
+    }
+    res.writeHead(200, { 'content-type': MIME['.png'], 'cache-control': 'private, max-age=3600' });
+    return res.end(png);
+  }
+
+  // ---- fragment-mosaic version-selection workflow --------------------------
+  if (route === '/api/version-selection') {
+    // Lightweight canonical verdict (no 2x5184 cell arrays, no latency sweep).
+    const report = runVersionSelectionPipeline({ skipBenchmark: true });
+    return sendJson(res, { available: true, summary: summarizePipeline(report) });
+  }
+
+  if (route === '/api/version-proof') {
+    const file = path.join(VERSION_SELECTION_DIR, 'version-selection-proof.json');
+    if (!pathExists(file)) return sendJson(res, { available: false }, 404);
+    return sendJson(res, { available: true, proof: readJson(file) });
+  }
+
+  if (route === '/api/version-bench') {
+    const nRaw = url.searchParams.get('n');
+    let sampleCount = nRaw === null ? 101 : Number(nRaw);
+    if (!Number.isInteger(sampleCount)) sampleCount = 101;
+    sampleCount = Math.max(11, Math.min(501, sampleCount));
+    return sendJson(res, runPreviewLatencyBenchmark({ sampleCount }));
+  }
+
+  if (route === '/api/version-preview') {
+    const version = url.searchParams.get('version') ?? 'plate-strokes';
+    const fRaw = url.searchParams.get('frame') ?? '1008';
+    const frame = Number(fRaw);
+    if (!VERSION_IDS.includes(version)) {
+      res.writeHead(400, { 'content-type': 'text/plain; charset=utf-8' });
+      return res.end(`bad version: expected one of ${VERSION_IDS.join(', ')}`);
+    }
+    if (!Number.isInteger(frame) || frame < 0 || frame >= TRIAL_FRAME_COUNT) {
+      res.writeHead(400, { 'content-type': 'text/plain; charset=utf-8' });
+      return res.end(`bad frame query: need integer 0..${TRIAL_FRAME_COUNT - 1}`);
+    }
+    const cacheKey = `${version}:${frame}`;
+    let png = versionPreviewCache.get(cacheKey);
+    if (!png) {
+      const seek = seekDualPreview(frame);
+      png = encodePNG(PREVIEW_WIDTH, PREVIEW_HEIGHT, seek.schemes[version].rgba);
+      if (versionPreviewCache.size >= VERSION_PREVIEW_CACHE_MAX) {
+        versionPreviewCache.delete(versionPreviewCache.keys().next().value);
+      }
+      versionPreviewCache.set(cacheKey, png);
     }
     res.writeHead(200, { 'content-type': MIME['.png'], 'cache-control': 'private, max-age=3600' });
     return res.end(png);

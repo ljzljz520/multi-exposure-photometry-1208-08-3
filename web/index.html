@@ -116,6 +116,22 @@
     </aside>
   </main>
 
+  <section class="vs-shell" id="version-panel" aria-label="残片拼接选版流程">
+    <div class="card vs-card">
+      <div class="card-head vs-head">
+        <div>
+          <h2>残片拼接选版流程 · 同一曝光时段两套亮度样片</h2>
+          <div class="vs-subtitle">签样前灰片曝光复核（差距 &lt; 1% · 真遮一笔须掉格）→ 定版窗口同一胶片时刻双版对两张实物透射样片 → 只签发一套 → 领片逐格同版核对</div>
+        </div>
+        <div class="vs-head-badges">
+          <span class="limit-badge" id="vs-server-badge">服务端封存产物核对中…</span>
+          <span class="limit-badge">半分辨率双方案 P95 ≤ 220 ms · 四核预算</span>
+        </div>
+      </div>
+      <div id="vs-root"><div class="muted">选版面板装载中…</div></div>
+    </div>
+  </section>
+
   <div id="frame-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="原始画格核对">
     <div class="modal-backdrop" data-close="1"></div>
     <div class="modal-dialog">
@@ -142,5 +158,6 @@
   <div id="toast" class="toast hidden"></div>
 
   <script type="module" src="/app.js"></script>
+  <script type="module" src="/version-panel.js"></script>
 </body>
 </html>

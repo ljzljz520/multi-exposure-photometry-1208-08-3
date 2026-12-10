@@ -1,0 +1,73 @@
+{
+  "kind": "version-sign-off-manifest",
+  "workflowId": "fragment-mosaic-version-selection",
+  "signOffId": "SIGNOFF-plate-strokes-f1008",
+  "revision": 1,
+  "signedAt": "2026-12-10T00:00:00.000Z",
+  "signer": "修复师（Restorer）",
+  "frame": 1008,
+  "tSec": 42,
+  "versionId": "plate-strokes",
+  "versionLabel": "门牌笔画版",
+  "signedVersionIds": [
+    "plate-strokes"
+  ],
+  "signedSetCount": 1,
+  "exposurePeriodId": "EP-90S-1080P-01",
+  "sharedExposurePeriod": true,
+  "grayCheckPass": true,
+  "calibrationConformance": {
+    "conforms": true,
+    "sampleChecks": [
+      {
+        "sampleId": "TS-LAMP-01",
+        "kind": "lamp-core-transmission",
+        "label": "壁灯灯芯实物透射样片",
+        "refLabel": "灯芯饱和面积标定",
+        "metricKey": "lampCoreSaturatedCells",
+        "metricLabel": "灯芯饱和格数（面积）",
+        "value": 89,
+        "range": [
+          24,
+          128
+        ],
+        "unit": "cells@96x54",
+        "nominal": 72,
+        "withinRange": true,
+        "marginToLower": 65,
+        "marginToUpper": 39
+      },
+      {
+        "sampleId": "TS-PLATE-01",
+        "kind": "doorplate-strokes",
+        "label": "门牌笔画实物透射样片",
+        "refLabel": "可辨认门牌笔画标定",
+        "metricKey": "recognizableStrokeCount",
+        "metricLabel": "可辨认门牌笔画数",
+        "value": 8,
+        "range": [
+          7,
+          8
+        ],
+        "unit": "strokes/8",
+        "nominal": 8,
+        "withinRange": true,
+        "marginToLower": 1,
+        "marginToUpper": 0
+      }
+    ]
+  },
+  "cellGrid": {
+    "cols": 96,
+    "rows": 54,
+    "cellCount": 5184
+  },
+  "cellFingerprintAlgorithm": "fnv1a32-isomorphic",
+  "cellsFile": "sign-off-cells.jsonl",
+  "cellCount": 5184,
+  "cellsCanonicalSha256": "5c008213f4eb668c54fa047a8db3adf22983c021df6e003352a440f04fb1dc92",
+  "seal": {
+    "algorithm": "sha256",
+    "canonicalSha256": "92f9cac9741fea75a137cd308610e1d68180d55b83d0b865c7977be407833d85"
+  }
+}

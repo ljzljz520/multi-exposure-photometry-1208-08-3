@@ -2,6 +2,8 @@
 //   generate canonical sample + sealed truth
 //   -> analyze (calibration invariant + 3 certificates + truth verification)
 //   -> revise (add independent short exposure; synchronous cert/frame revision)
+//   -> select-versions (fragment version-selection: gray check, final window,
+//      cell-exact sign-off/delivery parity, cross-version control, P95 bench)
 //   -> benchmark (dual-core 6M pairs + 6M curve render)
 //   -> artifact consistency checks
 //   -> node:test suite (pure core + policy + revision + math + bench + server)
@@ -25,6 +27,7 @@ const steps = [
   ['generate sample bundle + sealed photometer truth', ['scripts/generate-sample.mjs']],
   ['analyze calibration / events / gaps / truth', ['scripts/run-analysis.mjs']],
   ['revise E2: add back independent short exposure', ['scripts/revise-demo.mjs']],
+  ['fragment version-selection: gray check + final window + cell parity + P95', ['scripts/version-selection.mjs']],
   ['run dual-core 6M-pair + render benchmark', ['scripts/benchmark.mjs']],
   ['verify persisted artifacts', ['scripts/verify-artifacts.mjs']],
 ];

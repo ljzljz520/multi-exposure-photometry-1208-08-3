@@ -1,0 +1,123 @@
+{
+  "kind": "version-selection-proof",
+  "workflowId": "fragment-mosaic-version-selection",
+  "workflowLabel": "残片拼接选版流程",
+  "generatedAt": "2026-12-10T19:57:38.603Z",
+  "generator": "scripts/version-selection.mjs",
+  "durationMs": 475,
+  "host": {
+    "node": "v22.23.4",
+    "platform": "linux",
+    "arch": "arm64",
+    "cpuCount": 10,
+    "cpuModel": "unknown",
+    "quadCoreBudget": 4,
+    "meetsQuadCoreBudget": true
+  },
+  "frame": 1008,
+  "tSec": 42,
+  "selection": {
+    "versionIds": [
+      "lamp-detail",
+      "plate-strokes"
+    ],
+    "recommendedVersionId": "plate-strokes",
+    "signedVersionId": "plate-strokes",
+    "signedSetCount": 1,
+    "note": "同一曝光时段两套亮度样片对照后，仅签发标定全过的一套"
+  },
+  "headline": {
+    "grayDoorplateGapPct": 0.00522,
+    "grayChartMaxRoundTripGapPct": 0.05198,
+    "maskedProbeCellId": "c47-r45",
+    "maskedClearestCellDropPct": 98.925,
+    "lampVersionLampCoreSaturatedCells": 66,
+    "lampVersionRecognizableStrokes": 0,
+    "plateVersionLampCoreSaturatedCells": 89,
+    "plateVersionRecognizableStrokes": 8,
+    "signedVersionId": "plate-strokes",
+    "parityComparedCells": 5184,
+    "parityMismatchCount": 0,
+    "crossVersionMismatchCellCount": 5184,
+    "previewP50Ms": 2.931,
+    "previewP95Ms": 5.483,
+    "previewP99Ms": 5.842,
+    "previewSignOffPointP95Ms": 5.956,
+    "previewMaxMs": 5.956
+  },
+  "gates": {
+    "grayDoorplateGapUnder1Pct": true,
+    "grayChartAllPatchesWithin1Pct": true,
+    "maskedStrokeCellClearDrop": true,
+    "finalWindowSharedFrame": true,
+    "lampVersionLampBandHit": true,
+    "signedVersionBothBandsHit": true,
+    "signedSetCountExactlyOne": true,
+    "deliveryCellExactParity": true,
+    "otherVersionDetectedCellForCell": true,
+    "previewP95Within220Ms": true,
+    "persistedArtifactsReverify": true
+  },
+  "pipelinePass": true,
+  "artifacts": [
+    {
+      "file": "scene.json",
+      "bytes": 7111,
+      "sha256": "56f2e0bde248e94e6f6aadb0dd0aebe8d31ef4d6c32196d744d7e0f40489f2a4"
+    },
+    {
+      "file": "gray-chart-check.json",
+      "bytes": 2783,
+      "sha256": "3e5453a4f7d6be6d8949dca24f6ba3e23aff0585a2abd585cb50a2b5a19603c9"
+    },
+    {
+      "file": "final-window.json",
+      "bytes": 10143,
+      "sha256": "e4b31c7018a4a94a8724f30b99b45fdc5a7a90822e031baa20f612e6d0d8c62c"
+    },
+    {
+      "file": "sign-off-cells.jsonl",
+      "bytes": 432493,
+      "sha256": "8098b9b61548b2baa9befe14089f35c52a48097e62eabd7b8ef329b7a0811cf4"
+    },
+    {
+      "file": "sign-off.json",
+      "bytes": 2023,
+      "sha256": "79d891cc393168666ea9a8f13e71e2bc16fb4802b3761b3e64ec02d39f074435"
+    },
+    {
+      "file": "delivery-cells.jsonl",
+      "bytes": 432493,
+      "sha256": "8098b9b61548b2baa9befe14089f35c52a48097e62eabd7b8ef329b7a0811cf4"
+    },
+    {
+      "file": "delivery-parity.json",
+      "bytes": 392,
+      "sha256": "c1b898ba0c5eccb43914e0a8ec994c8600199fc8419fcef5070008f54731de47"
+    },
+    {
+      "file": "cross-version-control.json",
+      "bytes": 329,
+      "sha256": "02f03abeeb03483dc6fccdd7fcd3769cbd122be2764e33e1a133a53aae05615e"
+    },
+    {
+      "file": "preview-latency-report.json",
+      "bytes": 19686,
+      "sha256": "4ecaebb27f757257483be68381a84b8a14ad0ad968f3bbea6fdf2115c0205644"
+    },
+    {
+      "file": "preview-lamp-detail-f1008.png",
+      "bytes": 17858,
+      "sha256": "d325214fe2fa2f92381eca533eaa432c041572bdfb2c5441c32ced4bbdec89f7"
+    },
+    {
+      "file": "preview-plate-strokes-f1008.png",
+      "bytes": 20397,
+      "sha256": "faa2a798f0b19ed067ff1b4e2a6c4b5a408dbf47d147eafa5a6536d79e24810b"
+    }
+  ],
+  "seal": {
+    "algorithm": "sha256",
+    "canonicalSha256": "c091c8d529965d95ec9239f864d05572aa206fcaa636f2db16b0fab5d5590642"
+  }
+}

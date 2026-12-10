@@ -9,4 +9,5 @@ export const BUNDLE_DIR = path.join(SAMPLE_DIR, 'bundle');
 export const PHOTOMETER_DIR = path.join(SAMPLE_DIR, 'photometer');
 export const ANALYSIS_DIR = path.join(SAMPLE_DIR, 'analysis');
 export const REVISION_DIR = path.join(SAMPLE_DIR, 'revision');
+export const VERSION_SELECTION_DIR = path.join(SAMPLE_DIR, 'version-selection');
 export const WEB_DIR = path.join(ROOT, 'web');

@@ -8,6 +8,7 @@
     "generate": "node scripts/generate-sample.mjs",
     "analyze": "node scripts/run-analysis.mjs",
     "revise": "node scripts/revise-demo.mjs",
+    "select-versions": "node scripts/version-selection.mjs",
     "verify:artifacts": "node scripts/verify-artifacts.mjs",
     "verify:ui": "node scripts/ui-smoke.mjs",
     "bench": "node scripts/benchmark.mjs",

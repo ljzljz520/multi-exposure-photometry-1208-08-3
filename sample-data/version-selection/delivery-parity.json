@@ -1,0 +1,14 @@
+{
+  "kind": "delivery-parity",
+  "signOffId": "SIGNOFF-plate-strokes-f1008",
+  "deliveryId": "DELIVERY-SIGNOFF-plate-strokes-f1008",
+  "signedVersionId": "plate-strokes",
+  "deliveredVersionId": "plate-strokes",
+  "comparedCells": 5184,
+  "signedCellCount": 5184,
+  "deliveredCellCount": 5184,
+  "mismatchCount": 0,
+  "mismatches": [],
+  "exactCellForCellSameVersion": true,
+  "pass": true
+}

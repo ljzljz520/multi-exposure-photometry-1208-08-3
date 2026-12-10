@@ -1,0 +1,108 @@
+{
+  "kind": "gray-chart-exposure-check",
+  "workflowId": "fragment-mosaic-version-selection",
+  "frame": 1008,
+  "tSec": 42,
+  "checkedAt": "pre-sign-off",
+  "tolerancePct": 1,
+  "exposurePair": {
+    "baseMultiplier": 1,
+    "doubledMultiplier": 2,
+    "scaleBackDivisor": 2,
+    "note": "同一残片曝光翻倍，读数除以曝光比折算回原刻度后比较"
+  },
+  "grayChart": {
+    "chartId": "GC-TRANSMITTANCE-06",
+    "patches": [
+      {
+        "id": "GC1",
+        "label": "灰片 4%",
+        "transmittance": 0.04,
+        "valueAt1x": 0.040091,
+        "valueAt2xScaled": 0.040098,
+        "roundTripGapPct": 0.01746,
+        "gapPass": true
+      },
+      {
+        "id": "GC2",
+        "label": "灰片 10%",
+        "transmittance": 0.1,
+        "valueAt1x": 0.100039,
+        "valueAt2xScaled": 0.100033,
+        "roundTripGapPct": 0.006,
+        "gapPass": true
+      },
+      {
+        "id": "GC3",
+        "label": "灰片 25%",
+        "transmittance": 0.25,
+        "valueAt1x": 0.250104,
+        "valueAt2xScaled": 0.249974,
+        "roundTripGapPct": 0.05198,
+        "gapPass": true
+      },
+      {
+        "id": "GC4",
+        "label": "灰片 50%",
+        "transmittance": 0.5,
+        "valueAt1x": 0.500078,
+        "valueAt2xScaled": 0.500007,
+        "roundTripGapPct": 0.0142,
+        "gapPass": true
+      },
+      {
+        "id": "GC5",
+        "label": "灰片 75%",
+        "transmittance": 0.75,
+        "valueAt1x": 0.749935,
+        "valueAt2xScaled": 0.750085,
+        "roundTripGapPct": 0.02,
+        "gapPass": true
+      },
+      {
+        "id": "GC6",
+        "label": "灰片 96%",
+        "transmittance": 0.96,
+        "valueAt1x": 0.959948,
+        "valueAt2xScaled": 0.959948,
+        "roundTripGapPct": 0,
+        "gapPass": true
+      }
+    ],
+    "maxRoundTripGapPct": 0.05198,
+    "maxLinearityErrorPct": 0.1758,
+    "roundTripPass": true,
+    "linearityPass": true
+  },
+  "doorplate": {
+    "region": "doorplate",
+    "cellCount": 360,
+    "brightnessAt1x": 0.04434,
+    "brightnessAt2xScaled": 0.04434,
+    "gapPct": 0.00522,
+    "maxSingleCellGapPct": 11.364,
+    "pass": true,
+    "rule": "暗部门牌折算后亮度差距 0.00522% < 1%"
+  },
+  "maskedStrokeProbe": {
+    "kind": "physical-mask-negative-control",
+    "maskedStrokeId": "DP-S5",
+    "maskedStrokeLabel": "门牌笔画 5 · 中竖",
+    "maskTransmittance": 0.02,
+    "thresholdClearDropPct": 25,
+    "strokeMeanBefore": 0.07424,
+    "strokeMeanAfterMask": 0.0125,
+    "strokeMeanDropPct": 83.162,
+    "clearestCell": {
+      "index": 4367,
+      "cellId": "c47-r45",
+      "before": 0.0775,
+      "after": 0.00083,
+      "dropPct": 98.925
+    },
+    "cellDropDetected": true,
+    "strokeDropDetected": true,
+    "detected": true
+  },
+  "pass": true
+}
